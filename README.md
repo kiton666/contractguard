@@ -7,7 +7,7 @@
 [![Tests](https://img.shields.io/badge/tests-158%20passed-brightgreen)]()
 [![License](https://img.shields.io/badge/license-MIT-green)]()
 
-在线 Demo：YOUR_DEMO_URL（默认 hash 模式，无需 GPU）
+在线 Demo：https://contractguard-s4gf.onrender.com （默认 hash 模式，无需 GPU；免费实例首次访问可能要等 30–60 秒）
 完整实验记录与实现细节：[docs/README_FULL.md](docs/README_FULL.md)
 
 ## 它解决什么问题
