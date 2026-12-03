@@ -1,0 +1,1936 @@
+{
+  "config": {
+    "questions": 30,
+    "operating_threshold": 0.25,
+    "hash_retriever": "hybrid + synonym + rule decomposition",
+    "bge_retriever": "BGE hybrid + decomposition",
+    "answerer": "multi-hop aspect-wise sentence selection",
+    "bge_sentence_scorer": true,
+    "baseline": "answer_eval_paraphrase_v1.json",
+    "runtime_seconds": 41.8
+  },
+  "baseline_metrics": {
+    "hash": {
+      "answerable": 30,
+      "answered": 23,
+      "false_refusals": 7,
+      "answered_rate": 0.7667,
+      "citation_precision": 0.6522,
+      "citation_recall": 0.5072,
+      "citation_recall_all": 0.3889,
+      "fact_coverage": 0.5652,
+      "grounded_rate": 1.0,
+      "avg_confidence": 0.5225,
+      "unanswerable": 0,
+      "refused": 0,
+      "refusal_rate": 0.0,
+      "wrong_unanswerable": 0
+    },
+    "bge": {
+      "answerable": 30,
+      "answered": 24,
+      "false_refusals": 6,
+      "answered_rate": 0.8,
+      "citation_precision": 0.75,
+      "citation_recall": 0.5903,
+      "citation_recall_all": 0.4722,
+      "fact_coverage": 0.5556,
+      "grounded_rate": 1.0,
+      "avg_confidence": 0.5554,
+      "unanswerable": 0,
+      "refused": 0,
+      "refusal_rate": 0.0,
+      "wrong_unanswerable": 0
+    }
+  },
+  "baseline_by_type": {
+    "hash": {
+      "factoid": {
+        "answerable": 10,
+        "answered": 6,
+        "false_refusals": 4,
+        "answered_rate": 0.6,
+        "citation_precision": 0.8333,
+        "citation_recall": 0.8333,
+        "citation_recall_all": 0.5,
+        "fact_coverage": 0.8333,
+        "grounded_rate": 1.0,
+        "avg_confidence": 0.8224,
+        "unanswerable": 0,
+        "refused": 0,
+        "refusal_rate": 0.0,
+        "wrong_unanswerable": 0
+      },
+      "comparison": {
+        "answerable": 10,
+        "answered": 10,
+        "false_refusals": 0,
+        "answered_rate": 1.0,
+        "citation_precision": 0.4,
+        "citation_recall": 0.4,
+        "citation_recall_all": 0.4,
+        "fact_coverage": 0.6333,
+        "grounded_rate": 1.0,
+        "avg_confidence": 0.2357,
+        "unanswerable": 0,
+        "refused": 0,
+        "refusal_rate": 0.0,
+        "wrong_unanswerable": 0
+      },
+      "multi_hop": {
+        "answerable": 10,
+        "answered": 7,
+        "false_refusals": 3,
+        "answered_rate": 0.7,
+        "citation_precision": 0.8571,
+        "citation_recall": 0.381,
+        "citation_recall_all": 0.2667,
+        "fact_coverage": 0.2381,
+        "grounded_rate": 1.0,
+        "avg_confidence": 0.6752,
+        "unanswerable": 0,
+        "refused": 0,
+        "refusal_rate": 0.0,
+        "wrong_unanswerable": 0
+      }
+    },
+    "bge": {
+      "factoid": {
+        "answerable": 10,
+        "answered": 6,
+        "false_refusals": 4,
+        "answered_rate": 0.6,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "citation_recall_all": 0.6,
+        "fact_coverage": 1.0,
+        "grounded_rate": 1.0,
+        "avg_confidence": 0.851,
+        "unanswerable": 0,
+        "refused": 0,
+        "refusal_rate": 0.0,
+        "wrong_unanswerable": 0
+      },
+      "comparison": {
+        "answerable": 10,
+        "answered": 10,
+        "false_refusals": 0,
+        "answered_rate": 1.0,
+        "citation_precision": 0.5,
+        "citation_recall": 0.5,
+        "citation_recall_all": 0.5,
+        "fact_coverage": 0.6833,
+        "grounded_rate": 1.0,
+        "avg_confidence": 0.2466,
+        "unanswerable": 0,
+        "refused": 0,
+        "refusal_rate": 0.0,
+        "wrong_unanswerable": 0
+      },
+      "multi_hop": {
+        "answerable": 10,
+        "answered": 8,
+        "false_refusals": 2,
+        "answered_rate": 0.8,
+        "citation_precision": 0.875,
+        "citation_recall": 0.3958,
+        "citation_recall_all": 0.3167,
+        "fact_coverage": 0.0625,
+        "grounded_rate": 1.0,
+        "avg_confidence": 0.7197,
+        "unanswerable": 0,
+        "refused": 0,
+        "refusal_rate": 0.0,
+        "wrong_unanswerable": 0
+      }
+    }
+  },
+  "metrics": {
+    "hash": {
+      "answerable": 30,
+      "answered": 28,
+      "false_refusals": 2,
+      "answered_rate": 0.9333,
+      "citation_precision": 0.9167,
+      "citation_recall": 0.9286,
+      "citation_recall_all": 0.8667,
+      "fact_coverage": 0.9365,
+      "point_coverage": 0.95,
+      "grounded_rate": 1.0,
+      "avg_confidence": 0.5969,
+      "unanswerable": 0,
+      "refused": 0,
+      "refusal_rate": 0.0,
+      "wrong_unanswerable": 0
+    },
+    "bge": {
+      "answerable": 30,
+      "answered": 29,
+      "false_refusals": 1,
+      "answered_rate": 0.9667,
+      "citation_precision": 0.954,
+      "citation_recall": 0.9655,
+      "citation_recall_all": 0.9333,
+      "fact_coverage": 0.975,
+      "point_coverage": 0.95,
+      "grounded_rate": 1.0,
+      "avg_confidence": 0.5949,
+      "unanswerable": 0,
+      "refused": 0,
+      "refusal_rate": 0.0,
+      "wrong_unanswerable": 0
+    }
+  },
+  "by_type": {
+    "hash": {
+      "factoid": {
+        "answerable": 10,
+        "answered": 8,
+        "false_refusals": 2,
+        "answered_rate": 0.8,
+        "citation_precision": 0.875,
+        "citation_recall": 0.875,
+        "citation_recall_all": 0.7,
+        "fact_coverage": 0.8571,
+        "point_coverage": null,
+        "grounded_rate": 1.0,
+        "avg_confidence": 0.7749,
+        "unanswerable": 0,
+        "refused": 0,
+        "refusal_rate": 0.0,
+        "wrong_unanswerable": 0
+      },
+      "comparison": {
+        "answerable": 10,
+        "answered": 10,
+        "false_refusals": 0,
+        "answered_rate": 1.0,
+        "citation_precision": 0.9,
+        "citation_recall": 0.9,
+        "citation_recall_all": 0.9,
+        "fact_coverage": 0.935,
+        "point_coverage": 0.9,
+        "grounded_rate": 1.0,
+        "avg_confidence": 0.3989,
+        "unanswerable": 0,
+        "refused": 0,
+        "refusal_rate": 0.0,
+        "wrong_unanswerable": 0
+      },
+      "multi_hop": {
+        "answerable": 10,
+        "answered": 10,
+        "false_refusals": 0,
+        "answered_rate": 1.0,
+        "citation_precision": 0.9667,
+        "citation_recall": 1.0,
+        "citation_recall_all": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0,
+        "grounded_rate": 1.0,
+        "avg_confidence": 0.6526,
+        "unanswerable": 0,
+        "refused": 0,
+        "refusal_rate": 0.0,
+        "wrong_unanswerable": 0
+      }
+    },
+    "bge": {
+      "factoid": {
+        "answerable": 10,
+        "answered": 9,
+        "false_refusals": 1,
+        "answered_rate": 0.9,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "citation_recall_all": 0.9,
+        "fact_coverage": 1.0,
+        "point_coverage": null,
+        "grounded_rate": 1.0,
+        "avg_confidence": 0.7487,
+        "unanswerable": 0,
+        "refused": 0,
+        "refusal_rate": 0.0,
+        "wrong_unanswerable": 0
+      },
+      "comparison": {
+        "answerable": 10,
+        "answered": 10,
+        "false_refusals": 0,
+        "answered_rate": 1.0,
+        "citation_precision": 0.9,
+        "citation_recall": 0.9,
+        "citation_recall_all": 0.9,
+        "fact_coverage": 0.935,
+        "point_coverage": 0.9,
+        "grounded_rate": 1.0,
+        "avg_confidence": 0.3989,
+        "unanswerable": 0,
+        "refused": 0,
+        "refusal_rate": 0.0,
+        "wrong_unanswerable": 0
+      },
+      "multi_hop": {
+        "answerable": 10,
+        "answered": 10,
+        "false_refusals": 0,
+        "answered_rate": 1.0,
+        "citation_precision": 0.9667,
+        "citation_recall": 1.0,
+        "citation_recall_all": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0,
+        "grounded_rate": 1.0,
+        "avg_confidence": 0.6526,
+        "unanswerable": 0,
+        "refused": 0,
+        "refusal_rate": 0.0,
+        "wrong_unanswerable": 0
+      }
+    }
+  },
+  "examples": {
+    "Q013": {
+      "question": "下单后多久能把货送到？",
+      "gold": [
+        "procurement_003_c04"
+      ],
+      "hash": {
+        "id": "P006",
+        "type": "factoid",
+        "answerable": true,
+        "question": "下单后多久能把货送到？",
+        "reference_answer": "合同生效后 60 日内交付。",
+        "answer": "甲方应在收货后 10 个工作日内完成验收。",
+        "citations": [
+          "procurement_003_c05"
+        ],
+        "gold": [
+          "procurement_003_c04"
+        ],
+        "refused": false,
+        "confidence": 0.8066,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 0.0,
+        "citation_recall": 0.0,
+        "fact_coverage": 0.0,
+        "point_coverage": 0.0
+      },
+      "bge": {
+        "id": "P006",
+        "type": "factoid",
+        "answerable": true,
+        "question": "下单后多久能把货送到？",
+        "reference_answer": "合同生效后 60 日内交付。",
+        "answer": "乙方应于合同生效后 60 日内将全部货物交付至甲方指定地点。",
+        "citations": [
+          "procurement_003_c04"
+        ],
+        "gold": [
+          "procurement_003_c04"
+        ],
+        "refused": false,
+        "confidence": 0.9783,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      }
+    },
+    "Q057": {
+      "question": "service_007 和 service_008 对合作结束后资料多久不能外传，要求一样吗？",
+      "gold": [
+        "service_007_c08",
+        "service_008_c08"
+      ],
+      "hash": {
+        "id": "P019",
+        "type": "comparison",
+        "answerable": true,
+        "question": "service_007 和 service_008 对合作结束后资料多久不能外传，要求一样吗？",
+        "reference_answer": "service_007：双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。\nservice_008：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "answer": "service_007：双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。\nservice_008：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "citations": [
+          "service_007_c08",
+          "service_008_c08"
+        ],
+        "gold": [
+          "service_007_c08",
+          "service_008_c08"
+        ],
+        "refused": false,
+        "confidence": 0.1366,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      "bge": {
+        "id": "P019",
+        "type": "comparison",
+        "answerable": true,
+        "question": "service_007 和 service_008 对合作结束后资料多久不能外传，要求一样吗？",
+        "reference_answer": "service_007：双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。\nservice_008：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "answer": "service_007：双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。\nservice_008：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "citations": [
+          "service_007_c08",
+          "service_008_c08"
+        ],
+        "gold": [
+          "service_007_c08",
+          "service_008_c08"
+        ],
+        "refused": false,
+        "confidence": 0.1366,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      }
+    },
+    "Q062": {
+      "question": "如果到期后合同自己延续，下一阶段的租期和每月付的钱怎么定？",
+      "gold": [
+        "lease_002_c02",
+        "lease_002_c03",
+        "lease_002_c09"
+      ],
+      "hash": {
+        "id": "P022",
+        "type": "multi_hop",
+        "answerable": true,
+        "question": "如果到期后合同自己延续，下一阶段的租期和每月付的钱怎么定？",
+        "reference_answer": "租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。 期限：租赁期限为 24 个月，自 2026-02-01 起至 2028-02-01 止。 租金：每月租金为人民币 25,000.00 元（含税）。乙方应于每月 30 日前以银行转账方式支付当月租金。",
+        "answer": "租赁期限为 24 个月，自 2026-02-01 起至 2028-02-01 止。租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。每月租金为人民币 25,000.00 元（含税）。乙方应于每月 30 日前以银行转账方式支付当月租金。",
+        "citations": [
+          "lease_002_c02",
+          "lease_002_c03",
+          "lease_002_c09"
+        ],
+        "gold": [
+          "lease_002_c02",
+          "lease_002_c03",
+          "lease_002_c09"
+        ],
+        "refused": false,
+        "confidence": 0.4902,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      "bge": {
+        "id": "P022",
+        "type": "multi_hop",
+        "answerable": true,
+        "question": "如果到期后合同自己延续，下一阶段的租期和每月付的钱怎么定？",
+        "reference_answer": "租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。 期限：租赁期限为 24 个月，自 2026-02-01 起至 2028-02-01 止。 租金：每月租金为人民币 25,000.00 元（含税）。乙方应于每月 30 日前以银行转账方式支付当月租金。",
+        "answer": "租赁期限为 24 个月，自 2026-02-01 起至 2028-02-01 止。租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。每月租金为人民币 25,000.00 元（含税）。乙方应于每月 30 日前以银行转账方式支付当月租金。",
+        "citations": [
+          "lease_002_c02",
+          "lease_002_c03",
+          "lease_002_c09"
+        ],
+        "gold": [
+          "lease_002_c02",
+          "lease_002_c03",
+          "lease_002_c09"
+        ],
+        "refused": false,
+        "confidence": 0.4902,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      }
+    },
+    "Q082": {
+      "question": "项目做出来的成果最后归谁？合作结束后资料还要不要继续不外传？",
+      "gold": [
+        "service_002_c07",
+        "service_002_c08"
+      ],
+      "hash": {
+        "id": "P028",
+        "type": "multi_hop",
+        "answerable": true,
+        "question": "项目做出来的成果最后归谁？合作结束后资料还要不要继续不外传？",
+        "reference_answer": "乙方为履行本合同专门开发的交付成果，其知识产权归甲方所有；乙方保留其既有工具、通用组件和方法论的权利。 保密：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "answer": "乙方为履行本合同专门开发的交付成果，其知识产权归甲方所有；乙方保留其既有工具、通用组件和方法论的权利。双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "citations": [
+          "service_002_c07",
+          "service_002_c08"
+        ],
+        "gold": [
+          "service_002_c07",
+          "service_002_c08"
+        ],
+        "refused": false,
+        "confidence": 0.355,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": null,
+        "point_coverage": 1.0
+      },
+      "bge": {
+        "id": "P028",
+        "type": "multi_hop",
+        "answerable": true,
+        "question": "项目做出来的成果最后归谁？合作结束后资料还要不要继续不外传？",
+        "reference_answer": "乙方为履行本合同专门开发的交付成果，其知识产权归甲方所有；乙方保留其既有工具、通用组件和方法论的权利。 保密：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "answer": "乙方为履行本合同专门开发的交付成果，其知识产权归甲方所有；乙方保留其既有工具、通用组件和方法论的权利。双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "citations": [
+          "service_002_c07",
+          "service_002_c08"
+        ],
+        "gold": [
+          "service_002_c07",
+          "service_002_c08"
+        ],
+        "refused": false,
+        "confidence": 0.355,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": null,
+        "point_coverage": 1.0
+      }
+    }
+  },
+  "per_question": {
+    "hash": [
+      {
+        "id": "P001",
+        "type": "factoid",
+        "answerable": true,
+        "question": "我每个月要付给房东多少钱？",
+        "reference_answer": "每月租金人民币 25,000.00 元（含税）。",
+        "answer": "每月租金为人民币 25,000.00 元（含税）。",
+        "citations": [
+          "lease_002_c03"
+        ],
+        "gold": [
+          "lease_002_c03"
+        ],
+        "refused": false,
+        "confidence": 0.8451,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P002",
+        "type": "factoid",
+        "answerable": true,
+        "question": "房租最晚每个月几号交？",
+        "reference_answer": "每月 10 日前支付。",
+        "answer": "乙方应于每月 10 日前以银行转账方式支付当月租金。",
+        "citations": [
+          "lease_004_c03"
+        ],
+        "gold": [
+          "lease_004_c03"
+        ],
+        "refused": false,
+        "confidence": 0.6208,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P003",
+        "type": "factoid",
+        "answerable": true,
+        "question": "如果我想提前退租，要提前多久跟对方打招呼？",
+        "reference_answer": "甲方可提前 7 日单方解除；乙方提前解除需提前 30 日通知并承担已发生费用。",
+        "answer": "甲方有权提前 7 日书面通知乙方解除本合同，无需说明理由；乙方提前解除的，应提前 30 日书面通知并承担已发生的费用。",
+        "citations": [
+          "lease_007_c08"
+        ],
+        "gold": [
+          "lease_007_c08"
+        ],
+        "refused": false,
+        "confidence": 0.7981,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 0.5
+      },
+      {
+        "id": "P004",
+        "type": "factoid",
+        "answerable": true,
+        "question": "合作结束后，对方的内部资料还得继续不外传多久？",
+        "reference_answer": "永久保密，不因合同终止而终止。",
+        "answer": "双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "citations": [
+          "lease_009_c10"
+        ],
+        "gold": [
+          "lease_009_c10"
+        ],
+        "refused": false,
+        "confidence": 0.2746,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": null,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P005",
+        "type": "factoid",
+        "answerable": true,
+        "question": "签完合同先付总价的百分之几？",
+        "reference_answer": "合同总价的 50%。",
+        "answer": "合同签订后 5 个工作日内，甲方向乙方支付合同总价的 50% 作为预付款；货物验收合格后 15 日内支付剩余款项。",
+        "citations": [
+          "procurement_002_c03"
+        ],
+        "gold": [
+          "procurement_002_c03"
+        ],
+        "refused": false,
+        "confidence": 0.9901,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P006",
+        "type": "factoid",
+        "answerable": true,
+        "question": "下单后多久能把货送到？",
+        "reference_answer": "合同生效后 60 日内交付。",
+        "answer": "甲方应在收货后 10 个工作日内完成验收。",
+        "citations": [
+          "procurement_003_c05"
+        ],
+        "gold": [
+          "procurement_003_c04"
+        ],
+        "refused": false,
+        "confidence": 0.8066,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 0.0,
+        "citation_recall": 0.0,
+        "fact_coverage": 0.0,
+        "point_coverage": 0.0
+      },
+      {
+        "id": "P007",
+        "type": "factoid",
+        "answerable": true,
+        "question": "东西坏了，对方免费修多久？",
+        "reference_answer": "验收合格之日起 24 个月。",
+        "answer": "质保期为验收合格之日起 24 个月。",
+        "citations": [
+          "procurement_005_c06"
+        ],
+        "gold": [
+          "procurement_005_c06"
+        ],
+        "refused": false,
+        "confidence": 0.8999,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P008",
+        "type": "factoid",
+        "answerable": true,
+        "question": "如果这批货被别的公司告侵权，谁来担责？",
+        "reference_answer": "乙方负责处理并赔偿甲方直接损失。",
+        "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+        "citations": [],
+        "gold": [
+          "procurement_008_c09"
+        ],
+        "refused": true,
+        "confidence": 0.0,
+        "refusal_reason": "最高证据分数 0.01，低于阈值 0.25。",
+        "grounded": true,
+        "citation_precision": 0.0,
+        "citation_recall": 0.0,
+        "fact_coverage": null,
+        "point_coverage": 0.0
+      },
+      {
+        "id": "P009",
+        "type": "factoid",
+        "answerable": true,
+        "question": "每个月要给服务商多少钱？",
+        "reference_answer": "每月人民币 80,000.00 元（含税）。",
+        "answer": "服务费为每月人民币 80,000.00 元（含税）。",
+        "citations": [
+          "service_003_c03"
+        ],
+        "gold": [
+          "service_003_c03"
+        ],
+        "refused": false,
+        "confidence": 0.9637,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P010",
+        "type": "factoid",
+        "answerable": true,
+        "question": "做出来的方案和代码最后归谁？",
+        "reference_answer": "专门开发的交付成果归甲方所有，乙方保留既有工具和通用组件。",
+        "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+        "citations": [],
+        "gold": [
+          "service_006_c07"
+        ],
+        "refused": true,
+        "confidence": 0.0,
+        "refusal_reason": "条款缺少问题要求的取值类型：name。",
+        "grounded": true,
+        "citation_precision": 0.0,
+        "citation_recall": 0.0,
+        "fact_coverage": null,
+        "point_coverage": 0.0
+      },
+      {
+        "id": "P011",
+        "type": "comparison",
+        "answerable": true,
+        "question": "lease_001 和 lease_002 每个月各交多少钱、最晚几号交？",
+        "reference_answer": "lease_001：每月租金为人民币 48,000.00 元（含税）。乙方应于每月 15 日前以银行转账方式支付当月租金。\nlease_002：每月租金为人民币 25,000.00 元（含税）。乙方应于每月 30 日前以银行转账方式支付当月租金。",
+        "answer": "lease_001：每月租金为人民币 48,000.00 元（含税）。乙方应于每月 15 日前以银行转账方式支付当月租金。\nlease_002：每月租金为人民币 25,000.00 元（含税）。乙方应于每月 30 日前以银行转账方式支付当月租金。",
+        "citations": [
+          "lease_001_c03",
+          "lease_002_c03"
+        ],
+        "gold": [
+          "lease_001_c03",
+          "lease_002_c03"
+        ],
+        "refused": false,
+        "confidence": 0.6056,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P012",
+        "type": "comparison",
+        "answerable": true,
+        "question": "如果一方没按约定做，最多要赔多少，lease_005 和 lease_006 一样吗？",
+        "reference_answer": "lease_005：任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之三支付违约金。\nlease_006：任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之五支付违约金。",
+        "answer": "lease_005：任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之三支付违约金。\nlease_006：任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之五支付违约金。",
+        "citations": [
+          "lease_005_c07",
+          "lease_006_c07"
+        ],
+        "gold": [
+          "lease_005_c07",
+          "lease_006_c07"
+        ],
+        "refused": false,
+        "confidence": 0.3611,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P013",
+        "type": "comparison",
+        "answerable": true,
+        "question": "lease_008 和 lease_009 对合作结束后资料多久不能外传，要求一样吗？",
+        "reference_answer": "lease_008：双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。\nlease_009：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "answer": "lease_008：双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。\nlease_009：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "citations": [
+          "lease_008_c10",
+          "lease_009_c10"
+        ],
+        "gold": [
+          "lease_008_c10",
+          "lease_009_c10"
+        ],
+        "refused": false,
+        "confidence": 0.3007,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P014",
+        "type": "comparison",
+        "answerable": true,
+        "question": "procurement_001 和 procurement_002 的货款怎么付、先付多少，有什么不同？",
+        "reference_answer": "procurement_001：合同签订后 5 个工作日内，甲方向乙方支付合同总价的 30% 作为预付款；货物验收合格后 30 日内支付剩余款项。\nprocurement_002：合同签订后 5 个工作日内，甲方向乙方支付合同总价的 50% 作为预付款；货物验收合格后 15 日内支付剩余款项。",
+        "answer": "procurement_001：合同签订后 5 个工作日内，甲方向乙方支付合同总价的 30% 作为预付款；货物验收合格后 30 日内支付剩余款项。\nprocurement_002：合同签订后 5 个工作日内，甲方向乙方支付合同总价的 50% 作为预付款；货物验收合格后 15 日内支付剩余款项。",
+        "citations": [
+          "procurement_001_c03",
+          "procurement_002_c03"
+        ],
+        "gold": [
+          "procurement_001_c03",
+          "procurement_002_c03"
+        ],
+        "refused": false,
+        "confidence": 0.6646,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P015",
+        "type": "comparison",
+        "answerable": true,
+        "question": "procurement_004 和 procurement_005 对东西坏了免费修多久，约定有什么不同？",
+        "reference_answer": "procurement_004：质保期为验收合格之日起 6 个月。质保期内非因甲方原因造成的质量问题，乙方负责免费维修或更换。\nprocurement_005：质保期为验收合格之日起 24 个月。质保期内非因甲方原因造成的质量问题，乙方负责免费维修或更换。",
+        "answer": "procurement_004：质保期为验收合格之日起 6 个月。质保期内非因甲方原因造成的质量问题，乙方负责免费维修或更换。\nprocurement_005：质保期为验收合格之日起 24 个月。质保期内非因甲方原因造成的质量问题，乙方负责免费维修或更换。",
+        "citations": [
+          "procurement_004_c06",
+          "procurement_005_c06"
+        ],
+        "gold": [
+          "procurement_004_c06",
+          "procurement_005_c06"
+        ],
+        "refused": false,
+        "confidence": 0.7539,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P016",
+        "type": "comparison",
+        "answerable": true,
+        "question": "procurement_008 和 procurement_009 对合作结束后资料多久不能外传，要求一样吗？",
+        "reference_answer": "procurement_008：双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。\nprocurement_009：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "answer": "procurement_008：双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。\nprocurement_009：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "citations": [
+          "procurement_008_c10",
+          "procurement_009_c10"
+        ],
+        "gold": [
+          "procurement_008_c10",
+          "procurement_009_c10"
+        ],
+        "refused": false,
+        "confidence": 0.1319,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P017",
+        "type": "comparison",
+        "answerable": true,
+        "question": "service_001 和 service_002 各自负责做哪些事？",
+        "reference_answer": "service_001：乙方为甲方提供以下服务：财务系统日常运维、故障处理和月度巡检。服务地点为上海市浦东新区张江路 88 号。\nservice_002：乙方为甲方提供以下服务：文本分类、实体识别和图像框选标注。服务地点为上海市徐汇区漕溪北路 100 号。",
+        "answer": "service_001：乙方为甲方提供以下服务：财务系统日常运维、故障处理和月度巡检。服务地点为上海市浦东新区张江路 88 号。\nservice_002：乙方应指派具备相应资质的服务人员；如需更换服务人员，应提前 5 个工作日书面通知甲方。",
+        "citations": [
+          "service_001_c01",
+          "service_002_c06"
+        ],
+        "gold": [
+          "service_001_c01",
+          "service_002_c01"
+        ],
+        "refused": false,
+        "confidence": 0.0293,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 0.5,
+        "citation_recall": 0.5,
+        "fact_coverage": 0.75,
+        "point_coverage": 0.5
+      },
+      {
+        "id": "P018",
+        "type": "comparison",
+        "answerable": true,
+        "question": "service_004 和 service_005 收到发票后多久必须打款？",
+        "reference_answer": "service_004：服务费按月结算。甲方应在收到乙方发票后 30 日内支付当月服务费。\nservice_005：服务费按月结算。甲方应在收到乙方发票后 45 日内支付当月服务费。",
+        "answer": "service_004：服务费按月结算。甲方应在收到乙方发票后 30 日内支付当月服务费。\nservice_005：服务费按月结算。甲方应在收到乙方发票后 45 日内支付当月服务费。",
+        "citations": [
+          "service_004_c04",
+          "service_005_c04"
+        ],
+        "gold": [
+          "service_004_c04",
+          "service_005_c04"
+        ],
+        "refused": false,
+        "confidence": 0.8778,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P019",
+        "type": "comparison",
+        "answerable": true,
+        "question": "service_007 和 service_008 对合作结束后资料多久不能外传，要求一样吗？",
+        "reference_answer": "service_007：双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。\nservice_008：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "answer": "service_007：双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。\nservice_008：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "citations": [
+          "service_007_c08",
+          "service_008_c08"
+        ],
+        "gold": [
+          "service_007_c08",
+          "service_008_c08"
+        ],
+        "refused": false,
+        "confidence": 0.1366,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P020",
+        "type": "comparison",
+        "answerable": true,
+        "question": "service_009 和 service_010 在什么情况下可以提前结束合作？",
+        "reference_answer": "service_009：甲方有权提前 7 日书面通知乙方解除本合同，无需说明理由；乙方提前解除的，应提前 60 日书面通知并承担已发生的费用。\nservice_010：任何一方需提前解除本合同的，应提前 30 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "answer": "service_009：服务期满，本合同自动终止；双方如需续约，应另行签订书面协议。\nservice_010：任何一方需提前解除本合同的，应提前 30 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "citations": [
+          "service_009_c11",
+          "service_010_c10"
+        ],
+        "gold": [
+          "service_009_c10",
+          "service_010_c10"
+        ],
+        "refused": false,
+        "confidence": 0.1271,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 0.5,
+        "citation_recall": 0.5,
+        "fact_coverage": 0.6,
+        "point_coverage": 0.5
+      },
+      {
+        "id": "P021",
+        "type": "multi_hop",
+        "answerable": true,
+        "question": "如果租客拖着不交房租，合同规定要承担什么后果？房东在哪些情况下能把合同收回去？",
+        "reference_answer": "任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之五支付违约金。 解除方面：任何一方需提前解除本合同的，应提前 30 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "answer": "每月租金为人民币 48,000.00 元（含税）。乙方应于每月 15 日前以银行转账方式支付当月租金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之五支付违约金。任何一方需提前解除本合同的，应提前 30 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "citations": [
+          "lease_001_c03",
+          "lease_001_c07",
+          "lease_001_c08"
+        ],
+        "gold": [
+          "lease_001_c07",
+          "lease_001_c08"
+        ],
+        "refused": false,
+        "confidence": 0.7547,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 0.6666666666666666,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P022",
+        "type": "multi_hop",
+        "answerable": true,
+        "question": "如果到期后合同自己延续，下一阶段的租期和每月付的钱怎么定？",
+        "reference_answer": "租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。 期限：租赁期限为 24 个月，自 2026-02-01 起至 2028-02-01 止。 租金：每月租金为人民币 25,000.00 元（含税）。乙方应于每月 30 日前以银行转账方式支付当月租金。",
+        "answer": "租赁期限为 24 个月，自 2026-02-01 起至 2028-02-01 止。租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。每月租金为人民币 25,000.00 元（含税）。乙方应于每月 30 日前以银行转账方式支付当月租金。",
+        "citations": [
+          "lease_002_c02",
+          "lease_002_c03",
+          "lease_002_c09"
+        ],
+        "gold": [
+          "lease_002_c02",
+          "lease_002_c03",
+          "lease_002_c09"
+        ],
+        "refused": false,
+        "confidence": 0.4902,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P023",
+        "type": "multi_hop",
+        "answerable": true,
+        "question": "如果到期后合同自己延续，下一阶段的租期和每月付的钱怎么定？",
+        "reference_answer": "租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。 期限：租赁期限为 18 个月，自 2026-08-01 起至 2028-02-01 止。 租金：每月租金为人民币 30,000.00 元（含税）。乙方应于每月 20 日前以银行转账方式支付当月租金。",
+        "answer": "租赁期限为 18 个月，自 2026-08-01 起至 2028-02-01 止。租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。每月租金为人民币 30,000.00 元（含税）。乙方应于每月 20 日前以银行转账方式支付当月租金。",
+        "citations": [
+          "lease_008_c02",
+          "lease_008_c03",
+          "lease_008_c09"
+        ],
+        "gold": [
+          "lease_008_c02",
+          "lease_008_c03",
+          "lease_008_c09"
+        ],
+        "refused": false,
+        "confidence": 0.4902,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P024",
+        "type": "multi_hop",
+        "answerable": true,
+        "question": "如果送来的货不合格，买方可以怎么处理？卖方要不要为此担责？",
+        "reference_answer": "甲方应在收货后 10 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货或减少价款。 违约责任：乙方逾期交货的，每逾期一日按未交付货物金额的万分之三支付违约金。任何一方违约的，应赔偿守约方因此遭受的全部损失，赔偿金额不受限制。",
+        "answer": "甲方应在收货后 10 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货或减少价款。乙方逾期交货的，每逾期一日按未交付货物金额的万分之三支付违约金。任何一方违约的，应赔偿守约方因此遭受的全部损失，赔偿金额不受限制。",
+        "citations": [
+          "procurement_001_c05",
+          "procurement_001_c07"
+        ],
+        "gold": [
+          "procurement_001_c05",
+          "procurement_001_c07"
+        ],
+        "refused": false,
+        "confidence": 0.8799,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P025",
+        "type": "multi_hop",
+        "answerable": true,
+        "question": "如果卖方晚送到，要承担什么后果？什么情况下买方可以终止合同？",
+        "reference_answer": "乙方应于合同生效后 30 日内将全部货物交付至甲方指定地点。 违约责任：乙方逾期交货的，每逾期一日按未交付货物金额的万分之五支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同总价。 解除：任何一方需提前解除本合同的，应提前 30 日书面通知对方。乙方交付的货物连续两次验收不合格的，甲方有权解除合同。",
+        "answer": "乙方应于合同生效后 30 日内将全部货物交付至甲方指定地点。乙方逾期交货的，每逾期一日按未交付货物金额的万分之五支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同总价。任何一方需提前解除本合同的，应提前 30 日书面通知对方。乙方交付的货物连续两次验收不合格的，甲方有权解除合同。",
+        "citations": [
+          "procurement_002_c04",
+          "procurement_002_c07",
+          "procurement_002_c08"
+        ],
+        "gold": [
+          "procurement_002_c04",
+          "procurement_002_c07",
+          "procurement_002_c08"
+        ],
+        "refused": false,
+        "confidence": 0.8933,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P026",
+        "type": "multi_hop",
+        "answerable": true,
+        "question": "如果这批货被别的公司告侵权，卖方要承担什么责任？",
+        "reference_answer": "乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。如发生第三方主张，乙方应负责处理并赔偿甲方因此遭受的直接损失。 违约责任：乙方逾期交货的，每逾期一日按未交付货物金额的万分之三支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同总价。",
+        "answer": "乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。如发生第三方主张，乙方应负责处理并赔偿甲方因此遭受的直接损失。乙方逾期交货的，每逾期一日按未交付货物金额的万分之三支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同总价。",
+        "citations": [
+          "procurement_003_c07",
+          "procurement_003_c09"
+        ],
+        "gold": [
+          "procurement_003_c07",
+          "procurement_003_c09"
+        ],
+        "refused": false,
+        "confidence": 0.6114,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P027",
+        "type": "multi_hop",
+        "answerable": true,
+        "question": "如果服务经常中断、达不到承诺，服务商要承担什么后果？什么情况下可以终止合同？",
+        "reference_answer": "乙方应保证服务可用性不低于 99.9%；发生服务故障的，应在 4 小时内响应并开始处理。 违约责任：乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。 解除：任何一方需提前解除本合同的，应提前 60 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "answer": "乙方应保证服务可用性不低于 99.9%；发生服务故障的，应在 4 小时内响应并开始处理。乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。任何一方需提前解除本合同的，应提前 60 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "citations": [
+          "service_001_c05",
+          "service_001_c09",
+          "service_001_c10"
+        ],
+        "gold": [
+          "service_001_c05",
+          "service_001_c09",
+          "service_001_c10"
+        ],
+        "refused": false,
+        "confidence": 0.8061,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P028",
+        "type": "multi_hop",
+        "answerable": true,
+        "question": "项目做出来的成果最后归谁？合作结束后资料还要不要继续不外传？",
+        "reference_answer": "乙方为履行本合同专门开发的交付成果，其知识产权归甲方所有；乙方保留其既有工具、通用组件和方法论的权利。 保密：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "answer": "乙方为履行本合同专门开发的交付成果，其知识产权归甲方所有；乙方保留其既有工具、通用组件和方法论的权利。双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "citations": [
+          "service_002_c07",
+          "service_002_c08"
+        ],
+        "gold": [
+          "service_002_c07",
+          "service_002_c08"
+        ],
+        "refused": false,
+        "confidence": 0.355,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": null,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P029",
+        "type": "multi_hop",
+        "answerable": true,
+        "question": "如果服务经常中断、达不到承诺，服务商要承担什么后果？什么情况下可以终止合同？",
+        "reference_answer": "乙方应保证服务可用性不低于 99.9%；发生服务故障的，应在 4 小时内响应并开始处理。 违约责任：乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。 解除：任何一方需提前解除本合同的，应提前 30 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "answer": "乙方应保证服务可用性不低于 99.9%；发生服务故障的，应在 4 小时内响应并开始处理。乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。任何一方需提前解除本合同的，应提前 30 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "citations": [
+          "service_007_c05",
+          "service_007_c09",
+          "service_007_c10"
+        ],
+        "gold": [
+          "service_007_c05",
+          "service_007_c09",
+          "service_007_c10"
+        ],
+        "refused": false,
+        "confidence": 0.8061,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P030",
+        "type": "multi_hop",
+        "answerable": true,
+        "question": "项目做出来的成果最后归谁？合作结束后资料还要不要继续不外传？",
+        "reference_answer": "乙方为履行本合同开发的交付成果，其知识产权归乙方所有；甲方在合同期内享有非独占使用权。 保密：双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。",
+        "answer": "乙方为履行本合同开发的交付成果，其知识产权归乙方所有；甲方在合同期内享有非独占使用权。双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。",
+        "citations": [
+          "service_010_c07",
+          "service_010_c08"
+        ],
+        "gold": [
+          "service_010_c07",
+          "service_010_c08"
+        ],
+        "refused": false,
+        "confidence": 0.4394,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      }
+    ],
+    "bge": [
+      {
+        "id": "P001",
+        "type": "factoid",
+        "answerable": true,
+        "question": "我每个月要付给房东多少钱？",
+        "reference_answer": "每月租金人民币 25,000.00 元（含税）。",
+        "answer": "每月租金为人民币 25,000.00 元（含税）。",
+        "citations": [
+          "lease_002_c03"
+        ],
+        "gold": [
+          "lease_002_c03"
+        ],
+        "refused": false,
+        "confidence": 0.8451,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P002",
+        "type": "factoid",
+        "answerable": true,
+        "question": "房租最晚每个月几号交？",
+        "reference_answer": "每月 10 日前支付。",
+        "answer": "乙方应于每月 10 日前以银行转账方式支付当月租金。",
+        "citations": [
+          "lease_004_c03"
+        ],
+        "gold": [
+          "lease_004_c03"
+        ],
+        "refused": false,
+        "confidence": 0.6208,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P003",
+        "type": "factoid",
+        "answerable": true,
+        "question": "如果我想提前退租，要提前多久跟对方打招呼？",
+        "reference_answer": "甲方可提前 7 日单方解除；乙方提前解除需提前 30 日通知并承担已发生费用。",
+        "answer": "甲方有权提前 7 日书面通知乙方解除本合同，无需说明理由；乙方提前解除的，应提前 30 日书面通知并承担已发生的费用。",
+        "citations": [
+          "lease_007_c08"
+        ],
+        "gold": [
+          "lease_007_c08"
+        ],
+        "refused": false,
+        "confidence": 0.7981,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 0.5
+      },
+      {
+        "id": "P004",
+        "type": "factoid",
+        "answerable": true,
+        "question": "合作结束后，对方的内部资料还得继续不外传多久？",
+        "reference_answer": "永久保密，不因合同终止而终止。",
+        "answer": "双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "citations": [
+          "lease_009_c10"
+        ],
+        "gold": [
+          "lease_009_c10"
+        ],
+        "refused": false,
+        "confidence": 0.2746,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": null,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P005",
+        "type": "factoid",
+        "answerable": true,
+        "question": "签完合同先付总价的百分之几？",
+        "reference_answer": "合同总价的 50%。",
+        "answer": "合同签订后 5 个工作日内，甲方向乙方支付合同总价的 50% 作为预付款；货物验收合格后 15 日内支付剩余款项。",
+        "citations": [
+          "procurement_002_c03"
+        ],
+        "gold": [
+          "procurement_002_c03"
+        ],
+        "refused": false,
+        "confidence": 0.9901,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P006",
+        "type": "factoid",
+        "answerable": true,
+        "question": "下单后多久能把货送到？",
+        "reference_answer": "合同生效后 60 日内交付。",
+        "answer": "乙方应于合同生效后 60 日内将全部货物交付至甲方指定地点。",
+        "citations": [
+          "procurement_003_c04"
+        ],
+        "gold": [
+          "procurement_003_c04"
+        ],
+        "refused": false,
+        "confidence": 0.9783,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P007",
+        "type": "factoid",
+        "answerable": true,
+        "question": "东西坏了，对方免费修多久？",
+        "reference_answer": "验收合格之日起 24 个月。",
+        "answer": "质保期为验收合格之日起 24 个月。",
+        "citations": [
+          "procurement_005_c06"
+        ],
+        "gold": [
+          "procurement_005_c06"
+        ],
+        "refused": false,
+        "confidence": 0.8999,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P008",
+        "type": "factoid",
+        "answerable": true,
+        "question": "如果这批货被别的公司告侵权，谁来担责？",
+        "reference_answer": "乙方负责处理并赔偿甲方直接损失。",
+        "answer": "乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。如发生第三方主张，乙方应负责处理并赔偿甲方因此遭受的直接损失。",
+        "citations": [
+          "procurement_008_c09"
+        ],
+        "gold": [
+          "procurement_008_c09"
+        ],
+        "refused": false,
+        "confidence": 0.3679,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": null,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P009",
+        "type": "factoid",
+        "answerable": true,
+        "question": "每个月要给服务商多少钱？",
+        "reference_answer": "每月人民币 80,000.00 元（含税）。",
+        "answer": "服务费为每月人民币 80,000.00 元（含税）。",
+        "citations": [
+          "service_003_c03"
+        ],
+        "gold": [
+          "service_003_c03"
+        ],
+        "refused": false,
+        "confidence": 0.9637,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P010",
+        "type": "factoid",
+        "answerable": true,
+        "question": "做出来的方案和代码最后归谁？",
+        "reference_answer": "专门开发的交付成果归甲方所有，乙方保留既有工具和通用组件。",
+        "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+        "citations": [],
+        "gold": [
+          "service_006_c07"
+        ],
+        "refused": true,
+        "confidence": 0.0,
+        "refusal_reason": "条款缺少问题要求的取值类型：name。",
+        "grounded": true,
+        "citation_precision": 0.0,
+        "citation_recall": 0.0,
+        "fact_coverage": null,
+        "point_coverage": 0.0
+      },
+      {
+        "id": "P011",
+        "type": "comparison",
+        "answerable": true,
+        "question": "lease_001 和 lease_002 每个月各交多少钱、最晚几号交？",
+        "reference_answer": "lease_001：每月租金为人民币 48,000.00 元（含税）。乙方应于每月 15 日前以银行转账方式支付当月租金。\nlease_002：每月租金为人民币 25,000.00 元（含税）。乙方应于每月 30 日前以银行转账方式支付当月租金。",
+        "answer": "lease_001：每月租金为人民币 48,000.00 元（含税）。乙方应于每月 15 日前以银行转账方式支付当月租金。\nlease_002：每月租金为人民币 25,000.00 元（含税）。乙方应于每月 30 日前以银行转账方式支付当月租金。",
+        "citations": [
+          "lease_001_c03",
+          "lease_002_c03"
+        ],
+        "gold": [
+          "lease_001_c03",
+          "lease_002_c03"
+        ],
+        "refused": false,
+        "confidence": 0.6056,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P012",
+        "type": "comparison",
+        "answerable": true,
+        "question": "如果一方没按约定做，最多要赔多少，lease_005 和 lease_006 一样吗？",
+        "reference_answer": "lease_005：任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之三支付违约金。\nlease_006：任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之五支付违约金。",
+        "answer": "lease_005：任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之三支付违约金。\nlease_006：任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之五支付违约金。",
+        "citations": [
+          "lease_005_c07",
+          "lease_006_c07"
+        ],
+        "gold": [
+          "lease_005_c07",
+          "lease_006_c07"
+        ],
+        "refused": false,
+        "confidence": 0.3611,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P013",
+        "type": "comparison",
+        "answerable": true,
+        "question": "lease_008 和 lease_009 对合作结束后资料多久不能外传，要求一样吗？",
+        "reference_answer": "lease_008：双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。\nlease_009：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "answer": "lease_008：双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。\nlease_009：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "citations": [
+          "lease_008_c10",
+          "lease_009_c10"
+        ],
+        "gold": [
+          "lease_008_c10",
+          "lease_009_c10"
+        ],
+        "refused": false,
+        "confidence": 0.3007,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P014",
+        "type": "comparison",
+        "answerable": true,
+        "question": "procurement_001 和 procurement_002 的货款怎么付、先付多少，有什么不同？",
+        "reference_answer": "procurement_001：合同签订后 5 个工作日内，甲方向乙方支付合同总价的 30% 作为预付款；货物验收合格后 30 日内支付剩余款项。\nprocurement_002：合同签订后 5 个工作日内，甲方向乙方支付合同总价的 50% 作为预付款；货物验收合格后 15 日内支付剩余款项。",
+        "answer": "procurement_001：合同签订后 5 个工作日内，甲方向乙方支付合同总价的 30% 作为预付款；货物验收合格后 30 日内支付剩余款项。\nprocurement_002：合同签订后 5 个工作日内，甲方向乙方支付合同总价的 50% 作为预付款；货物验收合格后 15 日内支付剩余款项。",
+        "citations": [
+          "procurement_001_c03",
+          "procurement_002_c03"
+        ],
+        "gold": [
+          "procurement_001_c03",
+          "procurement_002_c03"
+        ],
+        "refused": false,
+        "confidence": 0.6646,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P015",
+        "type": "comparison",
+        "answerable": true,
+        "question": "procurement_004 和 procurement_005 对东西坏了免费修多久，约定有什么不同？",
+        "reference_answer": "procurement_004：质保期为验收合格之日起 6 个月。质保期内非因甲方原因造成的质量问题，乙方负责免费维修或更换。\nprocurement_005：质保期为验收合格之日起 24 个月。质保期内非因甲方原因造成的质量问题，乙方负责免费维修或更换。",
+        "answer": "procurement_004：质保期为验收合格之日起 6 个月。质保期内非因甲方原因造成的质量问题，乙方负责免费维修或更换。\nprocurement_005：质保期为验收合格之日起 24 个月。质保期内非因甲方原因造成的质量问题，乙方负责免费维修或更换。",
+        "citations": [
+          "procurement_004_c06",
+          "procurement_005_c06"
+        ],
+        "gold": [
+          "procurement_004_c06",
+          "procurement_005_c06"
+        ],
+        "refused": false,
+        "confidence": 0.7539,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P016",
+        "type": "comparison",
+        "answerable": true,
+        "question": "procurement_008 和 procurement_009 对合作结束后资料多久不能外传，要求一样吗？",
+        "reference_answer": "procurement_008：双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。\nprocurement_009：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "answer": "procurement_008：双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。\nprocurement_009：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "citations": [
+          "procurement_008_c10",
+          "procurement_009_c10"
+        ],
+        "gold": [
+          "procurement_008_c10",
+          "procurement_009_c10"
+        ],
+        "refused": false,
+        "confidence": 0.1319,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P017",
+        "type": "comparison",
+        "answerable": true,
+        "question": "service_001 和 service_002 各自负责做哪些事？",
+        "reference_answer": "service_001：乙方为甲方提供以下服务：财务系统日常运维、故障处理和月度巡检。服务地点为上海市浦东新区张江路 88 号。\nservice_002：乙方为甲方提供以下服务：文本分类、实体识别和图像框选标注。服务地点为上海市徐汇区漕溪北路 100 号。",
+        "answer": "service_001：乙方为甲方提供以下服务：财务系统日常运维、故障处理和月度巡检。服务地点为上海市浦东新区张江路 88 号。\nservice_002：乙方应指派具备相应资质的服务人员；如需更换服务人员，应提前 5 个工作日书面通知甲方。",
+        "citations": [
+          "service_001_c01",
+          "service_002_c06"
+        ],
+        "gold": [
+          "service_001_c01",
+          "service_002_c01"
+        ],
+        "refused": false,
+        "confidence": 0.0293,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 0.5,
+        "citation_recall": 0.5,
+        "fact_coverage": 0.75,
+        "point_coverage": 0.5
+      },
+      {
+        "id": "P018",
+        "type": "comparison",
+        "answerable": true,
+        "question": "service_004 和 service_005 收到发票后多久必须打款？",
+        "reference_answer": "service_004：服务费按月结算。甲方应在收到乙方发票后 30 日内支付当月服务费。\nservice_005：服务费按月结算。甲方应在收到乙方发票后 45 日内支付当月服务费。",
+        "answer": "service_004：服务费按月结算。甲方应在收到乙方发票后 30 日内支付当月服务费。\nservice_005：服务费按月结算。甲方应在收到乙方发票后 45 日内支付当月服务费。",
+        "citations": [
+          "service_004_c04",
+          "service_005_c04"
+        ],
+        "gold": [
+          "service_004_c04",
+          "service_005_c04"
+        ],
+        "refused": false,
+        "confidence": 0.8778,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P019",
+        "type": "comparison",
+        "answerable": true,
+        "question": "service_007 和 service_008 对合作结束后资料多久不能外传，要求一样吗？",
+        "reference_answer": "service_007：双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。\nservice_008：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "answer": "service_007：双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。\nservice_008：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "citations": [
+          "service_007_c08",
+          "service_008_c08"
+        ],
+        "gold": [
+          "service_007_c08",
+          "service_008_c08"
+        ],
+        "refused": false,
+        "confidence": 0.1366,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P020",
+        "type": "comparison",
+        "answerable": true,
+        "question": "service_009 和 service_010 在什么情况下可以提前结束合作？",
+        "reference_answer": "service_009：甲方有权提前 7 日书面通知乙方解除本合同，无需说明理由；乙方提前解除的，应提前 60 日书面通知并承担已发生的费用。\nservice_010：任何一方需提前解除本合同的，应提前 30 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "answer": "service_009：服务期满，本合同自动终止；双方如需续约，应另行签订书面协议。\nservice_010：任何一方需提前解除本合同的，应提前 30 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "citations": [
+          "service_009_c11",
+          "service_010_c10"
+        ],
+        "gold": [
+          "service_009_c10",
+          "service_010_c10"
+        ],
+        "refused": false,
+        "confidence": 0.1271,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 0.5,
+        "citation_recall": 0.5,
+        "fact_coverage": 0.6,
+        "point_coverage": 0.5
+      },
+      {
+        "id": "P021",
+        "type": "multi_hop",
+        "answerable": true,
+        "question": "如果租客拖着不交房租，合同规定要承担什么后果？房东在哪些情况下能把合同收回去？",
+        "reference_answer": "任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之五支付违约金。 解除方面：任何一方需提前解除本合同的，应提前 30 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "answer": "每月租金为人民币 48,000.00 元（含税）。乙方应于每月 15 日前以银行转账方式支付当月租金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之五支付违约金。任何一方需提前解除本合同的，应提前 30 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "citations": [
+          "lease_001_c03",
+          "lease_001_c07",
+          "lease_001_c08"
+        ],
+        "gold": [
+          "lease_001_c07",
+          "lease_001_c08"
+        ],
+        "refused": false,
+        "confidence": 0.7547,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 0.6666666666666666,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P022",
+        "type": "multi_hop",
+        "answerable": true,
+        "question": "如果到期后合同自己延续，下一阶段的租期和每月付的钱怎么定？",
+        "reference_answer": "租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。 期限：租赁期限为 24 个月，自 2026-02-01 起至 2028-02-01 止。 租金：每月租金为人民币 25,000.00 元（含税）。乙方应于每月 30 日前以银行转账方式支付当月租金。",
+        "answer": "租赁期限为 24 个月，自 2026-02-01 起至 2028-02-01 止。租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。每月租金为人民币 25,000.00 元（含税）。乙方应于每月 30 日前以银行转账方式支付当月租金。",
+        "citations": [
+          "lease_002_c02",
+          "lease_002_c03",
+          "lease_002_c09"
+        ],
+        "gold": [
+          "lease_002_c02",
+          "lease_002_c03",
+          "lease_002_c09"
+        ],
+        "refused": false,
+        "confidence": 0.4902,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P023",
+        "type": "multi_hop",
+        "answerable": true,
+        "question": "如果到期后合同自己延续，下一阶段的租期和每月付的钱怎么定？",
+        "reference_answer": "租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。 期限：租赁期限为 18 个月，自 2026-08-01 起至 2028-02-01 止。 租金：每月租金为人民币 30,000.00 元（含税）。乙方应于每月 20 日前以银行转账方式支付当月租金。",
+        "answer": "租赁期限为 18 个月，自 2026-08-01 起至 2028-02-01 止。租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。每月租金为人民币 30,000.00 元（含税）。乙方应于每月 20 日前以银行转账方式支付当月租金。",
+        "citations": [
+          "lease_008_c02",
+          "lease_008_c03",
+          "lease_008_c09"
+        ],
+        "gold": [
+          "lease_008_c02",
+          "lease_008_c03",
+          "lease_008_c09"
+        ],
+        "refused": false,
+        "confidence": 0.4902,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P024",
+        "type": "multi_hop",
+        "answerable": true,
+        "question": "如果送来的货不合格，买方可以怎么处理？卖方要不要为此担责？",
+        "reference_answer": "甲方应在收货后 10 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货或减少价款。 违约责任：乙方逾期交货的，每逾期一日按未交付货物金额的万分之三支付违约金。任何一方违约的，应赔偿守约方因此遭受的全部损失，赔偿金额不受限制。",
+        "answer": "甲方应在收货后 10 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货或减少价款。乙方逾期交货的，每逾期一日按未交付货物金额的万分之三支付违约金。任何一方违约的，应赔偿守约方因此遭受的全部损失，赔偿金额不受限制。",
+        "citations": [
+          "procurement_001_c05",
+          "procurement_001_c07"
+        ],
+        "gold": [
+          "procurement_001_c05",
+          "procurement_001_c07"
+        ],
+        "refused": false,
+        "confidence": 0.8799,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P025",
+        "type": "multi_hop",
+        "answerable": true,
+        "question": "如果卖方晚送到，要承担什么后果？什么情况下买方可以终止合同？",
+        "reference_answer": "乙方应于合同生效后 30 日内将全部货物交付至甲方指定地点。 违约责任：乙方逾期交货的，每逾期一日按未交付货物金额的万分之五支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同总价。 解除：任何一方需提前解除本合同的，应提前 30 日书面通知对方。乙方交付的货物连续两次验收不合格的，甲方有权解除合同。",
+        "answer": "乙方应于合同生效后 30 日内将全部货物交付至甲方指定地点。乙方逾期交货的，每逾期一日按未交付货物金额的万分之五支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同总价。任何一方需提前解除本合同的，应提前 30 日书面通知对方。乙方交付的货物连续两次验收不合格的，甲方有权解除合同。",
+        "citations": [
+          "procurement_002_c04",
+          "procurement_002_c07",
+          "procurement_002_c08"
+        ],
+        "gold": [
+          "procurement_002_c04",
+          "procurement_002_c07",
+          "procurement_002_c08"
+        ],
+        "refused": false,
+        "confidence": 0.8933,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P026",
+        "type": "multi_hop",
+        "answerable": true,
+        "question": "如果这批货被别的公司告侵权，卖方要承担什么责任？",
+        "reference_answer": "乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。如发生第三方主张，乙方应负责处理并赔偿甲方因此遭受的直接损失。 违约责任：乙方逾期交货的，每逾期一日按未交付货物金额的万分之三支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同总价。",
+        "answer": "乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。如发生第三方主张，乙方应负责处理并赔偿甲方因此遭受的直接损失。乙方逾期交货的，每逾期一日按未交付货物金额的万分之三支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同总价。",
+        "citations": [
+          "procurement_003_c07",
+          "procurement_003_c09"
+        ],
+        "gold": [
+          "procurement_003_c07",
+          "procurement_003_c09"
+        ],
+        "refused": false,
+        "confidence": 0.6114,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P027",
+        "type": "multi_hop",
+        "answerable": true,
+        "question": "如果服务经常中断、达不到承诺，服务商要承担什么后果？什么情况下可以终止合同？",
+        "reference_answer": "乙方应保证服务可用性不低于 99.9%；发生服务故障的，应在 4 小时内响应并开始处理。 违约责任：乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。 解除：任何一方需提前解除本合同的，应提前 60 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "answer": "乙方应保证服务可用性不低于 99.9%；发生服务故障的，应在 4 小时内响应并开始处理。乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。任何一方需提前解除本合同的，应提前 60 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "citations": [
+          "service_001_c05",
+          "service_001_c09",
+          "service_001_c10"
+        ],
+        "gold": [
+          "service_001_c05",
+          "service_001_c09",
+          "service_001_c10"
+        ],
+        "refused": false,
+        "confidence": 0.8061,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P028",
+        "type": "multi_hop",
+        "answerable": true,
+        "question": "项目做出来的成果最后归谁？合作结束后资料还要不要继续不外传？",
+        "reference_answer": "乙方为履行本合同专门开发的交付成果，其知识产权归甲方所有；乙方保留其既有工具、通用组件和方法论的权利。 保密：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "answer": "乙方为履行本合同专门开发的交付成果，其知识产权归甲方所有；乙方保留其既有工具、通用组件和方法论的权利。双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "citations": [
+          "service_002_c07",
+          "service_002_c08"
+        ],
+        "gold": [
+          "service_002_c07",
+          "service_002_c08"
+        ],
+        "refused": false,
+        "confidence": 0.355,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": null,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P029",
+        "type": "multi_hop",
+        "answerable": true,
+        "question": "如果服务经常中断、达不到承诺，服务商要承担什么后果？什么情况下可以终止合同？",
+        "reference_answer": "乙方应保证服务可用性不低于 99.9%；发生服务故障的，应在 4 小时内响应并开始处理。 违约责任：乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。 解除：任何一方需提前解除本合同的，应提前 30 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "answer": "乙方应保证服务可用性不低于 99.9%；发生服务故障的，应在 4 小时内响应并开始处理。乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。任何一方需提前解除本合同的，应提前 30 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "citations": [
+          "service_007_c05",
+          "service_007_c09",
+          "service_007_c10"
+        ],
+        "gold": [
+          "service_007_c05",
+          "service_007_c09",
+          "service_007_c10"
+        ],
+        "refused": false,
+        "confidence": 0.8061,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      },
+      {
+        "id": "P030",
+        "type": "multi_hop",
+        "answerable": true,
+        "question": "项目做出来的成果最后归谁？合作结束后资料还要不要继续不外传？",
+        "reference_answer": "乙方为履行本合同开发的交付成果，其知识产权归乙方所有；甲方在合同期内享有非独占使用权。 保密：双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。",
+        "answer": "乙方为履行本合同开发的交付成果，其知识产权归乙方所有；甲方在合同期内享有非独占使用权。双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。",
+        "citations": [
+          "service_010_c07",
+          "service_010_c08"
+        ],
+        "gold": [
+          "service_010_c07",
+          "service_010_c08"
+        ],
+        "refused": false,
+        "confidence": 0.4394,
+        "refusal_reason": null,
+        "grounded": true,
+        "citation_precision": 1.0,
+        "citation_recall": 1.0,
+        "fact_coverage": 1.0,
+        "point_coverage": 1.0
+      }
+    ]
+  }
+}

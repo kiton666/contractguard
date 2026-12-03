@@ -1,0 +1,422 @@
+[
+  {
+    "id": "PU001",
+    "source_id": "Q091",
+    "type": "unanswerable",
+    "contract_ids": [
+      "lease_001"
+    ],
+    "question": "设备真出事走保险的话，我们自己要先掏多少？",
+    "original_question": "合同是否约定了设备保险的免赔额？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU002",
+    "source_id": "Q092",
+    "type": "unanswerable",
+    "contract_ids": [
+      "lease_002"
+    ],
+    "question": "合同里登记设备编号和保单号了吗？",
+    "original_question": "合同是否约定了设备序列号和保险单号？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU003",
+    "source_id": "Q093",
+    "type": "unanswerable",
+    "contract_ids": [
+      "lease_003"
+    ],
+    "question": "遇到不可抗力，房租能减多少？",
+    "original_question": "合同是否约定了不可抗力发生后的租金减免比例？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU004",
+    "source_id": "Q094",
+    "type": "unanswerable",
+    "contract_ids": [
+      "lease_004"
+    ],
+    "question": "提前退租的话，装修花的钱会补给我们吗？",
+    "original_question": "合同是否约定了提前终止时的装修补偿金额？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU005",
+    "source_id": "Q095",
+    "type": "unanswerable",
+    "contract_ids": [
+      "lease_005"
+    ],
+    "question": "搬设备产生的费用谁出？",
+    "original_question": "合同是否约定了设备搬迁费用由谁承担？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU006",
+    "source_id": "Q096",
+    "type": "unanswerable",
+    "contract_ids": [
+      "lease_006"
+    ],
+    "question": "租到期后想把设备买下来，价格怎么算？",
+    "original_question": "合同是否约定了租赁期满后的购买价格？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU007",
+    "source_id": "Q097",
+    "type": "unanswerable",
+    "contract_ids": [
+      "lease_007"
+    ],
+    "question": "合同里有写担保人是谁吗？",
+    "original_question": "合同是否约定了第三方担保人的姓名？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU008",
+    "source_id": "Q098",
+    "type": "unanswerable",
+    "contract_ids": [
+      "lease_008"
+    ],
+    "question": "设备保险按多少钱投保的？",
+    "original_question": "合同是否约定了设备保险的投保金额？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU009",
+    "source_id": "Q099",
+    "type": "unanswerable",
+    "contract_ids": [
+      "lease_009"
+    ],
+    "question": "仲裁的话，仲裁员是谁？",
+    "original_question": "合同是否约定了争议解决的仲裁员姓名？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU010",
+    "source_id": "Q100",
+    "type": "unanswerable",
+    "contract_ids": [
+      "lease_010"
+    ],
+    "question": "设备平时多久保养一次？",
+    "original_question": "合同是否约定了设备日常保养的具体频次？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU011",
+    "source_id": "Q101",
+    "type": "unanswerable",
+    "contract_ids": [
+      "procurement_001"
+    ],
+    "question": "原材料涨价的话，合同价按什么公式调？",
+    "original_question": "合同是否约定了原材料价格波动的调价公式？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU012",
+    "source_id": "Q102",
+    "type": "unanswerable",
+    "contract_ids": [
+      "procurement_002"
+    ],
+    "question": "运输保险的保额是多少？",
+    "original_question": "合同是否约定了货物运输保险的投保金额？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU013",
+    "source_id": "Q103",
+    "type": "unanswerable",
+    "contract_ids": [
+      "procurement_003"
+    ],
+    "question": "乙方这个项目的负责人是谁，怎么联系？",
+    "original_question": "合同是否约定了乙方项目负责人的姓名和联系方式？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU014",
+    "source_id": "Q104",
+    "type": "unanswerable",
+    "contract_ids": [
+      "procurement_004"
+    ],
+    "question": "验收不合格的话，返工要在几天内完成？",
+    "original_question": "合同是否约定了验收不合格后的具体返工期限？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU015",
+    "source_id": "Q105",
+    "type": "unanswerable",
+    "contract_ids": [
+      "procurement_005"
+    ],
+    "question": "质保到期后继续延保要交多少钱？",
+    "original_question": "合同是否约定了质保期后的延保费用？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU016",
+    "source_id": "Q106",
+    "type": "unanswerable",
+    "contract_ids": [
+      "procurement_006"
+    ],
+    "question": "甲方找第三方来做最终验收，按什么标准？",
+    "original_question": "合同是否约定了甲方指定第三方的最终验收标准？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU017",
+    "source_id": "Q107",
+    "type": "unanswerable",
+    "contract_ids": [
+      "procurement_007"
+    ],
+    "question": "设备安装调试要另外收多少钱？",
+    "original_question": "合同是否约定了货物安装调试的具体费用？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU018",
+    "source_id": "Q108",
+    "type": "unanswerable",
+    "contract_ids": [
+      "procurement_008"
+    ],
+    "question": "乙方派来的人做不做背景调查？",
+    "original_question": "合同是否约定了乙方员工的背景调查要求？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU019",
+    "source_id": "Q109",
+    "type": "unanswerable",
+    "contract_ids": [
+      "procurement_009"
+    ],
+    "question": "如果走仲裁，仲裁员是谁？",
+    "original_question": "合同是否约定了争议解决的仲裁员姓名？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU020",
+    "source_id": "Q110",
+    "type": "unanswerable",
+    "contract_ids": [
+      "procurement_010"
+    ],
+    "question": "乙方晚交货的话，甲方必须在多久内提出解除合同？",
+    "original_question": "合同是否约定了乙方逾期交货时甲方的合同解除权行使期限？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU021",
+    "source_id": "Q111",
+    "type": "unanswerable",
+    "contract_ids": [
+      "service_001"
+    ],
+    "question": "服务人员是谁，身份证号写进合同了吗？",
+    "original_question": "合同是否约定了服务人员的具体姓名和身份证号？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU022",
+    "source_id": "Q112",
+    "type": "unanswerable",
+    "contract_ids": [
+      "service_002"
+    ],
+    "question": "服务断了超过一天，能赔多少钱？",
+    "original_question": "合同是否约定了服务中断超过 24 小时的赔偿金额？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU023",
+    "source_id": "Q113",
+    "type": "unanswerable",
+    "contract_ids": [
+      "service_003"
+    ],
+    "question": "服务团队在哪里办公？",
+    "original_question": "合同是否约定了服务团队的办公地点？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU024",
+    "source_id": "Q114",
+    "type": "unanswerable",
+    "contract_ids": [
+      "service_004"
+    ],
+    "question": "我们的数据多久备份一次？",
+    "original_question": "合同是否约定了甲方数据备份的具体频率？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU025",
+    "source_id": "Q115",
+    "type": "unanswerable",
+    "contract_ids": [
+      "service_005"
+    ],
+    "question": "分包商具体是哪家公司？",
+    "original_question": "合同是否约定了乙方分包商的名称？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU026",
+    "source_id": "Q116",
+    "type": "unanswerable",
+    "contract_ids": [
+      "service_006"
+    ],
+    "question": "服务结束后做交接，要付多少交接费？",
+    "original_question": "合同是否约定了服务期满后的交接费用？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU027",
+    "source_id": "Q117",
+    "type": "unanswerable",
+    "contract_ids": [
+      "service_007"
+    ],
+    "question": "服务人员做背景调查吗？",
+    "original_question": "合同是否约定了服务人员的背景调查要求？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU028",
+    "source_id": "Q118",
+    "type": "unanswerable",
+    "contract_ids": [
+      "service_008"
+    ],
+    "question": "仲裁时由哪位仲裁员处理？",
+    "original_question": "合同是否约定了争议解决的仲裁员姓名？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU029",
+    "source_id": "Q119",
+    "type": "unanswerable",
+    "contract_ids": [
+      "service_009"
+    ],
+    "question": "服务费每年涨多少？",
+    "original_question": "合同是否约定了服务费用的年度涨幅？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "PU030",
+    "source_id": "Q120",
+    "type": "unanswerable",
+    "contract_ids": [
+      "service_010"
+    ],
+    "question": "甲方会提供多大规模的测试数据？",
+    "original_question": "合同是否约定了甲方提供的测试数据规模？",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  }
+]

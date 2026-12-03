@@ -1,0 +1,4 @@
+-r requirements.txt
+# 可选：扫描件 PDF 的 OCR（无文本层时自动触发），CPU 可跑，单页约 4–5 秒。
+# 装上后上传扫描件会先 OCR 再切条；不装则维持「扫描件直接报错」。
+rapidocr-onnxruntime>=1.2.3

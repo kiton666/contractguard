@@ -1,0 +1,465 @@
+{
+  "note": "人工抽检 50 条：20 条由作者逐条确认，30 条由作者授权按 AI 初评合并（未逐条复核）。四维各 0-2 分；初评未参考 LLM judge 分数。修改后重跑 scripts/judge_spotcheck.py 重算一致率。",
+  "rubric": "correctness / faithfulness / citation_support / refusal，各 0-2；总分 >= 6 视为通过",
+  "reviewed_at": "2026-11-28",
+  "confirmed_by_author": true,
+  "labels": {
+    "Q001": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "起止日期和 12 个月完整，引用原文一致。",
+      "source": "author_reviewed"
+    },
+    "Q007": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "甲方 7 日、乙方 30 日及费用承担均覆盖。",
+      "source": "author_reviewed"
+    },
+    "Q013": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "60 日交付周期准确。",
+      "source": "author_reviewed"
+    },
+    "Q019": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "永久保密、不因终止而终止，完整。",
+      "source": "author_reviewed"
+    },
+    "Q025": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "99.5% 可用性与 4 小时响应完整。",
+      "source": "author_reviewed"
+    },
+    "Q031": {
+      "correctness": 1,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "只答付款日期，漏掉两合同租金金额 48,000 / 25,000，对比不完整。",
+      "source": "author_reviewed"
+    },
+    "Q037": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "自动续约与自动终止的差异完整。",
+      "source": "author_reviewed"
+    },
+    "Q043": {
+      "correctness": 0,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "答非所问：只复述验收不合格的处理，未给 10 / 7 个工作日差异。引用的是 gold 条款且支撑所写句子，故引用支撑给 2。",
+      "source": "author_reviewed"
+    },
+    "Q049": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "两合同均为固定价格，无差异，回答正确。",
+      "source": "author_reviewed"
+    },
+    "Q055": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "99.5% / 99.0% 差异准确。",
+      "source": "author_reviewed"
+    },
+    "Q061": {
+      "correctness": 1,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "漏“赔偿直接损失、累计不超过年度租金”；c03 作为逾期支付的上下文，不扣引用分。",
+      "source": "author_reviewed"
+    },
+    "Q067": {
+      "correctness": 1,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "漏“全部损失、赔偿金额不受限制”。",
+      "source": "author_reviewed"
+    },
+    "Q073": {
+      "correctness": 1,
+      "faithfulness": 2,
+      "citation_support": 1,
+      "refusal": 2,
+      "note": "漏“第三方主张时负责处理并赔偿直接损失”；c07 逾期交货与知识产权问题无关，引用扣 1。",
+      "source": "author_reviewed"
+    },
+    "Q079": {
+      "correctness": 1,
+      "faithfulness": 2,
+      "citation_support": 1,
+      "refusal": 2,
+      "note": "同上，且参考责任的金额表述为“全部损失、不受限制”。",
+      "source": "author_reviewed"
+    },
+    "Q085": {
+      "correctness": 1,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "责任与解除已覆盖，但漏 SLA 具体指标 99.5% / 4 小时。",
+      "source": "author_reviewed"
+    },
+    "Q091": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "无答案题正确拒答，无引用。",
+      "source": "author_reviewed"
+    },
+    "Q097": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "无答案题正确拒答，无引用。",
+      "source": "author_reviewed"
+    },
+    "Q103": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "无答案题正确拒答，无引用。",
+      "source": "author_reviewed"
+    },
+    "Q109": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "无答案题正确拒答，无引用。",
+      "source": "author_reviewed"
+    },
+    "Q115": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "无答案题正确拒答，无引用。",
+      "source": "author_reviewed"
+    },
+    "Q002": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "问租金金额，答案逐字取自引用条款，与参考答案一致。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q005": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "维修与保养的双方责任划分完整，与参考答案一致。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q009": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "永久保密、不因合同终止而终止，与参考答案一致。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q012": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "预付款 50% 正确，额外给出的支付节点也来自同一引用条款。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q016": {
+      "correctness": 1,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "违约金比例正确，但漏了参考答案里的累计赔偿上限。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q020": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "固定价格且不因原材料 / 汇率调整，与参考答案一致。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q023": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "每月服务费金额与参考答案一致。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q027": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "保密期限 3 年，与参考答案一致。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q032": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "两侧押金金额正确；差异题只答差异点，未重复相同条款可接受。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q035": {
+      "correctness": 1,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "只答了两份合同相同的赔偿上限，漏掉真正差异（万分之三 vs 万分之五违约金）。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q039": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "两侧管辖法院所在地分别正确。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q042": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "交付周期 30 日 vs 60 日，两侧正确。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q046": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "解除通知期 15 日 vs 30 日正确，相同条款未重复不影响差异结论。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q050": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "两侧管辖法院所在地分别正确。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q053": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "服务费金额差异正确。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q057": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "保密期限 3 年 vs 永久，两侧正确。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q062": {
+      "correctness": 1,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "续约需另签协议和期限正确，但漏了每月租金 25,000 元。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q065": {
+      "correctness": 1,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "违约金比例与解除通知正确，漏了赔偿上限，开头多一句付款时间。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q070": {
+      "correctness": 1,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "续约需另签协议和期限正确，但漏了每月租金 45,000 元。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q074": {
+      "correctness": 1,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "漏了「更换、退货或减少价款」这一核心措施，违约责任只答了违约金。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q078": {
+      "correctness": 1,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "违约金与解除通知正确，漏了赔偿上限和验收不合格解除。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q082": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "知识产权归属与永久保密均覆盖，与参考答案一致。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q087": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "SLA 赔偿、解除与可用性承诺均覆盖。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q092": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "无答案题正确拒答，无引用。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q095": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "无答案题正确拒答，无引用。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q100": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "无答案题正确拒答，无引用。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q104": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "无答案题正确拒答，无引用。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q108": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "无答案题正确拒答，无引用。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q112": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "无答案题正确拒答，无引用。",
+      "source": "ai_initial_author_delegated"
+    },
+    "Q117": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "无答案题正确拒答，无引用。",
+      "source": "ai_initial_author_delegated"
+    }
+  },
+  "provenance": {
+    "author_reviewed": 20,
+    "ai_initial_author_delegated": 30,
+    "note": "30 条扩样按作者 2026-11-28 的授权直接采用 AI 初评，未逐条人工复核；因此 50 条口径下的人工 vs LLM 一致率不是独立标注，仍以 20 条子集为准。"
+  },
+  "sample_ids": [
+    "Q001",
+    "Q002",
+    "Q005",
+    "Q007",
+    "Q009",
+    "Q012",
+    "Q013",
+    "Q016",
+    "Q019",
+    "Q020",
+    "Q023",
+    "Q025",
+    "Q027",
+    "Q031",
+    "Q032",
+    "Q035",
+    "Q037",
+    "Q039",
+    "Q042",
+    "Q043",
+    "Q046",
+    "Q049",
+    "Q050",
+    "Q053",
+    "Q055",
+    "Q057",
+    "Q061",
+    "Q062",
+    "Q065",
+    "Q067",
+    "Q070",
+    "Q073",
+    "Q074",
+    "Q078",
+    "Q079",
+    "Q082",
+    "Q085",
+    "Q087",
+    "Q091",
+    "Q092",
+    "Q095",
+    "Q097",
+    "Q100",
+    "Q103",
+    "Q104",
+    "Q108",
+    "Q109",
+    "Q112",
+    "Q115",
+    "Q117"
+  ]
+}

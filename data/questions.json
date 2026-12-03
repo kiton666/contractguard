@@ -1,0 +1,1890 @@
+[
+  {
+    "id": "Q001",
+    "contract_ids": [
+      "lease_001"
+    ],
+    "question": "租赁期限从什么时候到什么时候？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_001_c02"
+    ],
+    "reference_answer": "自 2026-01-01 起至 2027-01-01 止，共 12 个月。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q002",
+    "contract_ids": [
+      "lease_002"
+    ],
+    "question": "每月租金是多少？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_002_c03"
+    ],
+    "reference_answer": "每月租金人民币 25,000.00 元（含税）。",
+    "risk_labels": [
+      "payment_terms"
+    ]
+  },
+  {
+    "id": "Q003",
+    "contract_ids": [
+      "lease_003"
+    ],
+    "question": "押金金额是多少？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_003_c04"
+    ],
+    "reference_answer": "押金人民币 72,000.00 元。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q004",
+    "contract_ids": [
+      "lease_004"
+    ],
+    "question": "租金应在每月几日前支付？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_004_c03"
+    ],
+    "reference_answer": "每月 10 日前支付。",
+    "risk_labels": [
+      "payment_terms"
+    ]
+  },
+  {
+    "id": "Q005",
+    "contract_ids": [
+      "lease_005"
+    ],
+    "question": "租赁期间的维修保养由谁负责？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_005_c06"
+    ],
+    "reference_answer": "日常保养由乙方负责；非乙方原因产生的重大故障由甲方负责维修并承担费用。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q006",
+    "contract_ids": [
+      "lease_006"
+    ],
+    "question": "逾期支付租金的违约责任是什么？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_006_c07"
+    ],
+    "reference_answer": "逾期支付租金按未付金额每日万分之五支付违约金；累计赔偿不超过年度租金总额。",
+    "risk_labels": [
+      "liability"
+    ]
+  },
+  {
+    "id": "Q007",
+    "contract_ids": [
+      "lease_007"
+    ],
+    "question": "提前解除合同需要提前多少天通知？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_007_c08"
+    ],
+    "reference_answer": "甲方可提前 7 日单方解除；乙方提前解除需提前 30 日通知并承担已发生费用。",
+    "risk_labels": [
+      "termination",
+      "unilateral_change"
+    ]
+  },
+  {
+    "id": "Q008",
+    "contract_ids": [
+      "lease_008"
+    ],
+    "question": "合同是否自动续约？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_008_c09"
+    ],
+    "reference_answer": "期满自动终止，续租需另行签订书面协议。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q009",
+    "contract_ids": [
+      "lease_009"
+    ],
+    "question": "保密义务持续多久？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_009_c10"
+    ],
+    "reference_answer": "永久保密，不因合同终止而终止。",
+    "risk_labels": [
+      "confidentiality"
+    ]
+  },
+  {
+    "id": "Q010",
+    "contract_ids": [
+      "lease_010"
+    ],
+    "question": "争议由哪里的法院管辖？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_010_c11"
+    ],
+    "reference_answer": "甲方所在地有管辖权的人民法院。",
+    "risk_labels": [
+      "dispute"
+    ]
+  },
+  {
+    "id": "Q011",
+    "contract_ids": [
+      "procurement_001"
+    ],
+    "question": "合同总价是多少？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_001_c02"
+    ],
+    "reference_answer": "人民币 640,000.00 元（含税）。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q012",
+    "contract_ids": [
+      "procurement_002"
+    ],
+    "question": "预付款比例是多少？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_002_c03"
+    ],
+    "reference_answer": "合同总价的 50%。",
+    "risk_labels": [
+      "payment_terms"
+    ]
+  },
+  {
+    "id": "Q013",
+    "contract_ids": [
+      "procurement_003"
+    ],
+    "question": "交货周期是多少天？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_003_c04"
+    ],
+    "reference_answer": "合同生效后 60 日内交付。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q014",
+    "contract_ids": [
+      "procurement_004"
+    ],
+    "question": "验收期限是多少个工作日？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_004_c05"
+    ],
+    "reference_answer": "收货后 7 个工作日内完成验收。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q015",
+    "contract_ids": [
+      "procurement_005"
+    ],
+    "question": "质保期是多长时间？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_005_c06"
+    ],
+    "reference_answer": "验收合格之日起 24 个月。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q016",
+    "contract_ids": [
+      "procurement_006"
+    ],
+    "question": "逾期交货的违约责任是什么？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_006_c07"
+    ],
+    "reference_answer": "逾期交货按未交付货物金额每日万分之五支付违约金；累计赔偿不超过合同总价。",
+    "risk_labels": [
+      "liability"
+    ]
+  },
+  {
+    "id": "Q017",
+    "contract_ids": [
+      "procurement_007"
+    ],
+    "question": "甲方在什么情况下可以解除合同？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_007_c08"
+    ],
+    "reference_answer": "乙方连续两次验收不合格时甲方可解除；任何一方提前解除需提前 30 日通知。",
+    "risk_labels": [
+      "termination"
+    ]
+  },
+  {
+    "id": "Q018",
+    "contract_ids": [
+      "procurement_008"
+    ],
+    "question": "货物侵犯第三方知识产权时由谁承担责任？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_008_c09"
+    ],
+    "reference_answer": "乙方负责处理并赔偿甲方直接损失。",
+    "risk_labels": [
+      "ip"
+    ]
+  },
+  {
+    "id": "Q019",
+    "contract_ids": [
+      "procurement_009"
+    ],
+    "question": "保密义务持续多久？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_009_c10"
+    ],
+    "reference_answer": "永久保密，不因合同终止而终止。",
+    "risk_labels": [
+      "confidentiality"
+    ]
+  },
+  {
+    "id": "Q020",
+    "contract_ids": [
+      "procurement_010"
+    ],
+    "question": "合同价格是否固定？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_010_c11"
+    ],
+    "reference_answer": "固定价格，不因原材料、汇率等因素调整。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q021",
+    "contract_ids": [
+      "service_001"
+    ],
+    "question": "服务范围是什么？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_001_c01"
+    ],
+    "reference_answer": "财务系统日常运维、故障处理和月度巡检。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q022",
+    "contract_ids": [
+      "service_002"
+    ],
+    "question": "服务期限是多长？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_002_c02"
+    ],
+    "reference_answer": "9 个月，自合同生效之日起计算。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q023",
+    "contract_ids": [
+      "service_003"
+    ],
+    "question": "每月服务费是多少？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_003_c03"
+    ],
+    "reference_answer": "每月人民币 80,000.00 元（含税）。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q024",
+    "contract_ids": [
+      "service_004"
+    ],
+    "question": "服务费应在收到发票后多少天内支付？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_004_c04"
+    ],
+    "reference_answer": "收到发票后 30 日内支付。",
+    "risk_labels": [
+      "payment_terms"
+    ]
+  },
+  {
+    "id": "Q025",
+    "contract_ids": [
+      "service_005"
+    ],
+    "question": "服务可用性和响应时间要求是什么？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_005_c05"
+    ],
+    "reference_answer": "可用性不低于 99.5%，故障响应时间 4 小时。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q026",
+    "contract_ids": [
+      "service_006"
+    ],
+    "question": "交付成果的知识产权归谁？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_006_c07"
+    ],
+    "reference_answer": "专门开发的交付成果归甲方所有，乙方保留既有工具和通用组件。",
+    "risk_labels": [
+      "ip"
+    ]
+  },
+  {
+    "id": "Q027",
+    "contract_ids": [
+      "service_007"
+    ],
+    "question": "保密义务持续多久？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_007_c08"
+    ],
+    "reference_answer": "合同终止后 3 年。",
+    "risk_labels": [
+      "confidentiality"
+    ]
+  },
+  {
+    "id": "Q028",
+    "contract_ids": [
+      "service_008"
+    ],
+    "question": "违约赔偿责任是否有上限？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_008_c09"
+    ],
+    "reference_answer": "未达到 SLA 或未按约定服务的，赔偿甲方直接损失；累计赔偿不超过合同服务费总额。",
+    "risk_labels": [
+      "liability"
+    ]
+  },
+  {
+    "id": "Q029",
+    "contract_ids": [
+      "service_009"
+    ],
+    "question": "提前解除合同需要提前多少天通知？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_009_c10"
+    ],
+    "reference_answer": "甲方可提前 7 日单方解除；乙方提前解除需提前 60 日通知并承担已发生费用。",
+    "risk_labels": [
+      "termination",
+      "unilateral_change"
+    ]
+  },
+  {
+    "id": "Q030",
+    "contract_ids": [
+      "service_010"
+    ],
+    "question": "合同是否自动续约？",
+    "type": "factoid",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_010_c11"
+    ],
+    "reference_answer": "期满前 30 日未书面异议则自动续约一年，续约条件相同。",
+    "risk_labels": [
+      "termination"
+    ]
+  },
+  {
+    "id": "Q031",
+    "contract_ids": [
+      "lease_001",
+      "lease_002"
+    ],
+    "question": "对比 lease_001 和 lease_002 在「租金及支付方式」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_001_c03",
+      "lease_002_c03"
+    ],
+    "reference_answer": "lease_001：每月租金为人民币 48,000.00 元（含税）。乙方应于每月 15 日前以银行转账方式支付当月租金。\nlease_002：每月租金为人民币 25,000.00 元（含税）。乙方应于每月 30 日前以银行转账方式支付当月租金。",
+    "risk_labels": [
+      "payment_terms"
+    ]
+  },
+  {
+    "id": "Q032",
+    "contract_ids": [
+      "lease_002",
+      "lease_003"
+    ],
+    "question": "对比 lease_002 和 lease_003 在「押金」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_002_c04",
+      "lease_003_c04"
+    ],
+    "reference_answer": "lease_002：乙方应于本合同签订后 5 个工作日内支付押金人民币 50,000.00 元。租赁期满且无违约、无损坏的，甲方应在 15 个工作日内无息退还。\nlease_003：乙方应于本合同签订后 5 个工作日内支付押金人民币 72,000.00 元。租赁期满且无违约、无损坏的，甲方应在 15 个工作日内无息退还。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q033",
+    "contract_ids": [
+      "lease_003",
+      "lease_004"
+    ],
+    "question": "对比 lease_003 和 lease_004 在「租赁期限」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_003_c02",
+      "lease_004_c02"
+    ],
+    "reference_answer": "lease_003：租赁期限为 12 个月，自 2026-03-01 起至 2027-03-01 止。\nlease_004：租赁期限为 6 个月，自 2026-04-01 起至 2026-10-01 止。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q034",
+    "contract_ids": [
+      "lease_004",
+      "lease_005"
+    ],
+    "question": "对比 lease_004 和 lease_005 在「维修责任」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_004_c06",
+      "lease_005_c06"
+    ],
+    "reference_answer": "lease_004：租赁期间设备的全部维修和保养由乙方负责，费用由乙方承担。\nlease_005：租赁期间，设备的日常保养由乙方负责；非因乙方原因产生的重大故障，由甲方负责维修并承担费用。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q035",
+    "contract_ids": [
+      "lease_005",
+      "lease_006"
+    ],
+    "question": "对比 lease_005 和 lease_006 在「违约责任与赔偿上限」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_005_c07",
+      "lease_006_c07"
+    ],
+    "reference_answer": "lease_005：任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之三支付违约金。\nlease_006：任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之五支付违约金。",
+    "risk_labels": [
+      "liability"
+    ]
+  },
+  {
+    "id": "Q036",
+    "contract_ids": [
+      "lease_006",
+      "lease_007"
+    ],
+    "question": "对比 lease_006 和 lease_007 在「提前解除通知」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_006_c08",
+      "lease_007_c08"
+    ],
+    "reference_answer": "lease_006：任何一方需提前解除本合同的，应提前 60 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。\nlease_007：甲方有权提前 7 日书面通知乙方解除本合同，无需说明理由；乙方提前解除的，应提前 30 日书面通知并承担已发生的费用。",
+    "risk_labels": [
+      "termination",
+      "unilateral_change"
+    ]
+  },
+  {
+    "id": "Q037",
+    "contract_ids": [
+      "lease_007",
+      "lease_008"
+    ],
+    "question": "对比 lease_007 和 lease_008 在「自动续约」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_007_c09",
+      "lease_008_c09"
+    ],
+    "reference_answer": "lease_007：租赁期满前 30 日，任何一方未书面提出异议的，本合同自动续约一年，续约条件与本合同相同。\nlease_008：租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。",
+    "risk_labels": [
+      "termination"
+    ]
+  },
+  {
+    "id": "Q038",
+    "contract_ids": [
+      "lease_008",
+      "lease_009"
+    ],
+    "question": "对比 lease_008 和 lease_009 在「保密期限」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_008_c10",
+      "lease_009_c10"
+    ],
+    "reference_answer": "lease_008：双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。\nlease_009：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+    "risk_labels": [
+      "confidentiality"
+    ]
+  },
+  {
+    "id": "Q039",
+    "contract_ids": [
+      "lease_009",
+      "lease_010"
+    ],
+    "question": "对比 lease_009 和 lease_010 在「争议管辖」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_009_c11",
+      "lease_010_c11"
+    ],
+    "reference_answer": "lease_009：因本合同引起的争议，双方应协商解决；协商不成的，提交乙方所在地有管辖权的人民法院诉讼解决。\nlease_010：因本合同引起的争议，双方应协商解决；协商不成的，提交甲方所在地有管辖权的人民法院诉讼解决。",
+    "risk_labels": [
+      "dispute"
+    ]
+  },
+  {
+    "id": "Q040",
+    "contract_ids": [
+      "lease_010",
+      "lease_001"
+    ],
+    "question": "对比 lease_010 和 lease_001 在「交付与验收」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_010_c05",
+      "lease_001_c05"
+    ],
+    "reference_answer": "lease_010：甲方应于 2026-09-25 前将设备交付至约定地点。乙方应在设备到达后 5 个工作日内完成验收，逾期未提出书面异议视为验收合格。\nlease_001：甲方应于 2025-12-25 前将设备交付至约定地点。乙方应在设备到达后 5 个工作日内完成验收，逾期未提出书面异议视为验收合格。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q041",
+    "contract_ids": [
+      "procurement_001",
+      "procurement_002"
+    ],
+    "question": "对比 procurement_001 和 procurement_002 在「付款方式」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_001_c03",
+      "procurement_002_c03"
+    ],
+    "reference_answer": "procurement_001：合同签订后 5 个工作日内，甲方向乙方支付合同总价的 30% 作为预付款；货物验收合格后 30 日内支付剩余款项。\nprocurement_002：合同签订后 5 个工作日内，甲方向乙方支付合同总价的 50% 作为预付款；货物验收合格后 15 日内支付剩余款项。",
+    "risk_labels": [
+      "payment_terms"
+    ]
+  },
+  {
+    "id": "Q042",
+    "contract_ids": [
+      "procurement_002",
+      "procurement_003"
+    ],
+    "question": "对比 procurement_002 和 procurement_003 在「交付周期」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_002_c04",
+      "procurement_003_c04"
+    ],
+    "reference_answer": "procurement_002：乙方应于合同生效后 30 日内将全部货物交付至甲方指定地点。\nprocurement_003：乙方应于合同生效后 60 日内将全部货物交付至甲方指定地点。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q043",
+    "contract_ids": [
+      "procurement_003",
+      "procurement_004"
+    ],
+    "question": "对比 procurement_003 和 procurement_004 在「验收期限」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_003_c05",
+      "procurement_004_c05"
+    ],
+    "reference_answer": "procurement_003：甲方应在收货后 10 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货或减少价款。\nprocurement_004：甲方应在收货后 7 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货或减少价款。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q044",
+    "contract_ids": [
+      "procurement_004",
+      "procurement_005"
+    ],
+    "question": "对比 procurement_004 和 procurement_005 在「质保期」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_004_c06",
+      "procurement_005_c06"
+    ],
+    "reference_answer": "procurement_004：质保期为验收合格之日起 6 个月。质保期内非因甲方原因造成的质量问题，乙方负责免费维修或更换。\nprocurement_005：质保期为验收合格之日起 24 个月。质保期内非因甲方原因造成的质量问题，乙方负责免费维修或更换。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q045",
+    "contract_ids": [
+      "procurement_005",
+      "procurement_006"
+    ],
+    "question": "对比 procurement_005 和 procurement_006 在「违约责任与赔偿上限」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_005_c07",
+      "procurement_006_c07"
+    ],
+    "reference_answer": "procurement_005：乙方逾期交货的，每逾期一日按未交付货物金额的万分之四支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同总价。\nprocurement_006：乙方逾期交货的，每逾期一日按未交付货物金额的万分之五支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同总价。",
+    "risk_labels": [
+      "liability"
+    ]
+  },
+  {
+    "id": "Q046",
+    "contract_ids": [
+      "procurement_006",
+      "procurement_007"
+    ],
+    "question": "对比 procurement_006 和 procurement_007 在「合同解除条件」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_006_c08",
+      "procurement_007_c08"
+    ],
+    "reference_answer": "procurement_006：任何一方需提前解除本合同的，应提前 15 日书面通知对方。乙方交付的货物连续两次验收不合格的，甲方有权解除合同。\nprocurement_007：任何一方需提前解除本合同的，应提前 30 日书面通知对方。乙方交付的货物连续两次验收不合格的，甲方有权解除合同。",
+    "risk_labels": [
+      "termination"
+    ]
+  },
+  {
+    "id": "Q047",
+    "contract_ids": [
+      "procurement_007",
+      "procurement_008"
+    ],
+    "question": "对比 procurement_007 和 procurement_008 在「知识产权责任」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_007_c09",
+      "procurement_008_c09"
+    ],
+    "reference_answer": "procurement_007：乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。如发生第三方主张，乙方应负责处理并赔偿甲方因此遭受的全部损失。\nprocurement_008：乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。如发生第三方主张，乙方应负责处理并赔偿甲方因此遭受的直接损失。",
+    "risk_labels": [
+      "ip"
+    ]
+  },
+  {
+    "id": "Q048",
+    "contract_ids": [
+      "procurement_008",
+      "procurement_009"
+    ],
+    "question": "对比 procurement_008 和 procurement_009 在「保密期限」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_008_c10",
+      "procurement_009_c10"
+    ],
+    "reference_answer": "procurement_008：双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。\nprocurement_009：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+    "risk_labels": [
+      "confidentiality"
+    ]
+  },
+  {
+    "id": "Q049",
+    "contract_ids": [
+      "procurement_009",
+      "procurement_010"
+    ],
+    "question": "对比 procurement_009 和 procurement_010 在「价格调整机制」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_009_c11",
+      "procurement_010_c11"
+    ],
+    "reference_answer": "procurement_009：本合同价格为固定价格，合同履行期间不因原材料、汇率等因素调整。\nprocurement_010：本合同价格为固定价格，合同履行期间不因原材料、汇率等因素调整。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q050",
+    "contract_ids": [
+      "procurement_010",
+      "procurement_001"
+    ],
+    "question": "对比 procurement_010 和 procurement_001 在「争议管辖」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_010_c12",
+      "procurement_001_c12"
+    ],
+    "reference_answer": "procurement_010：因本合同引起的争议，双方应协商解决；协商不成的，提交乙方所在地有管辖权的人民法院诉讼解决。\nprocurement_001：因本合同引起的争议，双方应协商解决；协商不成的，提交甲方所在地有管辖权的人民法院诉讼解决。",
+    "risk_labels": [
+      "dispute"
+    ]
+  },
+  {
+    "id": "Q051",
+    "contract_ids": [
+      "service_001",
+      "service_002"
+    ],
+    "question": "对比 service_001 和 service_002 在「服务范围」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_001_c01",
+      "service_002_c01"
+    ],
+    "reference_answer": "service_001：乙方为甲方提供以下服务：财务系统日常运维、故障处理和月度巡检。服务地点为上海市浦东新区张江路 88 号。\nservice_002：乙方为甲方提供以下服务：文本分类、实体识别和图像框选标注。服务地点为上海市徐汇区漕溪北路 100 号。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q052",
+    "contract_ids": [
+      "service_002",
+      "service_003"
+    ],
+    "question": "对比 service_002 和 service_003 在「服务期限」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_002_c02",
+      "service_003_c02"
+    ],
+    "reference_answer": "service_002：服务期限为 9 个月，自合同生效之日起计算。\nservice_003：服务期限为 12 个月，自合同生效之日起计算。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q053",
+    "contract_ids": [
+      "service_003",
+      "service_004"
+    ],
+    "question": "对比 service_003 和 service_004 在「服务费用」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_003_c03",
+      "service_004_c03"
+    ],
+    "reference_answer": "service_003：服务费为每月人民币 80,000.00 元（含税）。\nservice_004：服务费为每月人民币 35,000.00 元（含税）。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q054",
+    "contract_ids": [
+      "service_004",
+      "service_005"
+    ],
+    "question": "对比 service_004 和 service_005 在「付款账期」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_004_c04",
+      "service_005_c04"
+    ],
+    "reference_answer": "service_004：服务费按月结算。甲方应在收到乙方发票后 30 日内支付当月服务费。\nservice_005：服务费按月结算。甲方应在收到乙方发票后 45 日内支付当月服务费。",
+    "risk_labels": [
+      "payment_terms"
+    ]
+  },
+  {
+    "id": "Q055",
+    "contract_ids": [
+      "service_005",
+      "service_006"
+    ],
+    "question": "对比 service_005 和 service_006 在「SLA 与响应时间」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_005_c05",
+      "service_006_c05"
+    ],
+    "reference_answer": "service_005：乙方应保证服务可用性不低于 99.5%；发生服务故障的，应在 4 小时内响应并开始处理。\nservice_006：乙方应保证服务可用性不低于 99.0%；发生服务故障的，应在 4 小时内响应并开始处理。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q056",
+    "contract_ids": [
+      "service_006",
+      "service_007"
+    ],
+    "question": "对比 service_006 和 service_007 在「知识产权归属」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_006_c07",
+      "service_007_c07"
+    ],
+    "reference_answer": "service_006：乙方为履行本合同专门开发的交付成果，其知识产权归甲方所有；乙方保留其既有工具、通用组件和方法论的权利。\nservice_007：乙方为履行本合同开发的交付成果，其知识产权归乙方所有；甲方在合同期内享有非独占使用权。",
+    "risk_labels": [
+      "ip"
+    ]
+  },
+  {
+    "id": "Q057",
+    "contract_ids": [
+      "service_007",
+      "service_008"
+    ],
+    "question": "对比 service_007 和 service_008 在「保密期限」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_007_c08",
+      "service_008_c08"
+    ],
+    "reference_answer": "service_007：双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。\nservice_008：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+    "risk_labels": [
+      "confidentiality"
+    ]
+  },
+  {
+    "id": "Q058",
+    "contract_ids": [
+      "service_008",
+      "service_009"
+    ],
+    "question": "对比 service_008 和 service_009 在「违约责任与赔偿上限」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_008_c09",
+      "service_009_c09"
+    ],
+    "reference_answer": "service_008：乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。\nservice_009：乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的全部损失，赔偿金额不受限制。",
+    "risk_labels": [
+      "liability",
+      "unlimited_liability"
+    ]
+  },
+  {
+    "id": "Q059",
+    "contract_ids": [
+      "service_009",
+      "service_010"
+    ],
+    "question": "对比 service_009 和 service_010 在「合同解除条件」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_009_c10",
+      "service_010_c10"
+    ],
+    "reference_answer": "service_009：甲方有权提前 7 日书面通知乙方解除本合同，无需说明理由；乙方提前解除的，应提前 60 日书面通知并承担已发生的费用。\nservice_010：任何一方需提前解除本合同的，应提前 30 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+    "risk_labels": [
+      "termination",
+      "unilateral_change"
+    ]
+  },
+  {
+    "id": "Q060",
+    "contract_ids": [
+      "service_010",
+      "service_001"
+    ],
+    "question": "对比 service_010 和 service_001 在「自动续约」上的约定有什么差异？",
+    "type": "comparison",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_010_c11",
+      "service_001_c11"
+    ],
+    "reference_answer": "service_010：服务期满前 30 日，任何一方未书面提出异议的，本合同自动续约一年，续约条件与本合同相同。\nservice_001：服务期满前 30 日，任何一方未书面提出异议的，本合同自动续约一年，续约条件与本合同相同。",
+    "risk_labels": [
+      "termination"
+    ]
+  },
+  {
+    "id": "Q061",
+    "contract_ids": [
+      "lease_001"
+    ],
+    "question": "如果乙方逾期支付租金，合同约定的违约责任是什么？甲方在什么情况下可以解除合同？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_001_c07",
+      "lease_001_c08"
+    ],
+    "reference_answer": "任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之五支付违约金。 解除方面：任何一方需提前解除本合同的，应提前 30 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+    "risk_labels": [
+      "liability",
+      "termination"
+    ]
+  },
+  {
+    "id": "Q062",
+    "contract_ids": [
+      "lease_002"
+    ],
+    "question": "如果合同自动续约，续约后的期限和租金如何确定？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_002_c09",
+      "lease_002_c02",
+      "lease_002_c03"
+    ],
+    "reference_answer": "租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。 期限：租赁期限为 24 个月，自 2026-02-01 起至 2028-02-01 止。 租金：每月租金为人民币 25,000.00 元（含税）。乙方应于每月 30 日前以银行转账方式支付当月租金。",
+    "risk_labels": [
+      "payment_terms"
+    ]
+  },
+  {
+    "id": "Q063",
+    "contract_ids": [
+      "lease_003"
+    ],
+    "question": "如果乙方逾期支付租金，合同约定的违约责任是什么？甲方在什么情况下可以解除合同？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_003_c07",
+      "lease_003_c08"
+    ],
+    "reference_answer": "任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之五支付违约金。 解除方面：任何一方需提前解除本合同的，应提前 60 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+    "risk_labels": [
+      "liability",
+      "termination"
+    ]
+  },
+  {
+    "id": "Q064",
+    "contract_ids": [
+      "lease_004"
+    ],
+    "question": "如果合同自动续约，续约后的期限和租金如何确定？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_004_c09",
+      "lease_004_c02",
+      "lease_004_c03"
+    ],
+    "reference_answer": "租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。 期限：租赁期限为 6 个月，自 2026-04-01 起至 2026-10-01 止。 租金：每月租金为人民币 58,000.00 元（含税）。乙方应于每月 10 日前以银行转账方式支付当月租金。",
+    "risk_labels": [
+      "payment_terms"
+    ]
+  },
+  {
+    "id": "Q065",
+    "contract_ids": [
+      "lease_005"
+    ],
+    "question": "如果乙方逾期支付租金，合同约定的违约责任是什么？甲方在什么情况下可以解除合同？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_005_c07",
+      "lease_005_c08"
+    ],
+    "reference_answer": "任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之三支付违约金。 解除方面：任何一方需提前解除本合同的，应提前 30 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+    "risk_labels": [
+      "liability",
+      "termination"
+    ]
+  },
+  {
+    "id": "Q066",
+    "contract_ids": [
+      "lease_006"
+    ],
+    "question": "如果合同自动续约，续约后的期限和租金如何确定？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_006_c09",
+      "lease_006_c02",
+      "lease_006_c03"
+    ],
+    "reference_answer": "租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。 期限：租赁期限为 24 个月，自 2026-06-01 起至 2028-06-01 止。 租金：每月租金为人民币 18,000.00 元（含税）。乙方应于每月 30 日前以银行转账方式支付当月租金。",
+    "risk_labels": [
+      "payment_terms"
+    ]
+  },
+  {
+    "id": "Q067",
+    "contract_ids": [
+      "lease_007"
+    ],
+    "question": "如果乙方逾期支付租金，合同约定的违约责任是什么？甲方在什么情况下可以解除合同？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_007_c07",
+      "lease_007_c08"
+    ],
+    "reference_answer": "任何一方违约的，应赔偿守约方因此遭受的全部损失，赔偿金额不受限制。乙方逾期支付租金的，每逾期一日按未付金额的万分之四支付违约金。 解除方面：甲方有权提前 7 日书面通知乙方解除本合同，无需说明理由；乙方提前解除的，应提前 30 日书面通知并承担已发生的费用。",
+    "risk_labels": [
+      "liability",
+      "termination",
+      "unilateral_change",
+      "unlimited_liability"
+    ]
+  },
+  {
+    "id": "Q068",
+    "contract_ids": [
+      "lease_008"
+    ],
+    "question": "如果合同自动续约，续约后的期限和租金如何确定？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_008_c09",
+      "lease_008_c02",
+      "lease_008_c03"
+    ],
+    "reference_answer": "租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。 期限：租赁期限为 18 个月，自 2026-08-01 起至 2028-02-01 止。 租金：每月租金为人民币 30,000.00 元（含税）。乙方应于每月 20 日前以银行转账方式支付当月租金。",
+    "risk_labels": [
+      "payment_terms"
+    ]
+  },
+  {
+    "id": "Q069",
+    "contract_ids": [
+      "lease_009"
+    ],
+    "question": "如果乙方逾期支付租金，合同约定的违约责任是什么？甲方在什么情况下可以解除合同？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_009_c07",
+      "lease_009_c08"
+    ],
+    "reference_answer": "任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之三支付违约金。 解除方面：任何一方需提前解除本合同的，应提前 30 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+    "risk_labels": [
+      "liability",
+      "termination"
+    ]
+  },
+  {
+    "id": "Q070",
+    "contract_ids": [
+      "lease_010"
+    ],
+    "question": "如果合同自动续约，续约后的期限和租金如何确定？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "lease_010_c09",
+      "lease_010_c02",
+      "lease_010_c03"
+    ],
+    "reference_answer": "租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。 期限：租赁期限为 12 个月，自 2026-10-01 起至 2027-10-01 止。 租金：每月租金为人民币 45,000.00 元（含税）。乙方应于每月 30 日前以银行转账方式支付当月租金。",
+    "risk_labels": [
+      "payment_terms"
+    ]
+  },
+  {
+    "id": "Q071",
+    "contract_ids": [
+      "procurement_001"
+    ],
+    "question": "如果货物验收不合格，甲方可以采取哪些措施？乙方是否承担违约责任？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_001_c05",
+      "procurement_001_c07"
+    ],
+    "reference_answer": "甲方应在收货后 10 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货或减少价款。 违约责任：乙方逾期交货的，每逾期一日按未交付货物金额的万分之三支付违约金。任何一方违约的，应赔偿守约方因此遭受的全部损失，赔偿金额不受限制。",
+    "risk_labels": [
+      "liability",
+      "unlimited_liability"
+    ]
+  },
+  {
+    "id": "Q072",
+    "contract_ids": [
+      "procurement_002"
+    ],
+    "question": "如果乙方逾期交货，违约责任是什么？合同解除条款如何约定？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_002_c04",
+      "procurement_002_c07",
+      "procurement_002_c08"
+    ],
+    "reference_answer": "乙方应于合同生效后 30 日内将全部货物交付至甲方指定地点。 违约责任：乙方逾期交货的，每逾期一日按未交付货物金额的万分之五支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同总价。 解除：任何一方需提前解除本合同的，应提前 30 日书面通知对方。乙方交付的货物连续两次验收不合格的，甲方有权解除合同。",
+    "risk_labels": [
+      "liability",
+      "termination"
+    ]
+  },
+  {
+    "id": "Q073",
+    "contract_ids": [
+      "procurement_003"
+    ],
+    "question": "如果货物侵犯第三方知识产权，乙方需要承担什么责任？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_003_c09",
+      "procurement_003_c07"
+    ],
+    "reference_answer": "乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。如发生第三方主张，乙方应负责处理并赔偿甲方因此遭受的直接损失。 违约责任：乙方逾期交货的，每逾期一日按未交付货物金额的万分之三支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同总价。",
+    "risk_labels": [
+      "ip",
+      "liability"
+    ]
+  },
+  {
+    "id": "Q074",
+    "contract_ids": [
+      "procurement_004"
+    ],
+    "question": "如果货物验收不合格，甲方可以采取哪些措施？乙方是否承担违约责任？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_004_c05",
+      "procurement_004_c07"
+    ],
+    "reference_answer": "甲方应在收货后 7 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货或减少价款。 违约责任：乙方逾期交货的，每逾期一日按未交付货物金额的万分之五支付违约金。任何一方违约的，应赔偿守约方因此遭受的全部损失，赔偿金额不受限制。",
+    "risk_labels": [
+      "liability",
+      "unlimited_liability"
+    ]
+  },
+  {
+    "id": "Q075",
+    "contract_ids": [
+      "procurement_005"
+    ],
+    "question": "如果乙方逾期交货，违约责任是什么？合同解除条款如何约定？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_005_c04",
+      "procurement_005_c07",
+      "procurement_005_c08"
+    ],
+    "reference_answer": "乙方应于合同生效后 40 日内将全部货物交付至甲方指定地点。 违约责任：乙方逾期交货的，每逾期一日按未交付货物金额的万分之四支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同总价。 解除：任何一方需提前解除本合同的，应提前 30 日书面通知对方。乙方交付的货物连续两次验收不合格的，甲方有权解除合同。",
+    "risk_labels": [
+      "liability",
+      "termination"
+    ]
+  },
+  {
+    "id": "Q076",
+    "contract_ids": [
+      "procurement_006"
+    ],
+    "question": "如果货物侵犯第三方知识产权，乙方需要承担什么责任？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_006_c09",
+      "procurement_006_c07"
+    ],
+    "reference_answer": "乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。如发生第三方主张，乙方应负责处理并赔偿甲方因此遭受的直接损失。 违约责任：乙方逾期交货的，每逾期一日按未交付货物金额的万分之五支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同总价。",
+    "risk_labels": [
+      "ip",
+      "liability"
+    ]
+  },
+  {
+    "id": "Q077",
+    "contract_ids": [
+      "procurement_007"
+    ],
+    "question": "如果货物验收不合格，甲方可以采取哪些措施？乙方是否承担违约责任？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_007_c05",
+      "procurement_007_c07"
+    ],
+    "reference_answer": "甲方应在收货后 5 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货或减少价款。 违约责任：乙方逾期交货的，每逾期一日按未交付货物金额的万分之三支付违约金。任何一方违约的，应赔偿守约方因此遭受的全部损失，赔偿金额不受限制。",
+    "risk_labels": [
+      "liability",
+      "unlimited_liability"
+    ]
+  },
+  {
+    "id": "Q078",
+    "contract_ids": [
+      "procurement_008"
+    ],
+    "question": "如果乙方逾期交货，违约责任是什么？合同解除条款如何约定？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_008_c04",
+      "procurement_008_c07",
+      "procurement_008_c08"
+    ],
+    "reference_answer": "乙方应于合同生效后 25 日内将全部货物交付至甲方指定地点。 违约责任：乙方逾期交货的，每逾期一日按未交付货物金额的万分之四支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同总价。 解除：任何一方需提前解除本合同的，应提前 30 日书面通知对方。乙方交付的货物连续两次验收不合格的，甲方有权解除合同。",
+    "risk_labels": [
+      "liability",
+      "termination"
+    ]
+  },
+  {
+    "id": "Q079",
+    "contract_ids": [
+      "procurement_009"
+    ],
+    "question": "如果货物侵犯第三方知识产权，乙方需要承担什么责任？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_009_c09",
+      "procurement_009_c07"
+    ],
+    "reference_answer": "乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。如发生第三方主张，乙方应负责处理并赔偿甲方因此遭受的全部损失。 违约责任：乙方逾期交货的，每逾期一日按未交付货物金额的万分之三支付违约金。任何一方违约的，应赔偿守约方因此遭受的全部损失，赔偿金额不受限制。",
+    "risk_labels": [
+      "ip",
+      "liability",
+      "unlimited_liability"
+    ]
+  },
+  {
+    "id": "Q080",
+    "contract_ids": [
+      "procurement_010"
+    ],
+    "question": "如果货物验收不合格，甲方可以采取哪些措施？乙方是否承担违约责任？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "procurement_010_c05",
+      "procurement_010_c07"
+    ],
+    "reference_answer": "甲方应在收货后 5 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货或减少价款。 违约责任：乙方逾期交货的，每逾期一日按未交付货物金额的万分之五支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同总价。",
+    "risk_labels": [
+      "liability"
+    ]
+  },
+  {
+    "id": "Q081",
+    "contract_ids": [
+      "service_001"
+    ],
+    "question": "如果服务未达到 SLA，乙方承担什么责任？合同解除条款如何约定？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_001_c05",
+      "service_001_c09",
+      "service_001_c10"
+    ],
+    "reference_answer": "乙方应保证服务可用性不低于 99.9%；发生服务故障的，应在 4 小时内响应并开始处理。 违约责任：乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。 解除：任何一方需提前解除本合同的，应提前 60 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+    "risk_labels": [
+      "liability",
+      "termination"
+    ]
+  },
+  {
+    "id": "Q082",
+    "contract_ids": [
+      "service_002"
+    ],
+    "question": "乙方为项目开发的交付成果知识产权归谁？保密义务是否继续有效？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_002_c07",
+      "service_002_c08"
+    ],
+    "reference_answer": "乙方为履行本合同专门开发的交付成果，其知识产权归甲方所有；乙方保留其既有工具、通用组件和方法论的权利。 保密：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+    "risk_labels": [
+      "confidentiality",
+      "ip"
+    ]
+  },
+  {
+    "id": "Q083",
+    "contract_ids": [
+      "service_003"
+    ],
+    "question": "如果服务未达到 SLA，乙方承担什么责任？合同解除条款如何约定？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_003_c05",
+      "service_003_c09",
+      "service_003_c10"
+    ],
+    "reference_answer": "乙方应保证服务可用性不低于 99.95%；发生服务故障的，应在 2 小时内响应并开始处理。 违约责任：乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。 解除：任何一方需提前解除本合同的，应提前 60 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+    "risk_labels": [
+      "liability",
+      "termination"
+    ]
+  },
+  {
+    "id": "Q084",
+    "contract_ids": [
+      "service_004"
+    ],
+    "question": "乙方为项目开发的交付成果知识产权归谁？保密义务是否继续有效？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_004_c07",
+      "service_004_c08"
+    ],
+    "reference_answer": "乙方为履行本合同专门开发的交付成果，其知识产权归甲方所有；乙方保留其既有工具、通用组件和方法论的权利。 保密：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+    "risk_labels": [
+      "confidentiality",
+      "ip"
+    ]
+  },
+  {
+    "id": "Q085",
+    "contract_ids": [
+      "service_005"
+    ],
+    "question": "如果服务未达到 SLA，乙方承担什么责任？合同解除条款如何约定？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_005_c05",
+      "service_005_c09",
+      "service_005_c10"
+    ],
+    "reference_answer": "乙方应保证服务可用性不低于 99.5%；发生服务故障的，应在 4 小时内响应并开始处理。 违约责任：乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。 解除：甲方有权提前 7 日书面通知乙方解除本合同，无需说明理由；乙方提前解除的，应提前 60 日书面通知并承担已发生的费用。",
+    "risk_labels": [
+      "liability",
+      "termination",
+      "unilateral_change"
+    ]
+  },
+  {
+    "id": "Q086",
+    "contract_ids": [
+      "service_006"
+    ],
+    "question": "乙方为项目开发的交付成果知识产权归谁？保密义务是否继续有效？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_006_c07",
+      "service_006_c08"
+    ],
+    "reference_answer": "乙方为履行本合同专门开发的交付成果，其知识产权归甲方所有；乙方保留其既有工具、通用组件和方法论的权利。 保密：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+    "risk_labels": [
+      "confidentiality",
+      "ip"
+    ]
+  },
+  {
+    "id": "Q087",
+    "contract_ids": [
+      "service_007"
+    ],
+    "question": "如果服务未达到 SLA，乙方承担什么责任？合同解除条款如何约定？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_007_c05",
+      "service_007_c09",
+      "service_007_c10"
+    ],
+    "reference_answer": "乙方应保证服务可用性不低于 99.9%；发生服务故障的，应在 4 小时内响应并开始处理。 违约责任：乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。 解除：任何一方需提前解除本合同的，应提前 30 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+    "risk_labels": [
+      "liability",
+      "termination"
+    ]
+  },
+  {
+    "id": "Q088",
+    "contract_ids": [
+      "service_008"
+    ],
+    "question": "乙方为项目开发的交付成果知识产权归谁？保密义务是否继续有效？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_008_c07",
+      "service_008_c08"
+    ],
+    "reference_answer": "乙方为履行本合同专门开发的交付成果，其知识产权归甲方所有；乙方保留其既有工具、通用组件和方法论的权利。 保密：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+    "risk_labels": [
+      "confidentiality",
+      "ip"
+    ]
+  },
+  {
+    "id": "Q089",
+    "contract_ids": [
+      "service_009"
+    ],
+    "question": "如果服务未达到 SLA，乙方承担什么责任？合同解除条款如何约定？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_009_c05",
+      "service_009_c09",
+      "service_009_c10"
+    ],
+    "reference_answer": "乙方应保证服务可用性不低于 99.0%；发生服务故障的，应在 2 小时内响应并开始处理。 违约责任：乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的全部损失，赔偿金额不受限制。 解除：甲方有权提前 7 日书面通知乙方解除本合同，无需说明理由；乙方提前解除的，应提前 60 日书面通知并承担已发生的费用。",
+    "risk_labels": [
+      "liability",
+      "termination",
+      "unilateral_change",
+      "unlimited_liability"
+    ]
+  },
+  {
+    "id": "Q090",
+    "contract_ids": [
+      "service_010"
+    ],
+    "question": "乙方为项目开发的交付成果知识产权归谁？保密义务是否继续有效？",
+    "type": "multi_hop",
+    "answerable": true,
+    "gold_clause_ids": [
+      "service_010_c07",
+      "service_010_c08"
+    ],
+    "reference_answer": "乙方为履行本合同开发的交付成果，其知识产权归乙方所有；甲方在合同期内享有非独占使用权。 保密：双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。",
+    "risk_labels": [
+      "confidentiality",
+      "ip"
+    ]
+  },
+  {
+    "id": "Q091",
+    "contract_ids": [
+      "lease_001"
+    ],
+    "question": "合同是否约定了设备保险的免赔额？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q092",
+    "contract_ids": [
+      "lease_002"
+    ],
+    "question": "合同是否约定了设备序列号和保险单号？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q093",
+    "contract_ids": [
+      "lease_003"
+    ],
+    "question": "合同是否约定了不可抗力发生后的租金减免比例？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q094",
+    "contract_ids": [
+      "lease_004"
+    ],
+    "question": "合同是否约定了提前终止时的装修补偿金额？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q095",
+    "contract_ids": [
+      "lease_005"
+    ],
+    "question": "合同是否约定了设备搬迁费用由谁承担？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q096",
+    "contract_ids": [
+      "lease_006"
+    ],
+    "question": "合同是否约定了租赁期满后的购买价格？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q097",
+    "contract_ids": [
+      "lease_007"
+    ],
+    "question": "合同是否约定了第三方担保人的姓名？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q098",
+    "contract_ids": [
+      "lease_008"
+    ],
+    "question": "合同是否约定了设备保险的投保金额？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q099",
+    "contract_ids": [
+      "lease_009"
+    ],
+    "question": "合同是否约定了争议解决的仲裁员姓名？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q100",
+    "contract_ids": [
+      "lease_010"
+    ],
+    "question": "合同是否约定了设备日常保养的具体频次？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q101",
+    "contract_ids": [
+      "procurement_001"
+    ],
+    "question": "合同是否约定了原材料价格波动的调价公式？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q102",
+    "contract_ids": [
+      "procurement_002"
+    ],
+    "question": "合同是否约定了货物运输保险的投保金额？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q103",
+    "contract_ids": [
+      "procurement_003"
+    ],
+    "question": "合同是否约定了乙方项目负责人的姓名和联系方式？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q104",
+    "contract_ids": [
+      "procurement_004"
+    ],
+    "question": "合同是否约定了验收不合格后的具体返工期限？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q105",
+    "contract_ids": [
+      "procurement_005"
+    ],
+    "question": "合同是否约定了质保期后的延保费用？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q106",
+    "contract_ids": [
+      "procurement_006"
+    ],
+    "question": "合同是否约定了甲方指定第三方的最终验收标准？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q107",
+    "contract_ids": [
+      "procurement_007"
+    ],
+    "question": "合同是否约定了货物安装调试的具体费用？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q108",
+    "contract_ids": [
+      "procurement_008"
+    ],
+    "question": "合同是否约定了乙方员工的背景调查要求？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q109",
+    "contract_ids": [
+      "procurement_009"
+    ],
+    "question": "合同是否约定了争议解决的仲裁员姓名？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q110",
+    "contract_ids": [
+      "procurement_010"
+    ],
+    "question": "合同是否约定了乙方逾期交货时甲方的合同解除权行使期限？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q111",
+    "contract_ids": [
+      "service_001"
+    ],
+    "question": "合同是否约定了服务人员的具体姓名和身份证号？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q112",
+    "contract_ids": [
+      "service_002"
+    ],
+    "question": "合同是否约定了服务中断超过 24 小时的赔偿金额？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q113",
+    "contract_ids": [
+      "service_003"
+    ],
+    "question": "合同是否约定了服务团队的办公地点？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q114",
+    "contract_ids": [
+      "service_004"
+    ],
+    "question": "合同是否约定了甲方数据备份的具体频率？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q115",
+    "contract_ids": [
+      "service_005"
+    ],
+    "question": "合同是否约定了乙方分包商的名称？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q116",
+    "contract_ids": [
+      "service_006"
+    ],
+    "question": "合同是否约定了服务期满后的交接费用？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q117",
+    "contract_ids": [
+      "service_007"
+    ],
+    "question": "合同是否约定了服务人员的背景调查要求？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q118",
+    "contract_ids": [
+      "service_008"
+    ],
+    "question": "合同是否约定了争议解决的仲裁员姓名？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q119",
+    "contract_ids": [
+      "service_009"
+    ],
+    "question": "合同是否约定了服务费用的年度涨幅？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  },
+  {
+    "id": "Q120",
+    "contract_ids": [
+      "service_010"
+    ],
+    "question": "合同是否约定了甲方提供的测试数据规模？",
+    "type": "unanswerable",
+    "answerable": false,
+    "gold_clause_ids": [],
+    "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+    "risk_labels": []
+  }
+]

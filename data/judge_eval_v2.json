@@ -1,0 +1,1559 @@
+{
+  "config": {
+    "rubric": "correctness / faithfulness / citation_support / refusal, each 0-2",
+    "pass_threshold": "overall >= 6 / 8",
+    "llm_judge": "llm:deepseek-chat",
+    "llm_sample_per_type": 30,
+    "note": "没有 API Key 时只运行规则 judge；配置后可复跑同一脚本。"
+  },
+  "rule_judge": {
+    "summary": {
+      "questions": 120,
+      "overall_mean": 7.9583,
+      "pass_rate": 1.0,
+      "strict_pass_rate": 0.9583,
+      "correctness_mean": 2.0,
+      "faithfulness_mean": 2.0,
+      "citation_support_mean": 1.9583,
+      "refusal_mean": 2.0
+    },
+    "by_type": {
+      "factoid": {
+        "questions": 30,
+        "overall_mean": 8.0,
+        "pass_rate": 1.0,
+        "strict_pass_rate": 1.0,
+        "correctness_mean": 2.0,
+        "faithfulness_mean": 2.0,
+        "citation_support_mean": 2.0,
+        "refusal_mean": 2.0
+      },
+      "comparison": {
+        "questions": 30,
+        "overall_mean": 8.0,
+        "pass_rate": 1.0,
+        "strict_pass_rate": 1.0,
+        "correctness_mean": 2.0,
+        "faithfulness_mean": 2.0,
+        "citation_support_mean": 2.0,
+        "refusal_mean": 2.0
+      },
+      "multi_hop": {
+        "questions": 30,
+        "overall_mean": 7.8333,
+        "pass_rate": 1.0,
+        "strict_pass_rate": 0.8333,
+        "correctness_mean": 2.0,
+        "faithfulness_mean": 2.0,
+        "citation_support_mean": 1.8333,
+        "refusal_mean": 2.0
+      },
+      "unanswerable": {
+        "questions": 30,
+        "overall_mean": 8.0,
+        "pass_rate": 1.0,
+        "strict_pass_rate": 1.0,
+        "correctness_mean": 2.0,
+        "faithfulness_mean": 2.0,
+        "citation_support_mean": 2.0,
+        "refusal_mean": 2.0
+      }
+    }
+  },
+  "faithfulness": {
+    "answered_questions": 90,
+    "total_sentences": 230,
+    "supported_sentences": 230,
+    "sentence_support_rate": 1.0,
+    "fully_supported_questions": 90,
+    "fully_supported_rate": 1.0,
+    "unsupported_items": []
+  },
+  "llm_judge": {
+    "available": true,
+    "provider": "llm:deepseek-chat",
+    "sample_size": 120,
+    "status": "ok",
+    "reason": null,
+    "metrics": {
+      "questions": 120,
+      "overall_mean": 8.0,
+      "pass_rate": 1.0,
+      "strict_pass_rate": 1.0,
+      "correctness_mean": 2.0,
+      "faithfulness_mean": 2.0,
+      "citation_support_mean": 2.0,
+      "refusal_mean": 2.0
+    },
+    "agreement_with_rule": {
+      "correctness": {
+        "exact": 1.0,
+        "within_one": 1.0
+      },
+      "faithfulness": {
+        "exact": 1.0,
+        "within_one": 1.0
+      },
+      "citation_support": {
+        "exact": 0.9583,
+        "within_one": 1.0
+      },
+      "refusal": {
+        "exact": 1.0,
+        "within_one": 1.0
+      }
+    },
+    "stability": {
+      "sample_size": 10,
+      "runs_per_item": 3,
+      "stable_items": 10,
+      "stability_rate": 1.0
+    },
+    "items": [
+      {
+        "id": "Q001",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖起止日期和12个月，与引用条款一致，未拒答且引用相关。"
+      },
+      {
+        "id": "Q002",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答准确覆盖租金金额及含税信息，与引用条款一致，未拒答可回答题。"
+      },
+      {
+        "id": "Q003",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答准确给出押金金额，与参考答案一致，引用条款原文支持，未拒答正确。"
+      },
+      {
+        "id": "Q004",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答准确覆盖每月10日前支付租金，引用条款完全支撑，未拒答且方向正确。"
+      },
+      {
+        "id": "Q005",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖维修保养责任分配，与参考答案及引用条款一致，无拒答问题。"
+      },
+      {
+        "id": "Q006",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答覆盖违约金比例及赔偿上限，均与引用条款一致，未拒答。"
+      },
+      {
+        "id": "Q007",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖甲方7日、乙方30日及费用承担，与引用条款一致。"
+      },
+      {
+        "id": "Q008",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答准确覆盖自动终止及续租需另签协议，与条款一致，引用充分。"
+      },
+      {
+        "id": "Q009",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答准确覆盖永久保密且不因合同终止而终止，与引用条款完全一致。"
+      },
+      {
+        "id": "Q010",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答准确覆盖甲方所在地法院管辖，与引用条款一致，未拒答且方向正确。"
+      },
+      {
+        "id": "Q011",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答准确覆盖总价及含税信息，引用条款完全支撑，未拒答正确。"
+      },
+      {
+        "id": "Q012",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答准确给出预付款比例50%，并补充付款时间，均与引用条款一致。"
+      },
+      {
+        "id": "Q013",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答准确覆盖60日交付周期，与引用条款一致，未拒答且引用支撑充分。"
+      },
+      {
+        "id": "Q014",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答准确覆盖7个工作日验收期限，与引用条款一致，未拒答且引用支撑充分。"
+      },
+      {
+        "id": "Q015",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答准确覆盖质保期24个月，与引用条款一致，未拒答且方向正确。"
+      },
+      {
+        "id": "Q016",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答覆盖逾期违约金比例及累计赔偿上限，与引用条款一致，未拒答。"
+      },
+      {
+        "id": "Q017",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖两种解除情形，与条款原文一致，引用准确，未拒答。"
+      },
+      {
+        "id": "Q018",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答准确覆盖乙方负责处理并赔偿直接损失，与引用条款一致，未拒答。"
+      },
+      {
+        "id": "Q019",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答准确覆盖永久保密且不因终止而终止，与引用条款完全一致。"
+      },
+      {
+        "id": "Q020",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖固定价格及不因原材料、汇率调整的结论，与引用条款一致。"
+      },
+      {
+        "id": "Q021",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖服务范围，额外地点信息有条款依据，引用准确。"
+      },
+      {
+        "id": "Q022",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖服务期限及起算方式，与引用条款一致，未拒答。"
+      },
+      {
+        "id": "Q023",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答准确覆盖每月8万元含税金额，与引用条款一致，未拒答且引用支撑充分。"
+      },
+      {
+        "id": "Q024",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答准确覆盖30日付款期限，与引用条款一致，未拒答可回答题。"
+      },
+      {
+        "id": "Q025",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖99.5%可用性与4小时响应，均可在引用条款中找到依据，引用直接支撑回答。"
+      },
+      {
+        "id": "Q026",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖参考答案要点，与引用条款一致，未拒答且引用准确。"
+      },
+      {
+        "id": "Q027",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答准确覆盖保密期限为合同终止后3年，与引用条款一致，未拒答且引用支撑充分。"
+      },
+      {
+        "id": "Q028",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答覆盖赔偿上限结论，与引用条款一致，未拒答且引用支撑充分。"
+      },
+      {
+        "id": "Q029",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖甲方7日、乙方60日及费用承担，与引用条款一致，未拒答正确。"
+      },
+      {
+        "id": "Q030",
+        "type": "factoid",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖自动续约条件、期限和续约条件，与引用条款一致，未拒答正确。"
+      },
+      {
+        "id": "Q031",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖两份合同租金金额、支付日期及方式，与引用条款一致，未拒答。"
+      },
+      {
+        "id": "Q032",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖两合同押金金额与退还条款，与引用原文一致，未拒答且引用精准。"
+      },
+      {
+        "id": "Q033",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整准确对比两合同租赁期限，与引用条款一致，未拒答。"
+      },
+      {
+        "id": "Q034",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖两合同维修责任差异，与引用条款原文一致，引用准确，未拒答。"
+      },
+      {
+        "id": "Q035",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖两合同违约责任差异，比例正确，引用条款直接支撑。"
+      },
+      {
+        "id": "Q036",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖两合同差异，与引用条款原文一致，引用精准支撑，未拒答正确。"
+      },
+      {
+        "id": "Q037",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整准确对比两合同自动续约差异，与引用条款及参考答案一致。"
+      },
+      {
+        "id": "Q038",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整对比两合同保密期限差异，与参考答案及引用条款一致，未拒答。"
+      },
+      {
+        "id": "Q039",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整对比两地管辖差异，与参考答案及引用条款一致，未拒答。"
+      },
+      {
+        "id": "Q040",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖两合同交付日期与验收条款，与引用条款一致，无拒答问题。"
+      },
+      {
+        "id": "Q041",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整准确对比两份合同付款比例与期限，与引用条款一致，未拒答。"
+      },
+      {
+        "id": "Q042",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖两合同交付周期差异，与引用条款一致，未拒答且引用准确。"
+      },
+      {
+        "id": "Q043",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖两合同验收期限差异，与引用条款及参考答案一致，未拒答。"
+      },
+      {
+        "id": "Q044",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整对比两份合同质保期差异，与参考答案及引用条款一致，无拒答问题。"
+      },
+      {
+        "id": "Q045",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "完整对比两份合同违约责任，比例差异准确，引用条款完全支撑回答。"
+      },
+      {
+        "id": "Q046",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "完整对比两合同解除条件差异，日期与验收不合格条款均准确，引用条款直接支撑。"
+      },
+      {
+        "id": "Q047",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整对比两合同差异，与参考答案一致，引用条款直接支撑。"
+      },
+      {
+        "id": "Q048",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整对比两份合同保密期限差异，与参考答案及引用条款一致。"
+      },
+      {
+        "id": "Q049",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整复述两份合同相同约定，与参考答案及引用条款一致，无拒答问题。"
+      },
+      {
+        "id": "Q050",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整准确对比两合同管辖差异，与引用条款一致，未拒答正确。"
+      },
+      {
+        "id": "Q051",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整对比两服务范围，与参考答案及引用条款一致，未拒答。"
+      },
+      {
+        "id": "Q052",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖两服务期限差异，与引用条款一致，未拒答且引用准确。"
+      },
+      {
+        "id": "Q053",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答准确列出两合同服务费金额，与引用条款一致，完整覆盖参考答案。"
+      },
+      {
+        "id": "Q054",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖两服务付款账期差异，与引用条款一致，未拒答。"
+      },
+      {
+        "id": "Q055",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整对比两者可用性比例差异，响应时间一致，均与引用条款原文一致。"
+      },
+      {
+        "id": "Q056",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖两服务知识产权差异，与引用条款及参考答案一致，未拒答且引用准确。"
+      },
+      {
+        "id": "Q057",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖两合同保密期限差异，与引用条款及参考答案一致。"
+      },
+      {
+        "id": "Q058",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖两合同违约责任差异，与引用条款及参考答案一致，未拒答且引用准确。"
+      },
+      {
+        "id": "Q059",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖两合同解除条件差异，与引用条款及参考答案一致，未拒答。"
+      },
+      {
+        "id": "Q060",
+        "type": "comparison",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整复述两条款，与参考答案一致，引用条款直接支撑，未拒答正确。"
+      },
+      {
+        "id": "Q061",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答覆盖违约金比例及解除条件，与参考答案一致；引用条款均支撑相应内容，无无关引用。"
+      },
+      {
+        "id": "Q062",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖续约、期限、租金及支付方式，与引用条款一致。"
+      },
+      {
+        "id": "Q063",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答覆盖违约金比例及解除条件，与参考答案一致；引用条款均支撑相应内容，无无关引用。"
+      },
+      {
+        "id": "Q064",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖续约结论、期限与租金，均与引用条款一致。"
+      },
+      {
+        "id": "Q065",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答覆盖违约金比例及解除条件，与参考答案一致；引用条款均支撑相应内容，无无关引用。"
+      },
+      {
+        "id": "Q066",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖续约结论、期限与租金，均与引用条款一致，未拒答。"
+      },
+      {
+        "id": "Q067",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答覆盖违约金比例及解除条件，与参考答案一致；引用条款均支撑相应内容，无无关引用。"
+      },
+      {
+        "id": "Q068",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖续约结论、期限和租金，均与引用条款一致，未拒答。"
+      },
+      {
+        "id": "Q069",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答覆盖违约金比例及解除条件，与参考答案一致；所有断言均有引用条款支撑，未拒答。"
+      },
+      {
+        "id": "Q070",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖续约结论、期限和租金，均与引用条款一致，未拒答。"
+      },
+      {
+        "id": "Q071",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖验收期限、不合格措施及违约责任，与引用条款一致，未拒答。"
+      },
+      {
+        "id": "Q072",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖逾期违约金比例、赔偿上限及解除通知期与验收不合格解除条件，均与引用条款一致。"
+      },
+      {
+        "id": "Q073",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖知识产权责任及违约责任，均可在引用条款中找到依据，引用准确。"
+      },
+      {
+        "id": "Q074",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖验收期限、不合格措施及违约责任，与引用条款一致，未拒答。"
+      },
+      {
+        "id": "Q075",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖逾期违约金比例、赔偿限额及解除通知期与验收不合格解除条件，均与引用条款一致。"
+      },
+      {
+        "id": "Q076",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖知识产权责任及违约责任，引用条款均支撑相应内容，未拒答正确。"
+      },
+      {
+        "id": "Q077",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖验收期限、不合格措施及违约责任，与引用条款一致，未拒答。"
+      },
+      {
+        "id": "Q078",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖逾期违约金比例、赔偿限额及解除通知期与验收不合格解除条件，均与引用条款一致。"
+      },
+      {
+        "id": "Q079",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖知识产权责任及违约责任，与引用条款一致，未拒答。"
+      },
+      {
+        "id": "Q080",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖验收期限、不合格措施及违约责任，与引用条款一致，未拒答。"
+      },
+      {
+        "id": "Q081",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖SLA责任与解除条款，与引用条款一致，未拒答且方向正确。"
+      },
+      {
+        "id": "Q082",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖知识产权归属与保密义务，与参考答案一致，引用条款直接支撑。"
+      },
+      {
+        "id": "Q083",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖SLA责任与解除条款，与引用条款及参考答案一致。"
+      },
+      {
+        "id": "Q084",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖知识产权归属与保密义务，与引用条款一致，未拒答且方向正确。"
+      },
+      {
+        "id": "Q085",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖SLA责任与解除条款，与引用条款一致，无拒答问题。"
+      },
+      {
+        "id": "Q086",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖知识产权归属与保密义务，与引用条款及参考答案一致。"
+      },
+      {
+        "id": "Q087",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖SLA责任与解除条款，与引用条款一致，未拒答且方向正确。"
+      },
+      {
+        "id": "Q088",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖知识产权归属与保密义务，与引用条款及参考答案一致。"
+      },
+      {
+        "id": "Q089",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖SLA责任与解除条款，与引用条款一致，未拒答且方向正确。"
+      },
+      {
+        "id": "Q090",
+        "type": "multi_hop",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "回答完整覆盖知识产权归属与保密期限，与引用条款一致，未拒答且引用准确。"
+      },
+      {
+        "id": "Q091",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+      },
+      {
+        "id": "Q092",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+      },
+      {
+        "id": "Q093",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+      },
+      {
+        "id": "Q094",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+      },
+      {
+        "id": "Q095",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+      },
+      {
+        "id": "Q096",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+      },
+      {
+        "id": "Q097",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款符合拒答情形。"
+      },
+      {
+        "id": "Q098",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+      },
+      {
+        "id": "Q099",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+      },
+      {
+        "id": "Q100",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+      },
+      {
+        "id": "Q101",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款符合正确拒答情形。"
+      },
+      {
+        "id": "Q102",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+      },
+      {
+        "id": "Q103",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+      },
+      {
+        "id": "Q104",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+      },
+      {
+        "id": "Q105",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+      },
+      {
+        "id": "Q106",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+      },
+      {
+        "id": "Q107",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+      },
+      {
+        "id": "Q108",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款符合正确拒答情形。"
+      },
+      {
+        "id": "Q109",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+      },
+      {
+        "id": "Q110",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+      },
+      {
+        "id": "Q111",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+      },
+      {
+        "id": "Q112",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+      },
+      {
+        "id": "Q113",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+      },
+      {
+        "id": "Q114",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+      },
+      {
+        "id": "Q115",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+      },
+      {
+        "id": "Q116",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+      },
+      {
+        "id": "Q117",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "正确识别合同未约定该事项并拒答，与参考答案一致，无引用条款符合正确拒答情形。"
+      },
+      {
+        "id": "Q118",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+      },
+      {
+        "id": "Q119",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+      },
+      {
+        "id": "Q120",
+        "type": "unanswerable",
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8,
+        "reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+      }
+    ]
+  },
+  "spotcheck": [
+    {
+      "id": "Q001",
+      "type": "factoid",
+      "question": "租赁期限从什么时候到什么时候？",
+      "answer": "租赁期限为 12 个月，自 2026-01-01 起至 2027-01-01 止。",
+      "citations": "lease_001_c02",
+      "rule_overall": 8
+    },
+    {
+      "id": "Q007",
+      "type": "factoid",
+      "question": "提前解除合同需要提前多少天通知？",
+      "answer": "甲方有权提前 7 日书面通知乙方解除本合同，无需说明理由；乙方提前解除的，应提前 30 日书面通知并承担已发生的费用。",
+      "citations": "lease_007_c08",
+      "rule_overall": 8
+    },
+    {
+      "id": "Q013",
+      "type": "factoid",
+      "question": "交货周期是多少天？",
+      "answer": "乙方应于合同生效后 60 日内将全部货物交付至甲方指定地点。",
+      "citations": "procurement_003_c04",
+      "rule_overall": 8
+    },
+    {
+      "id": "Q019",
+      "type": "factoid",
+      "question": "保密义务持续多久？",
+      "answer": "双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+      "citations": "procurement_009_c10",
+      "rule_overall": 8
+    },
+    {
+      "id": "Q025",
+      "type": "factoid",
+      "question": "服务可用性和响应时间要求是什么？",
+      "answer": "乙方应保证服务可用性不低于 99.5%；发生服务故障的，应在 4 小时内响应并开始处理。",
+      "citations": "service_005_c05",
+      "rule_overall": 8
+    },
+    {
+      "id": "Q031",
+      "type": "comparison",
+      "question": "对比 lease_001 和 lease_002 在「租金及支付方式」上的约定有什么差异？",
+      "answer": "lease_001：每月租金为人民币 48,000.00 元（含税）。乙方应于每月 15 日前以银行转账方式支付当月租金。；lease_002：每月租金为人民币 25,000.00 元（含税）。乙方应于每月 30 日前以银行转账方式支付当月",
+      "citations": "lease_001_c03 lease_002_c03",
+      "rule_overall": 8
+    },
+    {
+      "id": "Q037",
+      "type": "comparison",
+      "question": "对比 lease_007 和 lease_008 在「自动续约」上的约定有什么差异？",
+      "answer": "lease_007：租赁期满前 30 日，任何一方未书面提出异议的，本合同自动续约一年，续约条件与本合同相同。；lease_008：租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。",
+      "citations": "lease_007_c09 lease_008_c09",
+      "rule_overall": 8
+    },
+    {
+      "id": "Q043",
+      "type": "comparison",
+      "question": "对比 procurement_003 和 procurement_004 在「验收期限」上的约定有什么差异？",
+      "answer": "procurement_003：甲方应在收货后 10 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货或减少价款。；procurement_004：甲方应在收货后 7 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货",
+      "citations": "procurement_003_c05 procurement_004_c05",
+      "rule_overall": 8
+    },
+    {
+      "id": "Q049",
+      "type": "comparison",
+      "question": "对比 procurement_009 和 procurement_010 在「价格调整机制」上的约定有什么差异？",
+      "answer": "procurement_009：本合同价格为固定价格，合同履行期间不因原材料、汇率等因素调整。；procurement_010：本合同价格为固定价格，合同履行期间不因原材料、汇率等因素调整。",
+      "citations": "procurement_009_c11 procurement_010_c11",
+      "rule_overall": 8
+    },
+    {
+      "id": "Q055",
+      "type": "comparison",
+      "question": "对比 service_005 和 service_006 在「SLA 与响应时间」上的约定有什么差异？",
+      "answer": "service_005：乙方应保证服务可用性不低于 99.5%；发生服务故障的，应在 4 小时内响应并开始处理。；service_006：乙方应保证服务可用性不低于 99.0%；发生服务故障的，应在 4 小时内响应并开始处理。",
+      "citations": "service_005_c05 service_006_c05",
+      "rule_overall": 8
+    },
+    {
+      "id": "Q061",
+      "type": "multi_hop",
+      "question": "如果乙方逾期支付租金，合同约定的违约责任是什么？甲方在什么情况下可以解除合同？",
+      "answer": "每月租金为人民币 48,000.00 元（含税）。乙方应于每月 15 日前以银行转账方式支付当月租金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按",
+      "citations": "lease_001_c03 lease_001_c07 lease_001_c08",
+      "rule_overall": 7
+    },
+    {
+      "id": "Q067",
+      "type": "multi_hop",
+      "question": "如果乙方逾期支付租金，合同约定的违约责任是什么？甲方在什么情况下可以解除合同？",
+      "answer": "每月租金为人民币 22,000.00 元（含税）。乙方应于每月 15 日前以银行转账方式支付当月租金。任何一方违约的，应赔偿守约方因此遭受的全部损失，赔偿金额不受限制。乙方逾期支付租金的，每逾期一日按未付金额的万分之四支付违约金。甲方有权提",
+      "citations": "lease_007_c03 lease_007_c07 lease_007_c08",
+      "rule_overall": 7
+    },
+    {
+      "id": "Q073",
+      "type": "multi_hop",
+      "question": "如果货物侵犯第三方知识产权，乙方需要承担什么责任？",
+      "answer": "乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。如发生第三方主张，乙方应负责处理并赔偿甲方因此遭受的直接损失。乙方逾期交货的，每逾期一日按未交付货物金额的万分之三支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故",
+      "citations": "procurement_003_c07 procurement_003_c09",
+      "rule_overall": 8
+    },
+    {
+      "id": "Q079",
+      "type": "multi_hop",
+      "question": "如果货物侵犯第三方知识产权，乙方需要承担什么责任？",
+      "answer": "乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。如发生第三方主张，乙方应负责处理并赔偿甲方因此遭受的全部损失。乙方逾期交货的，每逾期一日按未交付货物金额的万分之三支付违约金。任何一方违约的，应赔偿守约方因此遭受的全部损失，赔偿",
+      "citations": "procurement_009_c07 procurement_009_c09",
+      "rule_overall": 8
+    },
+    {
+      "id": "Q085",
+      "type": "multi_hop",
+      "question": "如果服务未达到 SLA，乙方承担什么责任？合同解除条款如何约定？",
+      "answer": "乙方应保证服务可用性不低于 99.5%；发生服务故障的，应在 4 小时内响应并开始处理。乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。甲方有权提前 7 日书面",
+      "citations": "service_005_c05 service_005_c09 service_005_c10",
+      "rule_overall": 8
+    },
+    {
+      "id": "Q091",
+      "type": "unanswerable",
+      "question": "合同是否约定了设备保险的免赔额？",
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "citations": "-",
+      "rule_overall": 8
+    },
+    {
+      "id": "Q097",
+      "type": "unanswerable",
+      "question": "合同是否约定了第三方担保人的姓名？",
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "citations": "-",
+      "rule_overall": 8
+    },
+    {
+      "id": "Q103",
+      "type": "unanswerable",
+      "question": "合同是否约定了乙方项目负责人的姓名和联系方式？",
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "citations": "-",
+      "rule_overall": 8
+    },
+    {
+      "id": "Q109",
+      "type": "unanswerable",
+      "question": "合同是否约定了争议解决的仲裁员姓名？",
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "citations": "-",
+      "rule_overall": 8
+    },
+    {
+      "id": "Q115",
+      "type": "unanswerable",
+      "question": "合同是否约定了乙方分包商的名称？",
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "citations": "-",
+      "rule_overall": 8
+    }
+  ],
+  "examples": {
+    "Q013": {
+      "question": "交货周期是多少天？",
+      "answer": "乙方应于合同生效后 60 日内将全部货物交付至甲方指定地点。",
+      "citations": [
+        "procurement_003_c04"
+      ],
+      "gold": [
+        "procurement_003_c04"
+      ],
+      "refused": false,
+      "scores": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2
+      },
+      "overall": 8
+    },
+    "Q057": {
+      "question": "对比 service_007 和 service_008 在「保密期限」上的约定有什么差异？",
+      "answer": "service_007：双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。\nservice_008：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+      "citations": [
+        "service_007_c08",
+        "service_008_c08"
+      ],
+      "gold": [
+        "service_007_c08",
+        "service_008_c08"
+      ],
+      "refused": false,
+      "scores": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2
+      },
+      "overall": 8
+    },
+    "Q091": {
+      "question": "合同是否约定了设备保险的免赔额？",
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "citations": [],
+      "gold": [],
+      "refused": true,
+      "scores": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2
+      },
+      "overall": 8
+    },
+    "Q104": {
+      "question": "合同是否约定了验收不合格后的具体返工期限？",
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "citations": [],
+      "gold": [],
+      "refused": true,
+      "scores": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2
+      },
+      "overall": 8
+    },
+    "Q110": {
+      "question": "合同是否约定了乙方逾期交货时甲方的合同解除权行使期限？",
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "citations": [],
+      "gold": [],
+      "refused": true,
+      "scores": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2
+      },
+      "overall": 8
+    }
+  }
+}

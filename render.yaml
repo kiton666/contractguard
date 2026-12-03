@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: contractguard
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: CONTRACTGUARD_MODE
+        value: hash

@@ -1,0 +1,285 @@
+{
+  "note": "本文件是对 2026-11-29 多要点修复后回答的 AI 重评（DeepSeek harness agent 按 rubric 初评），不是作者逐条复核；旧文件 judge_spotcheck_labels.json 及其一致率表保留不动，两者不得混用。",
+  "rubric": "correctness / faithfulness / citation_support / refusal，各 0-2；总分 >= 6 视为通过",
+  "reviewed_at": "2026-11-29",
+  "confirmed_by_author": false,
+  "labels": {
+    "Q002": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "回答与参考答案一致，引用条款支撑完整。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q005": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "回答与参考答案一致，引用条款支撑完整。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q009": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "回答与参考答案一致，引用条款支撑完整。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q012": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "回答与参考答案一致，引用条款支撑完整。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q016": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "新回答补上了「累计赔偿总额不超过合同总价」的赔偿上限，违约金比例仍正确。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q020": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "回答与参考答案一致，引用条款支撑完整。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q023": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "回答与参考答案一致，引用条款支撑完整。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q027": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "回答与参考答案一致，引用条款支撑完整。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q032": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "两侧差异点均正确，引用条款与回答一致。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q035": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "新回答两侧都给出了万分之三 vs 万分之五的违约金差异，不再只答相同的赔偿上限。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q039": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "两侧差异点均正确，引用条款与回答一致。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q042": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "两侧差异点均正确，引用条款与回答一致。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q046": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "两侧差异点均正确，引用条款与回答一致。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q050": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "两侧差异点均正确，引用条款与回答一致。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q053": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "两侧差异点均正确，引用条款与回答一致。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q057": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "两侧差异点均正确，引用条款与回答一致。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q062": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "新回答补上了每月租金 25,000.00 元（含税），续约需另签协议与期限也保留。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q065": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "新回答补上了「累计赔偿总额不超过年度租金总额」的赔偿上限，违约金与解除约定完整。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q070": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "新回答补上了每月租金 45,000.00 元（含税），续约需另签协议与期限也保留。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q074": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "新回答覆盖「更换、退货或减少价款」三项措施，并保留违约责任与赔偿不受限的约定。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q078": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "新回答补上了赔偿上限与「两次验收不合格可解除」，违约金比例与解除通知期正确。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q082": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "回答与参考答案一致，引用条款支撑完整。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q087": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "回答与参考答案一致，引用条款支撑完整。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q092": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "无答案题正确拒答，未编造条款或引用。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q095": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "无答案题正确拒答，未编造条款或引用。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q100": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "无答案题正确拒答，未编造条款或引用。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q104": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "无答案题正确拒答，未编造条款或引用。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q108": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "无答案题正确拒答，未编造条款或引用。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q112": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "无答案题正确拒答，未编造条款或引用。",
+      "source": "ai_reviewed_20261129"
+    },
+    "Q117": {
+      "correctness": 2,
+      "faithfulness": 2,
+      "citation_support": 2,
+      "refusal": 2,
+      "note": "无答案题正确拒答，未编造条款或引用。",
+      "source": "ai_reviewed_20261129"
+    }
+  },
+  "provenance": {
+    "ai_reviewed_20261129": 30,
+    "note": "30 条旧 AI 初评样本按新回答重评；评分未参考旧分数，仅备注中说明与旧初评的差异。20 条作者逐条复核的标签未重评，仍以旧快照为准。"
+  },
+  "sample_ids": [
+    "Q002",
+    "Q005",
+    "Q009",
+    "Q012",
+    "Q016",
+    "Q020",
+    "Q023",
+    "Q027",
+    "Q032",
+    "Q035",
+    "Q039",
+    "Q042",
+    "Q046",
+    "Q050",
+    "Q053",
+    "Q057",
+    "Q062",
+    "Q065",
+    "Q070",
+    "Q074",
+    "Q078",
+    "Q082",
+    "Q087",
+    "Q092",
+    "Q095",
+    "Q100",
+    "Q104",
+    "Q108",
+    "Q112",
+    "Q117"
+  ],
+  "source_answers": "data/answer_eval.json（2026-11-29 多要点修复后）"
+}

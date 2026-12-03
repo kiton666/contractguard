@@ -1,0 +1,145 @@
+{
+  "config": {
+    "questions": 120,
+    "implicit_questions": 60,
+    "global_depth": 10,
+    "note": "隐式问题按当前合同上下文处理，对应 scoped 检索假设。"
+  },
+  "type_routing": {
+    "answerable_questions": 90,
+    "accuracy": 1.0,
+    "confusion": {
+      "factoid": {
+        "factoid": 30
+      },
+      "comparison": {
+        "comparison": 30
+      },
+      "multi_hop": {
+        "multi_hop": 30
+      }
+    },
+    "unanswerable_treated_as": "factoid"
+  },
+  "contract_routing": {
+    "comparison_explicit": {
+      "questions": 30,
+      "exact_match": 30,
+      "accuracy": 1.0
+    },
+    "implicit": {
+      "questions": 60,
+      "with_explicit_ids": 0,
+      "requires_context": 60,
+      "avg_candidate_contracts": 10.0,
+      "candidate_distribution": {
+        "10": 60
+      }
+    }
+  },
+  "global_inference": {
+    "top1_contract_accuracy": 0.0667,
+    "top10_contract_coverage": 0.7833,
+    "inferred_scope": {
+      "questions": 60,
+      "recall_at_5_any": 0.0667,
+      "recall_at_5_all": 0.0667,
+      "mrr": 0.0667,
+      "gold_coverage_at_5": 0.0667
+    },
+    "oracle_scope": {
+      "questions": 60,
+      "recall_at_5_any": 1.0,
+      "recall_at_5_all": 1.0,
+      "mrr": 1.0,
+      "gold_coverage_at_5": 1.0
+    }
+  },
+  "examples": [
+    {
+      "id": "Q001",
+      "type": "factoid",
+      "question": "租赁期限从什么时候到什么时候？",
+      "gold_contract": "lease_001",
+      "predicted_contract": "lease_006",
+      "gold": [
+        "lease_001_c02"
+      ],
+      "inferred_top5": [
+        "lease_006_c02",
+        "lease_006_c09",
+        "lease_006_c04",
+        "lease_006_c06",
+        "lease_006_c01"
+      ]
+    },
+    {
+      "id": "Q002",
+      "type": "factoid",
+      "question": "每月租金是多少？",
+      "gold_contract": "lease_002",
+      "predicted_contract": "lease_006",
+      "gold": [
+        "lease_002_c03"
+      ],
+      "inferred_top5": [
+        "lease_006_c03",
+        "lease_006_c02",
+        "lease_006_c09",
+        "lease_006_c04",
+        "lease_006_c07"
+      ]
+    },
+    {
+      "id": "Q003",
+      "type": "factoid",
+      "question": "押金金额是多少？",
+      "gold_contract": "lease_003",
+      "predicted_contract": "lease_006",
+      "gold": [
+        "lease_003_c04"
+      ],
+      "inferred_top5": [
+        "lease_006_c04",
+        "lease_006_c07",
+        "lease_006_c09",
+        "lease_006_c02",
+        "lease_006_c10"
+      ]
+    },
+    {
+      "id": "Q004",
+      "type": "factoid",
+      "question": "租金应在每月几日前支付？",
+      "gold_contract": "lease_004",
+      "predicted_contract": "lease_006",
+      "gold": [
+        "lease_004_c03"
+      ],
+      "inferred_top5": [
+        "lease_006_c03",
+        "lease_006_c04",
+        "lease_006_c07",
+        "lease_006_c02",
+        "lease_006_c09"
+      ]
+    },
+    {
+      "id": "Q005",
+      "type": "factoid",
+      "question": "租赁期间的维修保养由谁负责？",
+      "gold_contract": "lease_005",
+      "predicted_contract": "lease_006",
+      "gold": [
+        "lease_005_c06"
+      ],
+      "inferred_top5": [
+        "lease_006_c06",
+        "lease_006_c02",
+        "lease_006_c09",
+        "lease_006_c04",
+        "lease_006_c01"
+      ]
+    }
+  ]
+}

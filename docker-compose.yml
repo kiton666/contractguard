@@ -1,0 +1,18 @@
+services:
+  contractguard:
+    build:
+      context: .
+      # 需要 BGE / OCR 时改成 "true"（镜像会大很多，BGE 启动约 60 秒）：
+      #   INSTALL_BGE=true docker compose up --build
+      args:
+        INSTALL_BGE: ${INSTALL_BGE:-false}
+        INSTALL_OCR: ${INSTALL_OCR:-false}
+    image: contractguard:local
+    ports:
+      - "8080:8000"
+    environment:
+      CONTRACTGUARD_MODE: ${CONTRACTGUARD_MODE:-hash}
+    # BGE 镜像第一次启动要下载模型；把宿主机缓存挂进来后重启秒级就绪。
+    # volumes:
+    #   - ~/.cache/huggingface:/home/app/.cache/huggingface
+    restart: unless-stopped

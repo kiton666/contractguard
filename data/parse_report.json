@@ -1,0 +1,14 @@
+{
+  "contracts_parsed": 30,
+  "clauses_parsed": 360,
+  "manifest_contracts": 30,
+  "manifest_clauses": 360,
+  "missing_contracts": [],
+  "extra_contracts": [],
+  "missing_clauses": [],
+  "extra_clauses": [],
+  "text_mismatches": [],
+  "heading_mismatches": [],
+  "metadata_mismatches": [],
+  "status": "pass"
+}

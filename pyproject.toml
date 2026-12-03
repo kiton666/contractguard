@@ -1,0 +1,11 @@
+[tool.ruff]
+target-version = "py310"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+
+# 只收集 tests/：避免受限环境里无法读取的临时目录（如 pytest-cache-files-*）
+# 被当成收集路径而中断整个测试会话。
+[tool.pytest.ini_options]
+testpaths = ["tests"]

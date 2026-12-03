@@ -1,0 +1,4075 @@
+[
+  {
+    "id": "lease_001",
+    "type": "lease",
+    "title": "高精度数控机床租赁合同",
+    "file": "contracts/lease_001.md",
+    "parties": {
+      "party_a": "上海启明设备租赁有限公司",
+      "party_b": "上海智造精密制造有限公司",
+      "role_a": "出租方",
+      "role_b": "承租方"
+    },
+    "sign_date": "2025-12-17",
+    "clauses": [
+      {
+        "id": "lease_001_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "租赁标的",
+        "text": "甲方将高精度数控机床（型号：CNC-850，数量：2 台）出租给乙方使用，交付地点为上海市浦东新区张江路 88 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_001_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "租赁期限",
+        "text": "租赁期限为 12 个月，自 2026-01-01 起至 2027-01-01 止。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_001_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "租金及支付方式",
+        "text": "每月租金为人民币 48,000.00 元（含税）。乙方应于每月 15 日前以银行转账方式支付当月租金。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_001_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "押金",
+        "text": "乙方应于本合同签订后 5 个工作日内支付押金人民币 96,000.00 元。租赁期满且无违约、无损坏的，甲方应在 15 个工作日内无息退还。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_001_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "交付与验收",
+        "text": "甲方应于 2025-12-25 前将设备交付至约定地点。乙方应在设备到达后 5 个工作日内完成验收，逾期未提出书面异议视为验收合格。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_001_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "维修与保养",
+        "text": "租赁期间，设备的日常保养由乙方负责；非因乙方原因产生的重大故障，由甲方负责维修并承担费用。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_001_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "违约责任",
+        "text": "任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之五支付违约金。",
+        "risk_labels": [
+          "liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_001_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "合同解除",
+        "text": "任何一方需提前解除本合同的，应提前 30 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_001_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "自动续约",
+        "text": "租赁期满前 30 日，任何一方未书面提出异议的，本合同自动续约一年，续约条件与本合同相同。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_001_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_001_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交甲方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_001_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "其他",
+        "text": "本合同一式两份，双方各执一份，自双方盖章之日起生效。通知地址以合同首部载明为准。",
+        "risk_labels": [],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "lease_002",
+    "type": "lease",
+    "title": "办公电脑租赁合同",
+    "file": "contracts/lease_002.md",
+    "parties": {
+      "party_a": "上海恒达办公设备有限公司",
+      "party_b": "上海数联信息技术有限公司",
+      "role_a": "出租方",
+      "role_b": "承租方"
+    },
+    "sign_date": "2026-01-17",
+    "clauses": [
+      {
+        "id": "lease_002_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "租赁标的",
+        "text": "甲方将商用笔记本电脑（型号：ThinkPad X1，数量：50 台）出租给乙方使用，交付地点为上海市徐汇区漕溪北路 100 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_002_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "租赁期限",
+        "text": "租赁期限为 24 个月，自 2026-02-01 起至 2028-02-01 止。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_002_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "租金及支付方式",
+        "text": "每月租金为人民币 25,000.00 元（含税）。乙方应于每月 30 日前以银行转账方式支付当月租金。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_002_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "押金",
+        "text": "乙方应于本合同签订后 5 个工作日内支付押金人民币 50,000.00 元。租赁期满且无违约、无损坏的，甲方应在 15 个工作日内无息退还。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_002_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "交付与验收",
+        "text": "甲方应于 2026-01-25 前将设备交付至约定地点。乙方应在设备到达后 3 个工作日内完成验收，逾期未提出书面异议视为验收合格。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_002_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "维修与保养",
+        "text": "租赁期间，设备的日常保养由乙方负责；非因乙方原因产生的重大故障，由甲方负责维修并承担费用。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_002_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "违约责任",
+        "text": "任何一方违约的，应赔偿守约方因此遭受的全部损失，赔偿金额不受限制。乙方逾期支付租金的，每逾期一日按未付金额的万分之三支付违约金。",
+        "risk_labels": [
+          "liability",
+          "unlimited_liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_002_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "合同解除",
+        "text": "甲方有权提前 7 日书面通知乙方解除本合同，无需说明理由；乙方提前解除的，应提前 30 日书面通知并承担已发生的费用。",
+        "risk_labels": [
+          "termination",
+          "unilateral_change"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_002_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "自动续约",
+        "text": "租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_002_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_002_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交甲方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_002_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "其他",
+        "text": "本合同一式两份，双方各执一份，自双方盖章之日起生效。通知地址以合同首部载明为准。",
+        "risk_labels": [],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "lease_003",
+    "type": "lease",
+    "title": "服务器租赁合同",
+    "file": "contracts/lease_003.md",
+    "parties": {
+      "party_a": "上海云帆科技有限公司",
+      "party_b": "上海建工第三工程有限公司",
+      "role_a": "出租方",
+      "role_b": "承租方"
+    },
+    "sign_date": "2026-02-14",
+    "clauses": [
+      {
+        "id": "lease_003_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "租赁标的",
+        "text": "甲方将机架式服务器（型号：RX-730，数量：10 台）出租给乙方使用，交付地点为上海市闵行区紫竹路 200 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_003_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "租赁期限",
+        "text": "租赁期限为 12 个月，自 2026-03-01 起至 2027-03-01 止。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_003_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "租金及支付方式",
+        "text": "每月租金为人民币 36,000.00 元（含税）。乙方应于每月 20 日前以银行转账方式支付当月租金。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_003_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "押金",
+        "text": "乙方应于本合同签订后 5 个工作日内支付押金人民币 72,000.00 元。租赁期满且无违约、无损坏的，甲方应在 15 个工作日内无息退还。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_003_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "交付与验收",
+        "text": "甲方应于 2026-02-20 前将设备交付至约定地点。乙方应在设备到达后 5 个工作日内完成验收，逾期未提出书面异议视为验收合格。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_003_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "维修与保养",
+        "text": "租赁期间设备的全部维修和保养由甲方负责，费用由甲方承担。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_003_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "违约责任",
+        "text": "任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之五支付违约金。",
+        "risk_labels": [
+          "liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_003_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "合同解除",
+        "text": "任何一方需提前解除本合同的，应提前 60 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_003_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "自动续约",
+        "text": "租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_003_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_003_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交乙方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_003_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "其他",
+        "text": "本合同一式两份，双方各执一份，自双方盖章之日起生效。通知地址以合同首部载明为准。",
+        "risk_labels": [],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "lease_004",
+    "type": "lease",
+    "title": "工程机械租赁合同",
+    "file": "contracts/lease_004.md",
+    "parties": {
+      "party_a": "上海城建机械有限公司",
+      "party_b": "上海汇智咨询有限公司",
+      "role_a": "出租方",
+      "role_b": "承租方"
+    },
+    "sign_date": "2026-03-17",
+    "clauses": [
+      {
+        "id": "lease_004_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "租赁标的",
+        "text": "甲方将液压挖掘机（型号：CAT-320，数量：1 台）出租给乙方使用，交付地点为上海市宝山区沪太路 500 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_004_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "租赁期限",
+        "text": "租赁期限为 6 个月，自 2026-04-01 起至 2026-10-01 止。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_004_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "租金及支付方式",
+        "text": "每月租金为人民币 58,000.00 元（含税）。乙方应于每月 10 日前以银行转账方式支付当月租金。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_004_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "押金",
+        "text": "乙方应于本合同签订后 5 个工作日内支付押金人民币 116,000.00 元。租赁期满且无违约、无损坏的，甲方应在 15 个工作日内无息退还。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_004_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "交付与验收",
+        "text": "甲方应于 2026-03-25 前将设备交付至约定地点。乙方应在设备到达后 3 个工作日内完成验收，逾期未提出书面异议视为验收合格。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_004_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "维修与保养",
+        "text": "租赁期间设备的全部维修和保养由乙方负责，费用由乙方承担。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_004_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "违约责任",
+        "text": "任何一方违约的，应赔偿守约方因此遭受的全部损失，赔偿金额不受限制。乙方逾期支付租金的，每逾期一日按未付金额的万分之八支付违约金。",
+        "risk_labels": [
+          "liability",
+          "unlimited_liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_004_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "合同解除",
+        "text": "甲方有权提前 7 日书面通知乙方解除本合同，无需说明理由；乙方提前解除的，应提前 30 日书面通知并承担已发生的费用。",
+        "risk_labels": [
+          "termination",
+          "unilateral_change"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_004_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "自动续约",
+        "text": "租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_004_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_004_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交甲方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_004_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "其他",
+        "text": "本合同一式两份，双方各执一份，自双方盖章之日起生效。通知地址以合同首部载明为准。",
+        "risk_labels": [],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "lease_005",
+    "type": "lease",
+    "title": "会议设备租赁合同",
+    "file": "contracts/lease_005.md",
+    "parties": {
+      "party_a": "上海视讯科技有限公司",
+      "party_b": "上海优品供应链有限公司",
+      "role_a": "出租方",
+      "role_b": "承租方"
+    },
+    "sign_date": "2026-04-16",
+    "clauses": [
+      {
+        "id": "lease_005_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "租赁标的",
+        "text": "甲方将视频会议终端（型号：MX-900，数量：5 台）出租给乙方使用，交付地点为上海市静安区南京西路 300 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_005_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "租赁期限",
+        "text": "租赁期限为 12 个月，自 2026-05-01 起至 2027-05-01 止。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_005_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "租金及支付方式",
+        "text": "每月租金为人民币 12,000.00 元（含税）。乙方应于每月 25 日前以银行转账方式支付当月租金。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_005_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "押金",
+        "text": "乙方应于本合同签订后 5 个工作日内支付押金人民币 24,000.00 元。租赁期满且无违约、无损坏的，甲方应在 15 个工作日内无息退还。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_005_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "交付与验收",
+        "text": "甲方应于 2026-04-25 前将设备交付至约定地点。乙方应在设备到达后 3 个工作日内完成验收，逾期未提出书面异议视为验收合格。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_005_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "维修与保养",
+        "text": "租赁期间，设备的日常保养由乙方负责；非因乙方原因产生的重大故障，由甲方负责维修并承担费用。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_005_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "违约责任",
+        "text": "任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之三支付违约金。",
+        "risk_labels": [
+          "liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_005_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "合同解除",
+        "text": "任何一方需提前解除本合同的，应提前 30 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_005_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "自动续约",
+        "text": "租赁期满前 30 日，任何一方未书面提出异议的，本合同自动续约一年，续约条件与本合同相同。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_005_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_005_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交乙方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_005_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "其他",
+        "text": "本合同一式两份，双方各执一份，自双方盖章之日起生效。通知地址以合同首部载明为准。",
+        "risk_labels": [],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "lease_006",
+    "type": "lease",
+    "title": "仓储货架租赁合同",
+    "file": "contracts/lease_006.md",
+    "parties": {
+      "party_a": "上海仓储设备有限公司",
+      "party_b": "上海生物医药研究院",
+      "role_a": "出租方",
+      "role_b": "承租方"
+    },
+    "sign_date": "2026-05-17",
+    "clauses": [
+      {
+        "id": "lease_006_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "租赁标的",
+        "text": "甲方将重型仓储货架（型号：SR-200，数量：100 台）出租给乙方使用，交付地点为上海市嘉定区胜辛路 600 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_006_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "租赁期限",
+        "text": "租赁期限为 24 个月，自 2026-06-01 起至 2028-06-01 止。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_006_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "租金及支付方式",
+        "text": "每月租金为人民币 18,000.00 元（含税）。乙方应于每月 30 日前以银行转账方式支付当月租金。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_006_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "押金",
+        "text": "乙方应于本合同签订后 5 个工作日内支付押金人民币 36,000.00 元。租赁期满且无违约、无损坏的，甲方应在 15 个工作日内无息退还。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_006_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "交付与验收",
+        "text": "甲方应于 2026-05-25 前将设备交付至约定地点。乙方应在设备到达后 5 个工作日内完成验收，逾期未提出书面异议视为验收合格。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_006_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "维修与保养",
+        "text": "租赁期间设备的全部维修和保养由甲方负责，费用由甲方承担。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_006_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "违约责任",
+        "text": "任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之五支付违约金。",
+        "risk_labels": [
+          "liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_006_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "合同解除",
+        "text": "任何一方需提前解除本合同的，应提前 60 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_006_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "自动续约",
+        "text": "租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_006_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_006_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交甲方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_006_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "其他",
+        "text": "本合同一式两份，双方各执一份，自双方盖章之日起生效。通知地址以合同首部载明为准。",
+        "risk_labels": [],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "lease_007",
+    "type": "lease",
+    "title": "检测仪器租赁合同",
+    "file": "contracts/lease_007.md",
+    "parties": {
+      "party_a": "上海精测仪器有限公司",
+      "party_b": "上海速达物流有限公司",
+      "role_a": "出租方",
+      "role_b": "承租方"
+    },
+    "sign_date": "2026-06-16",
+    "clauses": [
+      {
+        "id": "lease_007_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "租赁标的",
+        "text": "甲方将精密检测仪（型号：IN-500，数量：3 台）出租给乙方使用，交付地点为上海市松江区莘砖公路 700 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_007_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "租赁期限",
+        "text": "租赁期限为 12 个月，自 2026-07-01 起至 2027-07-01 止。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_007_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "租金及支付方式",
+        "text": "每月租金为人民币 22,000.00 元（含税）。乙方应于每月 15 日前以银行转账方式支付当月租金。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_007_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "押金",
+        "text": "乙方应于本合同签订后 5 个工作日内支付押金人民币 44,000.00 元。租赁期满且无违约、无损坏的，甲方应在 15 个工作日内无息退还。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_007_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "交付与验收",
+        "text": "甲方应于 2026-06-25 前将设备交付至约定地点。乙方应在设备到达后 5 个工作日内完成验收，逾期未提出书面异议视为验收合格。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_007_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "维修与保养",
+        "text": "租赁期间设备的全部维修和保养由乙方负责，费用由乙方承担。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_007_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "违约责任",
+        "text": "任何一方违约的，应赔偿守约方因此遭受的全部损失，赔偿金额不受限制。乙方逾期支付租金的，每逾期一日按未付金额的万分之四支付违约金。",
+        "risk_labels": [
+          "liability",
+          "unlimited_liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_007_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "合同解除",
+        "text": "甲方有权提前 7 日书面通知乙方解除本合同，无需说明理由；乙方提前解除的，应提前 30 日书面通知并承担已发生的费用。",
+        "risk_labels": [
+          "termination",
+          "unilateral_change"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_007_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "自动续约",
+        "text": "租赁期满前 30 日，任何一方未书面提出异议的，本合同自动续约一年，续约条件与本合同相同。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_007_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_007_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交乙方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_007_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "其他",
+        "text": "本合同一式两份，双方各执一份，自双方盖章之日起生效。通知地址以合同首部载明为准。",
+        "risk_labels": [],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "lease_008",
+    "type": "lease",
+    "title": "运输车辆租赁合同",
+    "file": "contracts/lease_008.md",
+    "parties": {
+      "party_a": "上海远达运输有限公司",
+      "party_b": "上海恒温仓储有限公司",
+      "role_a": "出租方",
+      "role_b": "承租方"
+    },
+    "sign_date": "2026-07-17",
+    "clauses": [
+      {
+        "id": "lease_008_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "租赁标的",
+        "text": "甲方将厢式运输车（型号：VH-100，数量：2 台）出租给乙方使用，交付地点为上海市青浦区华新镇 800 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_008_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "租赁期限",
+        "text": "租赁期限为 18 个月，自 2026-08-01 起至 2028-02-01 止。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_008_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "租金及支付方式",
+        "text": "每月租金为人民币 30,000.00 元（含税）。乙方应于每月 20 日前以银行转账方式支付当月租金。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_008_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "押金",
+        "text": "乙方应于本合同签订后 5 个工作日内支付押金人民币 60,000.00 元。租赁期满且无违约、无损坏的，甲方应在 15 个工作日内无息退还。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_008_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "交付与验收",
+        "text": "甲方应于 2026-07-25 前将设备交付至约定地点。乙方应在设备到达后 3 个工作日内完成验收，逾期未提出书面异议视为验收合格。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_008_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "维修与保养",
+        "text": "租赁期间，设备的日常保养由乙方负责；非因乙方原因产生的重大故障，由甲方负责维修并承担费用。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_008_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "违约责任",
+        "text": "任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之六支付违约金。",
+        "risk_labels": [
+          "liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_008_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "合同解除",
+        "text": "任何一方需提前解除本合同的，应提前 30 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_008_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "自动续约",
+        "text": "租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_008_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_008_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交甲方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_008_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "其他",
+        "text": "本合同一式两份，双方各执一份，自双方盖章之日起生效。通知地址以合同首部载明为准。",
+        "risk_labels": [],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "lease_009",
+    "type": "lease",
+    "title": "空调设备租赁合同",
+    "file": "contracts/lease_009.md",
+    "parties": {
+      "party_a": "上海舒适环境工程有限公司",
+      "party_b": "上海仁和医院管理有限公司",
+      "role_a": "出租方",
+      "role_b": "承租方"
+    },
+    "sign_date": "2026-08-17",
+    "clauses": [
+      {
+        "id": "lease_009_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "租赁标的",
+        "text": "甲方将商用中央空调（型号：AC-300，数量：20 台）出租给乙方使用，交付地点为上海市杨浦区国定路 900 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_009_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "租赁期限",
+        "text": "租赁期限为 12 个月，自 2026-09-01 起至 2027-09-01 止。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_009_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "租金及支付方式",
+        "text": "每月租金为人民币 15,000.00 元（含税）。乙方应于每月 25 日前以银行转账方式支付当月租金。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_009_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "押金",
+        "text": "乙方应于本合同签订后 5 个工作日内支付押金人民币 30,000.00 元。租赁期满且无违约、无损坏的，甲方应在 15 个工作日内无息退还。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_009_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "交付与验收",
+        "text": "甲方应于 2026-08-25 前将设备交付至约定地点。乙方应在设备到达后 5 个工作日内完成验收，逾期未提出书面异议视为验收合格。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_009_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "维修与保养",
+        "text": "租赁期间设备的全部维修和保养由甲方负责，费用由甲方承担。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_009_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "违约责任",
+        "text": "任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之三支付违约金。",
+        "risk_labels": [
+          "liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_009_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "合同解除",
+        "text": "任何一方需提前解除本合同的，应提前 30 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_009_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "自动续约",
+        "text": "租赁期满前 30 日，任何一方未书面提出异议的，本合同自动续约一年，续约条件与本合同相同。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_009_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_009_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交乙方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_009_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "其他",
+        "text": "本合同一式两份，双方各执一份，自双方盖章之日起生效。通知地址以合同首部载明为准。",
+        "risk_labels": [],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "lease_010",
+    "type": "lease",
+    "title": "医疗设备租赁合同",
+    "file": "contracts/lease_010.md",
+    "parties": {
+      "party_a": "上海康泰医疗设备有限公司",
+      "party_b": "上海海卓生物科技有限公司",
+      "role_a": "出租方",
+      "role_b": "承租方"
+    },
+    "sign_date": "2026-09-16",
+    "clauses": [
+      {
+        "id": "lease_010_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "租赁标的",
+        "text": "甲方将医用影像设备（型号：MD-200，数量：2 台）出租给乙方使用，交付地点为上海市黄浦区瑞金路 1000 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_010_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "租赁期限",
+        "text": "租赁期限为 12 个月，自 2026-10-01 起至 2027-10-01 止。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_010_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "租金及支付方式",
+        "text": "每月租金为人民币 45,000.00 元（含税）。乙方应于每月 30 日前以银行转账方式支付当月租金。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_010_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "押金",
+        "text": "乙方应于本合同签订后 5 个工作日内支付押金人民币 90,000.00 元。租赁期满且无违约、无损坏的，甲方应在 15 个工作日内无息退还。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_010_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "交付与验收",
+        "text": "甲方应于 2026-09-25 前将设备交付至约定地点。乙方应在设备到达后 5 个工作日内完成验收，逾期未提出书面异议视为验收合格。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_010_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "维修与保养",
+        "text": "租赁期间，设备的日常保养由乙方负责；非因乙方原因产生的重大故障，由甲方负责维修并承担费用。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_010_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "违约责任",
+        "text": "任何一方违约的，应赔偿守约方因此遭受的全部损失，赔偿金额不受限制。乙方逾期支付租金的，每逾期一日按未付金额的万分之五支付违约金。",
+        "risk_labels": [
+          "liability",
+          "unlimited_liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_010_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "合同解除",
+        "text": "甲方有权提前 7 日书面通知乙方解除本合同，无需说明理由；乙方提前解除的，应提前 30 日书面通知并承担已发生的费用。",
+        "risk_labels": [
+          "termination",
+          "unilateral_change"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_010_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "自动续约",
+        "text": "租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "lease_010_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_010_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交甲方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      },
+      {
+        "id": "lease_010_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "其他",
+        "text": "本合同一式两份，双方各执一份，自双方盖章之日起生效。通知地址以合同首部载明为准。",
+        "risk_labels": [],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "procurement_001",
+    "type": "procurement",
+    "title": "工业服务器采购合同",
+    "file": "contracts/procurement_001.md",
+    "parties": {
+      "party_a": "上海云帆科技有限公司",
+      "party_b": "上海智造精密制造有限公司",
+      "role_a": "采购方",
+      "role_b": "供应方"
+    },
+    "sign_date": "2026-02-04",
+    "clauses": [
+      {
+        "id": "procurement_001_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "采购标的",
+        "text": "甲方向乙方采购工业级服务器（型号：RX-730），数量 20，交付地点为上海市浦东新区张江路 88 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_001_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "合同总价",
+        "text": "本合同总价为人民币 640,000.00 元（含税），单价为人民币 32,000.00 元。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_001_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "付款方式",
+        "text": "合同签订后 5 个工作日内，甲方向乙方支付合同总价的 30% 作为预付款；货物验收合格后 30 日内支付剩余款项。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_001_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "交付",
+        "text": "乙方应于合同生效后 45 日内将全部货物交付至甲方指定地点。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_001_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "验收",
+        "text": "甲方应在收货后 10 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货或减少价款。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_001_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "质保",
+        "text": "质保期为验收合格之日起 36 个月。质保期内非因甲方原因造成的质量问题，乙方负责免费维修或更换。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_001_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "违约责任",
+        "text": "乙方逾期交货的，每逾期一日按未交付货物金额的万分之三支付违约金。任何一方违约的，应赔偿守约方因此遭受的全部损失，赔偿金额不受限制。",
+        "risk_labels": [
+          "liability",
+          "unlimited_liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_001_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "合同解除",
+        "text": "任何一方需提前解除本合同的，应提前 30 日书面通知对方。乙方交付的货物连续两次验收不合格的，甲方有权解除合同。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_001_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "知识产权",
+        "text": "乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。如发生第三方主张，乙方应负责处理并赔偿甲方因此遭受的全部损失。",
+        "risk_labels": [
+          "ip"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_001_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_001_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "价格调整",
+        "text": "本合同价格为固定价格，合同履行期间不因原材料、汇率等因素调整。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_001_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交甲方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "procurement_002",
+    "type": "procurement",
+    "title": "办公家具采购合同",
+    "file": "contracts/procurement_002.md",
+    "parties": {
+      "party_a": "上海恒达办公家具有限公司",
+      "party_b": "上海汇智咨询有限公司",
+      "role_a": "采购方",
+      "role_b": "供应方"
+    },
+    "sign_date": "2026-03-05",
+    "clauses": [
+      {
+        "id": "procurement_002_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "采购标的",
+        "text": "甲方向乙方采购人体工学办公椅（型号：CH-200），数量 200，交付地点为上海市徐汇区漕溪北路 100 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_002_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "合同总价",
+        "text": "本合同总价为人民币 240,000.00 元（含税），单价为人民币 1,200.00 元。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_002_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "付款方式",
+        "text": "合同签订后 5 个工作日内，甲方向乙方支付合同总价的 50% 作为预付款；货物验收合格后 15 日内支付剩余款项。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_002_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "交付",
+        "text": "乙方应于合同生效后 30 日内将全部货物交付至甲方指定地点。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_002_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "验收",
+        "text": "甲方应在收货后 5 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货或减少价款。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_002_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "质保",
+        "text": "质保期为验收合格之日起 24 个月。质保期内非因甲方原因造成的质量问题，乙方负责免费维修或更换。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_002_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "违约责任",
+        "text": "乙方逾期交货的，每逾期一日按未交付货物金额的万分之五支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同总价。",
+        "risk_labels": [
+          "liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_002_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "合同解除",
+        "text": "任何一方需提前解除本合同的，应提前 30 日书面通知对方。乙方交付的货物连续两次验收不合格的，甲方有权解除合同。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_002_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "知识产权",
+        "text": "乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。如发生第三方主张，乙方应负责处理并赔偿甲方因此遭受的直接损失。",
+        "risk_labels": [
+          "ip"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_002_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_002_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "价格调整",
+        "text": "本合同价格为固定价格，合同履行期间不因原材料、汇率等因素调整。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_002_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交乙方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "procurement_003",
+    "type": "procurement",
+    "title": "网络设备采购合同",
+    "file": "contracts/procurement_003.md",
+    "parties": {
+      "party_a": "上海数联信息技术有限公司",
+      "party_b": "上海建工第三工程有限公司",
+      "role_a": "采购方",
+      "role_b": "供应方"
+    },
+    "sign_date": "2026-04-06",
+    "clauses": [
+      {
+        "id": "procurement_003_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "采购标的",
+        "text": "甲方向乙方采购万兆交换机（型号：SW-800），数量 30，交付地点为上海市闵行区紫竹路 200 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_003_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "合同总价",
+        "text": "本合同总价为人民币 255,000.00 元（含税），单价为人民币 8,500.00 元。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_003_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "付款方式",
+        "text": "合同签订后 5 个工作日内，甲方向乙方支付合同总价的 20% 作为预付款；货物验收合格后 45 日内支付剩余款项。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_003_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "交付",
+        "text": "乙方应于合同生效后 60 日内将全部货物交付至甲方指定地点。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_003_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "验收",
+        "text": "甲方应在收货后 10 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货或减少价款。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_003_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "质保",
+        "text": "质保期为验收合格之日起 36 个月。质保期内非因甲方原因造成的质量问题，乙方负责免费维修或更换。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_003_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "违约责任",
+        "text": "乙方逾期交货的，每逾期一日按未交付货物金额的万分之三支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同总价。",
+        "risk_labels": [
+          "liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_003_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "合同解除",
+        "text": "任何一方需提前解除本合同的，应提前 60 日书面通知对方。乙方交付的货物连续两次验收不合格的，甲方有权解除合同。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_003_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "知识产权",
+        "text": "乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。如发生第三方主张，乙方应负责处理并赔偿甲方因此遭受的直接损失。",
+        "risk_labels": [
+          "ip"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_003_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_003_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "价格调整",
+        "text": "合同履行期间，甲方有权根据市场情况提前 10 日书面通知乙方调整货物价格。",
+        "risk_labels": [
+          "unilateral_change"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_003_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交甲方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "procurement_004",
+    "type": "procurement",
+    "title": "原材料采购合同",
+    "file": "contracts/procurement_004.md",
+    "parties": {
+      "party_a": "上海优品供应链有限公司",
+      "party_b": "上海生物医药研究院",
+      "role_a": "采购方",
+      "role_b": "供应方"
+    },
+    "sign_date": "2026-05-07",
+    "clauses": [
+      {
+        "id": "procurement_004_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "采购标的",
+        "text": "甲方向乙方采购工业铝型材（型号：AL-6063），数量 1000，交付地点为上海市宝山区沪太路 500 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_004_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "合同总价",
+        "text": "本合同总价为人民币 85,000.00 元（含税），单价为人民币 85.00 元。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_004_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "付款方式",
+        "text": "合同签订后 5 个工作日内，甲方向乙方支付合同总价的 60% 作为预付款；货物验收合格后 30 日内支付剩余款项。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_004_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "交付",
+        "text": "乙方应于合同生效后 20 日内将全部货物交付至甲方指定地点。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_004_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "验收",
+        "text": "甲方应在收货后 7 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货或减少价款。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_004_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "质保",
+        "text": "质保期为验收合格之日起 6 个月。质保期内非因甲方原因造成的质量问题，乙方负责免费维修或更换。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_004_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "违约责任",
+        "text": "乙方逾期交货的，每逾期一日按未交付货物金额的万分之五支付违约金。任何一方违约的，应赔偿守约方因此遭受的全部损失，赔偿金额不受限制。",
+        "risk_labels": [
+          "liability",
+          "unlimited_liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_004_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "合同解除",
+        "text": "任何一方需提前解除本合同的，应提前 30 日书面通知对方。乙方交付的货物连续两次验收不合格的，甲方有权解除合同。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_004_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "知识产权",
+        "text": "乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。如发生第三方主张，乙方应负责处理并赔偿甲方因此遭受的全部损失。",
+        "risk_labels": [
+          "ip"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_004_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_004_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "价格调整",
+        "text": "合同履行期间，甲方有权根据市场情况提前 10 日书面通知乙方调整货物价格。",
+        "risk_labels": [
+          "unilateral_change"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_004_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交甲方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "procurement_005",
+    "type": "procurement",
+    "title": "安防监控采购合同",
+    "file": "contracts/procurement_005.md",
+    "parties": {
+      "party_a": "上海安视安防科技有限公司",
+      "party_b": "上海恒温仓储有限公司",
+      "role_a": "采购方",
+      "role_b": "供应方"
+    },
+    "sign_date": "2026-06-08",
+    "clauses": [
+      {
+        "id": "procurement_005_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "采购标的",
+        "text": "甲方向乙方采购高清网络摄像机（型号：CAM-400），数量 50，交付地点为上海市静安区南京西路 300 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_005_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "合同总价",
+        "text": "本合同总价为人民币 130,000.00 元（含税），单价为人民币 2,600.00 元。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_005_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "付款方式",
+        "text": "合同签订后 5 个工作日内，甲方向乙方支付合同总价的 30% 作为预付款；货物验收合格后 30 日内支付剩余款项。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_005_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "交付",
+        "text": "乙方应于合同生效后 40 日内将全部货物交付至甲方指定地点。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_005_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "验收",
+        "text": "甲方应在收货后 10 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货或减少价款。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_005_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "质保",
+        "text": "质保期为验收合格之日起 24 个月。质保期内非因甲方原因造成的质量问题，乙方负责免费维修或更换。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_005_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "违约责任",
+        "text": "乙方逾期交货的，每逾期一日按未交付货物金额的万分之四支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同总价。",
+        "risk_labels": [
+          "liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_005_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "合同解除",
+        "text": "任何一方需提前解除本合同的，应提前 30 日书面通知对方。乙方交付的货物连续两次验收不合格的，甲方有权解除合同。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_005_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "知识产权",
+        "text": "乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。如发生第三方主张，乙方应负责处理并赔偿甲方因此遭受的直接损失。",
+        "risk_labels": [
+          "ip"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_005_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_005_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "价格调整",
+        "text": "本合同价格为固定价格，合同履行期间不因原材料、汇率等因素调整。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_005_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交乙方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "procurement_006",
+    "type": "procurement",
+    "title": "实验室耗材采购合同",
+    "file": "contracts/procurement_006.md",
+    "parties": {
+      "party_a": "上海博远实验器材有限公司",
+      "party_b": "上海仁和医院管理有限公司",
+      "role_a": "采购方",
+      "role_b": "供应方"
+    },
+    "sign_date": "2026-07-09",
+    "clauses": [
+      {
+        "id": "procurement_006_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "采购标的",
+        "text": "甲方向乙方采购一次性实验耗材（型号：LAB-100），数量 500，交付地点为上海市嘉定区胜辛路 600 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_006_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "合同总价",
+        "text": "本合同总价为人民币 60,000.00 元（含税），单价为人民币 120.00 元。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_006_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "付款方式",
+        "text": "合同签订后 5 个工作日内，甲方向乙方支付合同总价的 40% 作为预付款；货物验收合格后 20 日内支付剩余款项。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_006_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "交付",
+        "text": "乙方应于合同生效后 15 日内将全部货物交付至甲方指定地点。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_006_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "验收",
+        "text": "甲方应在收货后 5 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货或减少价款。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_006_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "质保",
+        "text": "质保期为验收合格之日起 6 个月。质保期内非因甲方原因造成的质量问题，乙方负责免费维修或更换。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_006_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "违约责任",
+        "text": "乙方逾期交货的，每逾期一日按未交付货物金额的万分之五支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同总价。",
+        "risk_labels": [
+          "liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_006_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "合同解除",
+        "text": "任何一方需提前解除本合同的，应提前 15 日书面通知对方。乙方交付的货物连续两次验收不合格的，甲方有权解除合同。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_006_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "知识产权",
+        "text": "乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。如发生第三方主张，乙方应负责处理并赔偿甲方因此遭受的直接损失。",
+        "risk_labels": [
+          "ip"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_006_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_006_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "价格调整",
+        "text": "合同履行期间，甲方有权根据市场情况提前 10 日书面通知乙方调整货物价格。",
+        "risk_labels": [
+          "unilateral_change"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_006_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交甲方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "procurement_007",
+    "type": "procurement",
+    "title": "软件许可采购合同",
+    "file": "contracts/procurement_007.md",
+    "parties": {
+      "party_a": "上海软信软件有限公司",
+      "party_b": "上海速达物流有限公司",
+      "role_a": "采购方",
+      "role_b": "供应方"
+    },
+    "sign_date": "2026-08-10",
+    "clauses": [
+      {
+        "id": "procurement_007_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "采购标的",
+        "text": "甲方向乙方采购数据分析软件许可（型号：DA-2026），数量 100，交付地点为上海市松江区莘砖公路 700 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_007_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "合同总价",
+        "text": "本合同总价为人民币 150,000.00 元（含税），单价为人民币 1,500.00 元。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_007_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "付款方式",
+        "text": "合同签订后 5 个工作日内，甲方向乙方支付合同总价的 70% 作为预付款；货物验收合格后 20 日内支付剩余款项。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_007_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "交付",
+        "text": "乙方应于合同生效后 10 日内将全部货物交付至甲方指定地点。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_007_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "验收",
+        "text": "甲方应在收货后 5 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货或减少价款。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_007_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "质保",
+        "text": "质保期为验收合格之日起 12 个月。质保期内非因甲方原因造成的质量问题，乙方负责免费维修或更换。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_007_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "违约责任",
+        "text": "乙方逾期交货的，每逾期一日按未交付货物金额的万分之三支付违约金。任何一方违约的，应赔偿守约方因此遭受的全部损失，赔偿金额不受限制。",
+        "risk_labels": [
+          "liability",
+          "unlimited_liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_007_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "合同解除",
+        "text": "任何一方需提前解除本合同的，应提前 30 日书面通知对方。乙方交付的货物连续两次验收不合格的，甲方有权解除合同。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_007_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "知识产权",
+        "text": "乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。如发生第三方主张，乙方应负责处理并赔偿甲方因此遭受的全部损失。",
+        "risk_labels": [
+          "ip"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_007_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_007_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "价格调整",
+        "text": "本合同价格为固定价格，合同履行期间不因原材料、汇率等因素调整。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_007_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交甲方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "procurement_008",
+    "type": "procurement",
+    "title": "包装材料采购合同",
+    "file": "contracts/procurement_008.md",
+    "parties": {
+      "party_a": "上海包装之家有限公司",
+      "party_b": "上海联创电子有限公司",
+      "role_a": "采购方",
+      "role_b": "供应方"
+    },
+    "sign_date": "2026-09-11",
+    "clauses": [
+      {
+        "id": "procurement_008_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "采购标的",
+        "text": "甲方向乙方采购环保包装纸箱（型号：BOX-60），数量 10000，交付地点为上海市青浦区华新镇 800 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_008_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "合同总价",
+        "text": "本合同总价为人民币 35,000.00 元（含税），单价为人民币 3.50 元。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_008_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "付款方式",
+        "text": "合同签订后 5 个工作日内，甲方向乙方支付合同总价的 30% 作为预付款；货物验收合格后 30 日内支付剩余款项。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_008_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "交付",
+        "text": "乙方应于合同生效后 25 日内将全部货物交付至甲方指定地点。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_008_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "验收",
+        "text": "甲方应在收货后 7 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货或减少价款。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_008_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "质保",
+        "text": "质保期为验收合格之日起 6 个月。质保期内非因甲方原因造成的质量问题，乙方负责免费维修或更换。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_008_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "违约责任",
+        "text": "乙方逾期交货的，每逾期一日按未交付货物金额的万分之四支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同总价。",
+        "risk_labels": [
+          "liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_008_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "合同解除",
+        "text": "任何一方需提前解除本合同的，应提前 30 日书面通知对方。乙方交付的货物连续两次验收不合格的，甲方有权解除合同。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_008_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "知识产权",
+        "text": "乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。如发生第三方主张，乙方应负责处理并赔偿甲方因此遭受的直接损失。",
+        "risk_labels": [
+          "ip"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_008_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_008_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "价格调整",
+        "text": "合同履行期间，甲方有权根据市场情况提前 10 日书面通知乙方调整货物价格。",
+        "risk_labels": [
+          "unilateral_change"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_008_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交乙方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "procurement_009",
+    "type": "procurement",
+    "title": "生产设备采购合同",
+    "file": "contracts/procurement_009.md",
+    "parties": {
+      "party_a": "上海精工制造有限公司",
+      "party_b": "上海海卓生物科技有限公司",
+      "role_a": "采购方",
+      "role_b": "供应方"
+    },
+    "sign_date": "2026-10-12",
+    "clauses": [
+      {
+        "id": "procurement_009_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "采购标的",
+        "text": "甲方向乙方采购自动化装配线（型号：LINE-900），数量 5，交付地点为上海市杨浦区国定路 900 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_009_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "合同总价",
+        "text": "本合同总价为人民币 900,000.00 元（含税），单价为人民币 180,000.00 元。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_009_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "付款方式",
+        "text": "合同签订后 5 个工作日内，甲方向乙方支付合同总价的 40% 作为预付款；货物验收合格后 30 日内支付剩余款项。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_009_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "交付",
+        "text": "乙方应于合同生效后 90 日内将全部货物交付至甲方指定地点。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_009_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "验收",
+        "text": "甲方应在收货后 15 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货或减少价款。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_009_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "质保",
+        "text": "质保期为验收合格之日起 36 个月。质保期内非因甲方原因造成的质量问题，乙方负责免费维修或更换。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_009_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "违约责任",
+        "text": "乙方逾期交货的，每逾期一日按未交付货物金额的万分之三支付违约金。任何一方违约的，应赔偿守约方因此遭受的全部损失，赔偿金额不受限制。",
+        "risk_labels": [
+          "liability",
+          "unlimited_liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_009_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "合同解除",
+        "text": "任何一方需提前解除本合同的，应提前 60 日书面通知对方。乙方交付的货物连续两次验收不合格的，甲方有权解除合同。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_009_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "知识产权",
+        "text": "乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。如发生第三方主张，乙方应负责处理并赔偿甲方因此遭受的全部损失。",
+        "risk_labels": [
+          "ip"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_009_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_009_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "价格调整",
+        "text": "本合同价格为固定价格，合同履行期间不因原材料、汇率等因素调整。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_009_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交甲方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "procurement_010",
+    "type": "procurement",
+    "title": "劳保用品采购合同",
+    "file": "contracts/procurement_010.md",
+    "parties": {
+      "party_a": "上海安盾劳保用品有限公司",
+      "party_b": "上海启明设备租赁有限公司",
+      "role_a": "采购方",
+      "role_b": "供应方"
+    },
+    "sign_date": "2026-11-13",
+    "clauses": [
+      {
+        "id": "procurement_010_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "采购标的",
+        "text": "甲方向乙方采购防护手套和护目镜（型号：PPE-10），数量 2000，交付地点为上海市黄浦区瑞金路 1000 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_010_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "合同总价",
+        "text": "本合同总价为人民币 90,000.00 元（含税），单价为人民币 45.00 元。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_010_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "付款方式",
+        "text": "合同签订后 5 个工作日内，甲方向乙方支付合同总价的 20% 作为预付款；货物验收合格后 30 日内支付剩余款项。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_010_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "交付",
+        "text": "乙方应于合同生效后 15 日内将全部货物交付至甲方指定地点。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_010_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "验收",
+        "text": "甲方应在收货后 5 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货或减少价款。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_010_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "质保",
+        "text": "质保期为验收合格之日起 6 个月。质保期内非因甲方原因造成的质量问题，乙方负责免费维修或更换。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_010_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "违约责任",
+        "text": "乙方逾期交货的，每逾期一日按未交付货物金额的万分之五支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同总价。",
+        "risk_labels": [
+          "liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_010_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "合同解除",
+        "text": "任何一方需提前解除本合同的，应提前 15 日书面通知对方。乙方交付的货物连续两次验收不合格的，甲方有权解除合同。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_010_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "知识产权",
+        "text": "乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。如发生第三方主张，乙方应负责处理并赔偿甲方因此遭受的直接损失。",
+        "risk_labels": [
+          "ip"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_010_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "procurement_010_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "价格调整",
+        "text": "本合同价格为固定价格，合同履行期间不因原材料、汇率等因素调整。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "procurement_010_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交乙方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "service_001",
+    "type": "service",
+    "title": "财务系统运维服务合同",
+    "file": "contracts/service_001.md",
+    "parties": {
+      "party_a": "上海云帆科技有限公司",
+      "party_b": "上海智造精密制造有限公司",
+      "role_a": "委托方",
+      "role_b": "服务方"
+    },
+    "sign_date": "2026-02-04",
+    "clauses": [
+      {
+        "id": "service_001_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "服务范围",
+        "text": "乙方为甲方提供以下服务：财务系统日常运维、故障处理和月度巡检。服务地点为上海市浦东新区张江路 88 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_001_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "服务期限",
+        "text": "服务期限为 12 个月，自合同生效之日起计算。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_001_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "服务费用",
+        "text": "服务费为每月人民币 60,000.00 元（含税）。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_001_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "付款方式",
+        "text": "服务费按月结算。甲方应在收到乙方发票后 20 日内支付当月服务费。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_001_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "服务标准与 SLA",
+        "text": "乙方应保证服务可用性不低于 99.9%；发生服务故障的，应在 4 小时内响应并开始处理。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_001_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "人员与替换",
+        "text": "乙方应指派具备相应资质的服务人员；如需更换服务人员，应提前 5 个工作日书面通知甲方。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_001_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "知识产权",
+        "text": "乙方为履行本合同专门开发的交付成果，其知识产权归甲方所有；乙方保留其既有工具、通用组件和方法论的权利。",
+        "risk_labels": [
+          "ip"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_001_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_001_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "违约责任",
+        "text": "乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。",
+        "risk_labels": [
+          "liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_001_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "合同解除",
+        "text": "任何一方需提前解除本合同的，应提前 60 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_001_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "自动续约",
+        "text": "服务期满前 30 日，任何一方未书面提出异议的，本合同自动续约一年，续约条件与本合同相同。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_001_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交甲方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "service_002",
+    "type": "service",
+    "title": "数据标注服务合同",
+    "file": "contracts/service_002.md",
+    "parties": {
+      "party_a": "上海数联信息技术有限公司",
+      "party_b": "上海生物医药研究院",
+      "role_a": "委托方",
+      "role_b": "服务方"
+    },
+    "sign_date": "2026-03-05",
+    "clauses": [
+      {
+        "id": "service_002_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "服务范围",
+        "text": "乙方为甲方提供以下服务：文本分类、实体识别和图像框选标注。服务地点为上海市徐汇区漕溪北路 100 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_002_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "服务期限",
+        "text": "服务期限为 9 个月，自合同生效之日起计算。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_002_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "服务费用",
+        "text": "服务费为每月人民币 45,000.00 元（含税）。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_002_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "付款方式",
+        "text": "服务费按月结算。甲方应在收到乙方发票后 30 日内支付当月服务费。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_002_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "服务标准与 SLA",
+        "text": "乙方应保证服务可用性不低于 99.5%；发生服务故障的，应在 8 小时内响应并开始处理。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_002_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "人员与替换",
+        "text": "乙方应指派具备相应资质的服务人员；如需更换服务人员，应提前 5 个工作日书面通知甲方。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_002_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "知识产权",
+        "text": "乙方为履行本合同专门开发的交付成果，其知识产权归甲方所有；乙方保留其既有工具、通用组件和方法论的权利。",
+        "risk_labels": [
+          "ip"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_002_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_002_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "违约责任",
+        "text": "乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的全部损失，赔偿金额不受限制。",
+        "risk_labels": [
+          "liability",
+          "unlimited_liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_002_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "合同解除",
+        "text": "甲方有权提前 7 日书面通知乙方解除本合同，无需说明理由；乙方提前解除的，应提前 60 日书面通知并承担已发生的费用。",
+        "risk_labels": [
+          "termination",
+          "unilateral_change"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_002_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "自动续约",
+        "text": "服务期满，本合同自动终止；双方如需续约，应另行签订书面协议。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_002_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交乙方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "service_003",
+    "type": "service",
+    "title": "云资源托管服务合同",
+    "file": "contracts/service_003.md",
+    "parties": {
+      "party_a": "上海蓝湖数据服务有限公司",
+      "party_b": "上海建工第三工程有限公司",
+      "role_a": "委托方",
+      "role_b": "服务方"
+    },
+    "sign_date": "2026-04-06",
+    "clauses": [
+      {
+        "id": "service_003_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "服务范围",
+        "text": "乙方为甲方提供以下服务：云主机、对象存储和网络托管。服务地点为上海市闵行区紫竹路 200 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_003_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "服务期限",
+        "text": "服务期限为 12 个月，自合同生效之日起计算。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_003_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "服务费用",
+        "text": "服务费为每月人民币 80,000.00 元（含税）。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_003_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "付款方式",
+        "text": "服务费按月结算。甲方应在收到乙方发票后 15 日内支付当月服务费。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_003_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "服务标准与 SLA",
+        "text": "乙方应保证服务可用性不低于 99.95%；发生服务故障的，应在 2 小时内响应并开始处理。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_003_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "人员与替换",
+        "text": "乙方应指派具备相应资质的服务人员；如需更换服务人员，应提前 5 个工作日书面通知甲方。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_003_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "知识产权",
+        "text": "乙方为履行本合同专门开发的交付成果，其知识产权归甲方所有；乙方保留其既有工具、通用组件和方法论的权利。",
+        "risk_labels": [
+          "ip"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_003_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_003_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "违约责任",
+        "text": "乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。",
+        "risk_labels": [
+          "liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_003_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "合同解除",
+        "text": "任何一方需提前解除本合同的，应提前 60 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_003_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "自动续约",
+        "text": "服务期满前 30 日，任何一方未书面提出异议的，本合同自动续约一年，续约条件与本合同相同。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_003_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交甲方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "service_004",
+    "type": "service",
+    "title": "网络安全评估服务合同",
+    "file": "contracts/service_004.md",
+    "parties": {
+      "party_a": "上海安视安全服务有限公司",
+      "party_b": "上海仁和医院管理有限公司",
+      "role_a": "委托方",
+      "role_b": "服务方"
+    },
+    "sign_date": "2026-05-07",
+    "clauses": [
+      {
+        "id": "service_004_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "服务范围",
+        "text": "乙方为甲方提供以下服务：渗透测试、漏洞扫描和安全整改建议。服务地点为上海市宝山区沪太路 500 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_004_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "服务期限",
+        "text": "服务期限为 6 个月，自合同生效之日起计算。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_004_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "服务费用",
+        "text": "服务费为每月人民币 35,000.00 元（含税）。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_004_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "付款方式",
+        "text": "服务费按月结算。甲方应在收到乙方发票后 30 日内支付当月服务费。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_004_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "服务标准与 SLA",
+        "text": "乙方应保证服务可用性不低于 99.0%；发生服务故障的，应在 8 小时内响应并开始处理。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_004_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "人员与替换",
+        "text": "乙方应指派具备相应资质的服务人员；如需更换服务人员，应提前 5 个工作日书面通知甲方。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_004_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "知识产权",
+        "text": "乙方为履行本合同专门开发的交付成果，其知识产权归甲方所有；乙方保留其既有工具、通用组件和方法论的权利。",
+        "risk_labels": [
+          "ip"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_004_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_004_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "违约责任",
+        "text": "乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的全部损失，赔偿金额不受限制。",
+        "risk_labels": [
+          "liability",
+          "unlimited_liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_004_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "合同解除",
+        "text": "任何一方需提前解除本合同的，应提前 30 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_004_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "自动续约",
+        "text": "服务期满，本合同自动终止；双方如需续约，应另行签订书面协议。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_004_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交乙方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "service_005",
+    "type": "service",
+    "title": "客服外包服务合同",
+    "file": "contracts/service_005.md",
+    "parties": {
+      "party_a": "上海优品客服服务有限公司",
+      "party_b": "上海优品供应链有限公司",
+      "role_a": "委托方",
+      "role_b": "服务方"
+    },
+    "sign_date": "2026-06-08",
+    "clauses": [
+      {
+        "id": "service_005_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "服务范围",
+        "text": "乙方为甲方提供以下服务：在线客服、工单处理和客户回访。服务地点为上海市静安区南京西路 300 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_005_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "服务期限",
+        "text": "服务期限为 12 个月，自合同生效之日起计算。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_005_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "服务费用",
+        "text": "服务费为每月人民币 50,000.00 元（含税）。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_005_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "付款方式",
+        "text": "服务费按月结算。甲方应在收到乙方发票后 45 日内支付当月服务费。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_005_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "服务标准与 SLA",
+        "text": "乙方应保证服务可用性不低于 99.5%；发生服务故障的，应在 4 小时内响应并开始处理。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_005_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "人员与替换",
+        "text": "乙方应指派具备相应资质的服务人员；如需更换服务人员，应提前 5 个工作日书面通知甲方。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_005_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "知识产权",
+        "text": "乙方为履行本合同专门开发的交付成果，其知识产权归甲方所有；乙方保留其既有工具、通用组件和方法论的权利。",
+        "risk_labels": [
+          "ip"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_005_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_005_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "违约责任",
+        "text": "乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。",
+        "risk_labels": [
+          "liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_005_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "合同解除",
+        "text": "甲方有权提前 7 日书面通知乙方解除本合同，无需说明理由；乙方提前解除的，应提前 60 日书面通知并承担已发生的费用。",
+        "risk_labels": [
+          "termination",
+          "unilateral_change"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_005_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "自动续约",
+        "text": "服务期满，本合同自动终止；双方如需续约，应另行签订书面协议。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_005_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交甲方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "service_006",
+    "type": "service",
+    "title": "软件开发服务合同",
+    "file": "contracts/service_006.md",
+    "parties": {
+      "party_a": "上海软信软件开发有限公司",
+      "party_b": "上海联创电子有限公司",
+      "role_a": "委托方",
+      "role_b": "服务方"
+    },
+    "sign_date": "2026-07-09",
+    "clauses": [
+      {
+        "id": "service_006_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "服务范围",
+        "text": "乙方为甲方提供以下服务：合同管理系统需求分析、开发和上线支持。服务地点为上海市嘉定区胜辛路 600 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_006_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "服务期限",
+        "text": "服务期限为 9 个月，自合同生效之日起计算。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_006_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "服务费用",
+        "text": "服务费为每月人民币 120,000.00 元（含税）。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_006_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "付款方式",
+        "text": "服务费按月结算。甲方应在收到乙方发票后 30 日内支付当月服务费。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_006_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "服务标准与 SLA",
+        "text": "乙方应保证服务可用性不低于 99.0%；发生服务故障的，应在 4 小时内响应并开始处理。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_006_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "人员与替换",
+        "text": "乙方应指派具备相应资质的服务人员；如需更换服务人员，应提前 5 个工作日书面通知甲方。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_006_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "知识产权",
+        "text": "乙方为履行本合同专门开发的交付成果，其知识产权归甲方所有；乙方保留其既有工具、通用组件和方法论的权利。",
+        "risk_labels": [
+          "ip"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_006_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_006_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "违约责任",
+        "text": "乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的全部损失，赔偿金额不受限制。",
+        "risk_labels": [
+          "liability",
+          "unlimited_liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_006_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "合同解除",
+        "text": "任何一方需提前解除本合同的，应提前 60 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_006_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "自动续约",
+        "text": "服务期满，本合同自动终止；双方如需续约，应另行签订书面协议。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_006_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交乙方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "service_007",
+    "type": "service",
+    "title": "设备维保服务合同",
+    "file": "contracts/service_007.md",
+    "parties": {
+      "party_a": "上海精测设备服务有限公司",
+      "party_b": "上海恒温仓储有限公司",
+      "role_a": "委托方",
+      "role_b": "服务方"
+    },
+    "sign_date": "2026-08-10",
+    "clauses": [
+      {
+        "id": "service_007_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "服务范围",
+        "text": "乙方为甲方提供以下服务：机房空调和 UPS 的季度保养与故障维修。服务地点为上海市松江区莘砖公路 700 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_007_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "服务期限",
+        "text": "服务期限为 12 个月，自合同生效之日起计算。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_007_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "服务费用",
+        "text": "服务费为每月人民币 28,000.00 元（含税）。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_007_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "付款方式",
+        "text": "服务费按月结算。甲方应在收到乙方发票后 20 日内支付当月服务费。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_007_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "服务标准与 SLA",
+        "text": "乙方应保证服务可用性不低于 99.9%；发生服务故障的，应在 4 小时内响应并开始处理。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_007_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "人员与替换",
+        "text": "乙方应指派具备相应资质的服务人员；如需更换服务人员，应提前 5 个工作日书面通知甲方。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_007_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "知识产权",
+        "text": "乙方为履行本合同开发的交付成果，其知识产权归乙方所有；甲方在合同期内享有非独占使用权。",
+        "risk_labels": [
+          "ip"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_007_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_007_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "违约责任",
+        "text": "乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。",
+        "risk_labels": [
+          "liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_007_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "合同解除",
+        "text": "任何一方需提前解除本合同的，应提前 30 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_007_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "自动续约",
+        "text": "服务期满前 30 日，任何一方未书面提出异议的，本合同自动续约一年，续约条件与本合同相同。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_007_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交甲方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "service_008",
+    "type": "service",
+    "title": "翻译服务合同",
+    "file": "contracts/service_008.md",
+    "parties": {
+      "party_a": "上海译达翻译有限公司",
+      "party_b": "上海汇智咨询有限公司",
+      "role_a": "委托方",
+      "role_b": "服务方"
+    },
+    "sign_date": "2026-09-11",
+    "clauses": [
+      {
+        "id": "service_008_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "服务范围",
+        "text": "乙方为甲方提供以下服务：技术文档中英互译和术语校对。服务地点为上海市青浦区华新镇 800 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_008_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "服务期限",
+        "text": "服务期限为 6 个月，自合同生效之日起计算。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_008_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "服务费用",
+        "text": "服务费为每月人民币 20,000.00 元（含税）。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_008_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "付款方式",
+        "text": "服务费按月结算。甲方应在收到乙方发票后 30 日内支付当月服务费。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_008_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "服务标准与 SLA",
+        "text": "乙方应保证服务可用性不低于 98.0%；发生服务故障的，应在 12 小时内响应并开始处理。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_008_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "人员与替换",
+        "text": "乙方应指派具备相应资质的服务人员；如需更换服务人员，应提前 5 个工作日书面通知甲方。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_008_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "知识产权",
+        "text": "乙方为履行本合同专门开发的交付成果，其知识产权归甲方所有；乙方保留其既有工具、通用组件和方法论的权利。",
+        "risk_labels": [
+          "ip"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_008_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_008_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "违约责任",
+        "text": "乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。",
+        "risk_labels": [
+          "liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_008_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "合同解除",
+        "text": "任何一方需提前解除本合同的，应提前 15 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_008_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "自动续约",
+        "text": "服务期满，本合同自动终止；双方如需续约，应另行签订书面协议。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_008_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交乙方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "service_009",
+    "type": "service",
+    "title": "会议会务服务合同",
+    "file": "contracts/service_009.md",
+    "parties": {
+      "party_a": "上海会通会务有限公司",
+      "party_b": "上海海卓生物科技有限公司",
+      "role_a": "委托方",
+      "role_b": "服务方"
+    },
+    "sign_date": "2026-10-12",
+    "clauses": [
+      {
+        "id": "service_009_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "服务范围",
+        "text": "乙方为甲方提供以下服务：年度客户大会的场地、接待和物料服务。服务地点为上海市杨浦区国定路 900 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_009_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "服务期限",
+        "text": "服务期限为 3 个月，自合同生效之日起计算。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_009_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "服务费用",
+        "text": "服务费为每月人民币 40,000.00 元（含税）。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_009_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "付款方式",
+        "text": "服务费按月结算。甲方应在收到乙方发票后 15 日内支付当月服务费。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_009_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "服务标准与 SLA",
+        "text": "乙方应保证服务可用性不低于 99.0%；发生服务故障的，应在 2 小时内响应并开始处理。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_009_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "人员与替换",
+        "text": "乙方应指派具备相应资质的服务人员；如需更换服务人员，应提前 5 个工作日书面通知甲方。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_009_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "知识产权",
+        "text": "乙方为履行本合同专门开发的交付成果，其知识产权归甲方所有；乙方保留其既有工具、通用组件和方法论的权利。",
+        "risk_labels": [
+          "ip"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_009_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_009_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "违约责任",
+        "text": "乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的全部损失，赔偿金额不受限制。",
+        "risk_labels": [
+          "liability",
+          "unlimited_liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_009_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "合同解除",
+        "text": "甲方有权提前 7 日书面通知乙方解除本合同，无需说明理由；乙方提前解除的，应提前 60 日书面通知并承担已发生的费用。",
+        "risk_labels": [
+          "termination",
+          "unilateral_change"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_009_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "自动续约",
+        "text": "服务期满，本合同自动终止；双方如需续约，应另行签订书面协议。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_009_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交甲方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      }
+    ]
+  },
+  {
+    "id": "service_010",
+    "type": "service",
+    "title": "物流配送服务合同",
+    "file": "contracts/service_010.md",
+    "parties": {
+      "party_a": "上海速达物流有限公司",
+      "party_b": "上海启明新能源有限公司",
+      "role_a": "委托方",
+      "role_b": "服务方"
+    },
+    "sign_date": "2026-11-13",
+    "clauses": [
+      {
+        "id": "service_010_c01",
+        "number": 1,
+        "no": "第 1 条",
+        "heading": "服务范围",
+        "text": "乙方为甲方提供以下服务：华东区域仓储到门店的日常配送。服务地点为上海市黄浦区瑞金路 1000 号。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_010_c02",
+        "number": 2,
+        "no": "第 2 条",
+        "heading": "服务期限",
+        "text": "服务期限为 12 个月，自合同生效之日起计算。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_010_c03",
+        "number": 3,
+        "no": "第 3 条",
+        "heading": "服务费用",
+        "text": "服务费为每月人民币 55,000.00 元（含税）。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_010_c04",
+        "number": 4,
+        "no": "第 4 条",
+        "heading": "付款方式",
+        "text": "服务费按月结算。甲方应在收到乙方发票后 30 日内支付当月服务费。",
+        "risk_labels": [
+          "payment_terms"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_010_c05",
+        "number": 5,
+        "no": "第 5 条",
+        "heading": "服务标准与 SLA",
+        "text": "乙方应保证服务可用性不低于 99.5%；发生服务故障的，应在 4 小时内响应并开始处理。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_010_c06",
+        "number": 6,
+        "no": "第 6 条",
+        "heading": "人员与替换",
+        "text": "乙方应指派具备相应资质的服务人员；如需更换服务人员，应提前 5 个工作日书面通知甲方。",
+        "risk_labels": [],
+        "page": null
+      },
+      {
+        "id": "service_010_c07",
+        "number": 7,
+        "no": "第 7 条",
+        "heading": "知识产权",
+        "text": "乙方为履行本合同开发的交付成果，其知识产权归乙方所有；甲方在合同期内享有非独占使用权。",
+        "risk_labels": [
+          "ip"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_010_c08",
+        "number": 8,
+        "no": "第 8 条",
+        "heading": "保密",
+        "text": "双方对在履行本合同过程中知悉的对方商业秘密承担保密义务，保密期限为合同终止后 3 年。",
+        "risk_labels": [
+          "confidentiality"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_010_c09",
+        "number": 9,
+        "no": "第 9 条",
+        "heading": "违约责任",
+        "text": "乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。",
+        "risk_labels": [
+          "liability"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_010_c10",
+        "number": 10,
+        "no": "第 10 条",
+        "heading": "合同解除",
+        "text": "任何一方需提前解除本合同的，应提前 30 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_010_c11",
+        "number": 11,
+        "no": "第 11 条",
+        "heading": "自动续约",
+        "text": "服务期满前 30 日，任何一方未书面提出异议的，本合同自动续约一年，续约条件与本合同相同。",
+        "risk_labels": [
+          "termination"
+        ],
+        "page": null
+      },
+      {
+        "id": "service_010_c12",
+        "number": 12,
+        "no": "第 12 条",
+        "heading": "争议解决",
+        "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交乙方所在地有管辖权的人民法院诉讼解决。",
+        "risk_labels": [
+          "dispute"
+        ],
+        "page": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,752 @@
+{
+  "note": "30 条扩样候选，initial 为 AI 初评。确认后把分数合并进 judge_spotcheck_labels.json 的 labels。",
+  "rubric": "correctness / faithfulness / citation_support / refusal，各 0-2；总分 >= 6 视为通过",
+  "reviewed_at": "2026-11-28",
+  "confirmed_by_author": true,
+  "confirmation": "作者授权：30 条全部按 AI 初评合并，未逐条复核（2026-11-28）",
+  "candidates": [
+    {
+      "id": "Q003",
+      "type": "factoid",
+      "question": "押金金额是多少？",
+      "reference_answer": "押金人民币 72,000.00 元。",
+      "answer": "乙方应于本合同签订后 5 个工作日内支付押金人民币 72,000.00 元。",
+      "refused": false,
+      "citations": [
+        {
+          "clause_id": "lease_003_c04",
+          "heading": "押金",
+          "text": "乙方应于本合同签订后 5 个工作日内支付押金人民币 72,000.00 元。租赁期满且无违约、无损坏的，甲方应在 15 个工作日内无息退还。"
+        }
+      ],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q006",
+      "type": "factoid",
+      "question": "逾期支付租金的违约责任是什么？",
+      "reference_answer": "逾期支付租金按未付金额每日万分之五支付违约金；累计赔偿不超过年度租金总额。",
+      "answer": "乙方逾期支付租金的，每逾期一日按未付金额的万分之五支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。",
+      "refused": false,
+      "citations": [
+        {
+          "clause_id": "lease_006_c07",
+          "heading": "违约责任",
+          "text": "任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之五支付违约金。"
+        }
+      ],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q010",
+      "type": "factoid",
+      "question": "争议由哪里的法院管辖？",
+      "reference_answer": "甲方所在地有管辖权的人民法院。",
+      "answer": "因本合同引起的争议，双方应协商解决；协商不成的，提交甲方所在地有管辖权的人民法院诉讼解决。",
+      "refused": false,
+      "citations": [
+        {
+          "clause_id": "lease_010_c11",
+          "heading": "争议解决",
+          "text": "因本合同引起的争议，双方应协商解决；协商不成的，提交甲方所在地有管辖权的人民法院诉讼解决。"
+        }
+      ],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q014",
+      "type": "factoid",
+      "question": "验收期限是多少个工作日？",
+      "reference_answer": "收货后 7 个工作日内完成验收。",
+      "answer": "甲方应在收货后 7 个工作日内完成验收。",
+      "refused": false,
+      "citations": [
+        {
+          "clause_id": "procurement_004_c05",
+          "heading": "验收",
+          "text": "甲方应在收货后 7 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货或减少价款。"
+        }
+      ],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q017",
+      "type": "factoid",
+      "question": "甲方在什么情况下可以解除合同？",
+      "reference_answer": "乙方连续两次验收不合格时甲方可解除；任何一方提前解除需提前 30 日通知。",
+      "answer": "乙方交付的货物连续两次验收不合格的，甲方有权解除合同。",
+      "refused": false,
+      "citations": [
+        {
+          "clause_id": "procurement_007_c08",
+          "heading": "合同解除",
+          "text": "任何一方需提前解除本合同的，应提前 30 日书面通知对方。乙方交付的货物连续两次验收不合格的，甲方有权解除合同。"
+        }
+      ],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q021",
+      "type": "factoid",
+      "question": "服务范围是什么？",
+      "reference_answer": "财务系统日常运维、故障处理和月度巡检。",
+      "answer": "乙方为甲方提供以下服务：财务系统日常运维、故障处理和月度巡检。",
+      "refused": false,
+      "citations": [
+        {
+          "clause_id": "service_001_c01",
+          "heading": "服务范围",
+          "text": "乙方为甲方提供以下服务：财务系统日常运维、故障处理和月度巡检。服务地点为上海市浦东新区张江路 88 号。"
+        }
+      ],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q024",
+      "type": "factoid",
+      "question": "服务费应在收到发票后多少天内支付？",
+      "reference_answer": "收到发票后 30 日内支付。",
+      "answer": "甲方应在收到乙方发票后 30 日内支付当月服务费。",
+      "refused": false,
+      "citations": [
+        {
+          "clause_id": "service_004_c04",
+          "heading": "付款方式",
+          "text": "服务费按月结算。甲方应在收到乙方发票后 30 日内支付当月服务费。"
+        }
+      ],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q028",
+      "type": "factoid",
+      "question": "违约赔偿责任是否有上限？",
+      "reference_answer": "未达到 SLA 或未按约定服务的，赔偿甲方直接损失；累计赔偿不超过合同服务费总额。",
+      "answer": "乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。",
+      "refused": false,
+      "citations": [
+        {
+          "clause_id": "service_008_c09",
+          "heading": "违约责任",
+          "text": "乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。"
+        }
+      ],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q033",
+      "type": "comparison",
+      "question": "对比 lease_003 和 lease_004 在「租赁期限」上的约定有什么差异？",
+      "reference_answer": "lease_003：租赁期限为 12 个月，自 2026-03-01 起至 2027-03-01 止。\nlease_004：租赁期限为 6 个月，自 2026-04-01 起至 2026-10-01 止。",
+      "answer": "lease_003：租赁期限为 12 个月，自 2026-03-01 起至 2027-03-01 止。\nlease_004：租赁期限为 6 个月，自 2026-04-01 起至 2026-10-01 止。",
+      "refused": false,
+      "citations": [
+        {
+          "clause_id": "lease_003_c02",
+          "heading": "租赁期限",
+          "text": "租赁期限为 12 个月，自 2026-03-01 起至 2027-03-01 止。"
+        },
+        {
+          "clause_id": "lease_004_c02",
+          "heading": "租赁期限",
+          "text": "租赁期限为 6 个月，自 2026-04-01 起至 2026-10-01 止。"
+        }
+      ],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q036",
+      "type": "comparison",
+      "question": "对比 lease_006 和 lease_007 在「提前解除通知」上的约定有什么差异？",
+      "reference_answer": "lease_006：任何一方需提前解除本合同的，应提前 60 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。\nlease_007：甲方有权提前 7 日书面通知乙方解除本合同，无需说明理由；乙方提前解除的，应提前 30 日书面通知并承担已发生的费用。",
+      "answer": "lease_006：任何一方需提前解除本合同的，应提前 60 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。\nlease_007：甲方有权提前 7 日书面通知乙方解除本合同，无需说明理由；乙方提前解除的，应提前 30 日书面通知并承担已发生的费用。",
+      "refused": false,
+      "citations": [
+        {
+          "clause_id": "lease_006_c08",
+          "heading": "合同解除",
+          "text": "任何一方需提前解除本合同的，应提前 60 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。"
+        },
+        {
+          "clause_id": "lease_007_c08",
+          "heading": "合同解除",
+          "text": "甲方有权提前 7 日书面通知乙方解除本合同，无需说明理由；乙方提前解除的，应提前 30 日书面通知并承担已发生的费用。"
+        }
+      ],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q040",
+      "type": "comparison",
+      "question": "对比 lease_010 和 lease_001 在「交付与验收」上的约定有什么差异？",
+      "reference_answer": "lease_010：甲方应于 2026-09-25 前将设备交付至约定地点。乙方应在设备到达后 5 个工作日内完成验收，逾期未提出书面异议视为验收合格。\nlease_001：甲方应于 2025-12-25 前将设备交付至约定地点。乙方应在设备到达后 5 个工作日内完成验收，逾期未提出书面异议视为验收合格。",
+      "answer": "lease_010：乙方应在设备到达后 5 个工作日内完成验收，逾期未提出书面异议视为验收合格。\nlease_001：乙方应在设备到达后 5 个工作日内完成验收，逾期未提出书面异议视为验收合格。",
+      "refused": false,
+      "citations": [
+        {
+          "clause_id": "lease_001_c05",
+          "heading": "交付与验收",
+          "text": "甲方应于 2025-12-25 前将设备交付至约定地点。乙方应在设备到达后 5 个工作日内完成验收，逾期未提出书面异议视为验收合格。"
+        },
+        {
+          "clause_id": "lease_010_c05",
+          "heading": "交付与验收",
+          "text": "甲方应于 2026-09-25 前将设备交付至约定地点。乙方应在设备到达后 5 个工作日内完成验收，逾期未提出书面异议视为验收合格。"
+        }
+      ],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q044",
+      "type": "comparison",
+      "question": "对比 procurement_004 和 procurement_005 在「质保期」上的约定有什么差异？",
+      "reference_answer": "procurement_004：质保期为验收合格之日起 6 个月。质保期内非因甲方原因造成的质量问题，乙方负责免费维修或更换。\nprocurement_005：质保期为验收合格之日起 24 个月。质保期内非因甲方原因造成的质量问题，乙方负责免费维修或更换。",
+      "answer": "procurement_004：质保期内非因甲方原因造成的质量问题，乙方负责免费维修或更换。\nprocurement_005：质保期内非因甲方原因造成的质量问题，乙方负责免费维修或更换。",
+      "refused": false,
+      "citations": [
+        {
+          "clause_id": "procurement_004_c06",
+          "heading": "质保",
+          "text": "质保期为验收合格之日起 6 个月。质保期内非因甲方原因造成的质量问题，乙方负责免费维修或更换。"
+        },
+        {
+          "clause_id": "procurement_005_c06",
+          "heading": "质保",
+          "text": "质保期为验收合格之日起 24 个月。质保期内非因甲方原因造成的质量问题，乙方负责免费维修或更换。"
+        }
+      ],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q047",
+      "type": "comparison",
+      "question": "对比 procurement_007 和 procurement_008 在「知识产权责任」上的约定有什么差异？",
+      "reference_answer": "procurement_007：乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。如发生第三方主张，乙方应负责处理并赔偿甲方因此遭受的全部损失。\nprocurement_008：乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。如发生第三方主张，乙方应负责处理并赔偿甲方因此遭受的直接损失。",
+      "answer": "procurement_007：乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。\nprocurement_008：乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。",
+      "refused": false,
+      "citations": [
+        {
+          "clause_id": "procurement_007_c09",
+          "heading": "知识产权",
+          "text": "乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。如发生第三方主张，乙方应负责处理并赔偿甲方因此遭受的全部损失。"
+        },
+        {
+          "clause_id": "procurement_008_c09",
+          "heading": "知识产权",
+          "text": "乙方保证其交付的货物及相关技术资料不侵犯任何第三方的知识产权。如发生第三方主张，乙方应负责处理并赔偿甲方因此遭受的直接损失。"
+        }
+      ],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q051",
+      "type": "comparison",
+      "question": "对比 service_001 和 service_002 在「服务范围」上的约定有什么差异？",
+      "reference_answer": "service_001：乙方为甲方提供以下服务：财务系统日常运维、故障处理和月度巡检。服务地点为上海市浦东新区张江路 88 号。\nservice_002：乙方为甲方提供以下服务：文本分类、实体识别和图像框选标注。服务地点为上海市徐汇区漕溪北路 100 号。",
+      "answer": "service_001：乙方为甲方提供以下服务：财务系统日常运维、故障处理和月度巡检。\nservice_002：乙方为甲方提供以下服务：文本分类、实体识别和图像框选标注。",
+      "refused": false,
+      "citations": [
+        {
+          "clause_id": "service_001_c01",
+          "heading": "服务范围",
+          "text": "乙方为甲方提供以下服务：财务系统日常运维、故障处理和月度巡检。服务地点为上海市浦东新区张江路 88 号。"
+        },
+        {
+          "clause_id": "service_002_c01",
+          "heading": "服务范围",
+          "text": "乙方为甲方提供以下服务：文本分类、实体识别和图像框选标注。服务地点为上海市徐汇区漕溪北路 100 号。"
+        }
+      ],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q054",
+      "type": "comparison",
+      "question": "对比 service_004 和 service_005 在「付款账期」上的约定有什么差异？",
+      "reference_answer": "service_004：服务费按月结算。甲方应在收到乙方发票后 30 日内支付当月服务费。\nservice_005：服务费按月结算。甲方应在收到乙方发票后 45 日内支付当月服务费。",
+      "answer": "service_004：甲方应在收到乙方发票后 30 日内支付当月服务费。\nservice_005：甲方应在收到乙方发票后 45 日内支付当月服务费。",
+      "refused": false,
+      "citations": [
+        {
+          "clause_id": "service_004_c04",
+          "heading": "付款方式",
+          "text": "服务费按月结算。甲方应在收到乙方发票后 30 日内支付当月服务费。"
+        },
+        {
+          "clause_id": "service_005_c04",
+          "heading": "付款方式",
+          "text": "服务费按月结算。甲方应在收到乙方发票后 45 日内支付当月服务费。"
+        }
+      ],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q058",
+      "type": "comparison",
+      "question": "对比 service_008 和 service_009 在「违约责任与赔偿上限」上的约定有什么差异？",
+      "reference_answer": "service_008：乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。\nservice_009：乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的全部损失，赔偿金额不受限制。",
+      "answer": "service_008：乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。\nservice_009：乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的全部损失，赔偿金额不受限制。",
+      "refused": false,
+      "citations": [
+        {
+          "clause_id": "service_008_c09",
+          "heading": "违约责任",
+          "text": "乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。"
+        },
+        {
+          "clause_id": "service_009_c09",
+          "heading": "违约责任",
+          "text": "乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的全部损失，赔偿金额不受限制。"
+        }
+      ],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q063",
+      "type": "multi_hop",
+      "question": "如果乙方逾期支付租金，合同约定的违约责任是什么？甲方在什么情况下可以解除合同？",
+      "reference_answer": "任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之五支付违约金。 解除方面：任何一方需提前解除本合同的，应提前 60 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+      "answer": "乙方应于每月 20 日前以银行转账方式支付当月租金。乙方逾期支付租金的，每逾期一日按未付金额的万分之五支付违约金。任何一方需提前解除本合同的，应提前 60 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+      "refused": false,
+      "citations": [
+        {
+          "clause_id": "lease_003_c03",
+          "heading": "租金及支付方式",
+          "text": "每月租金为人民币 36,000.00 元（含税）。乙方应于每月 20 日前以银行转账方式支付当月租金。"
+        },
+        {
+          "clause_id": "lease_003_c07",
+          "heading": "违约责任",
+          "text": "任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同年度租金总额。乙方逾期支付租金的，每逾期一日按未付金额的万分之五支付违约金。"
+        },
+        {
+          "clause_id": "lease_003_c08",
+          "heading": "合同解除",
+          "text": "任何一方需提前解除本合同的，应提前 60 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。"
+        }
+      ],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q066",
+      "type": "multi_hop",
+      "question": "如果合同自动续约，续约后的期限和租金如何确定？",
+      "reference_answer": "租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。 期限：租赁期限为 24 个月，自 2026-06-01 起至 2028-06-01 止。 租金：每月租金为人民币 18,000.00 元（含税）。乙方应于每月 30 日前以银行转账方式支付当月租金。",
+      "answer": "租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。租赁期限为 24 个月，自 2026-06-01 起至 2028-06-01 止。乙方应于每月 30 日前以银行转账方式支付当月租金。",
+      "refused": false,
+      "citations": [
+        {
+          "clause_id": "lease_006_c02",
+          "heading": "租赁期限",
+          "text": "租赁期限为 24 个月，自 2026-06-01 起至 2028-06-01 止。"
+        },
+        {
+          "clause_id": "lease_006_c03",
+          "heading": "租金及支付方式",
+          "text": "每月租金为人民币 18,000.00 元（含税）。乙方应于每月 30 日前以银行转账方式支付当月租金。"
+        },
+        {
+          "clause_id": "lease_006_c09",
+          "heading": "自动续约",
+          "text": "租赁期满，本合同自动终止；双方如需续租，应另行签订书面协议。"
+        }
+      ],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q071",
+      "type": "multi_hop",
+      "question": "如果货物验收不合格，甲方可以采取哪些措施？乙方是否承担违约责任？",
+      "reference_answer": "甲方应在收货后 10 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货或减少价款。 违约责任：乙方逾期交货的，每逾期一日按未交付货物金额的万分之三支付违约金。任何一方违约的，应赔偿守约方因此遭受的全部损失，赔偿金额不受限制。",
+      "answer": "乙方逾期交货的，每逾期一日按未交付货物金额的万分之三支付违约金。甲方应在收货后 10 个工作日内完成验收。",
+      "refused": false,
+      "citations": [
+        {
+          "clause_id": "procurement_001_c05",
+          "heading": "验收",
+          "text": "甲方应在收货后 10 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货或减少价款。"
+        },
+        {
+          "clause_id": "procurement_001_c07",
+          "heading": "违约责任",
+          "text": "乙方逾期交货的，每逾期一日按未交付货物金额的万分之三支付违约金。任何一方违约的，应赔偿守约方因此遭受的全部损失，赔偿金额不受限制。"
+        }
+      ],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q075",
+      "type": "multi_hop",
+      "question": "如果乙方逾期交货，违约责任是什么？合同解除条款如何约定？",
+      "reference_answer": "乙方应于合同生效后 40 日内将全部货物交付至甲方指定地点。 违约责任：乙方逾期交货的，每逾期一日按未交付货物金额的万分之四支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同总价。 解除：任何一方需提前解除本合同的，应提前 30 日书面通知对方。乙方交付的货物连续两次验收不合格的，甲方有权解除合同。",
+      "answer": "乙方逾期交货的，每逾期一日按未交付货物金额的万分之四支付违约金。任何一方需提前解除本合同的，应提前 30 日书面通知对方。乙方应于合同生效后 40 日内将全部货物交付至甲方指定地点。",
+      "refused": false,
+      "citations": [
+        {
+          "clause_id": "procurement_005_c04",
+          "heading": "交付",
+          "text": "乙方应于合同生效后 40 日内将全部货物交付至甲方指定地点。"
+        },
+        {
+          "clause_id": "procurement_005_c07",
+          "heading": "违约责任",
+          "text": "乙方逾期交货的，每逾期一日按未交付货物金额的万分之四支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同总价。"
+        },
+        {
+          "clause_id": "procurement_005_c08",
+          "heading": "合同解除",
+          "text": "任何一方需提前解除本合同的，应提前 30 日书面通知对方。乙方交付的货物连续两次验收不合格的，甲方有权解除合同。"
+        }
+      ],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q080",
+      "type": "multi_hop",
+      "question": "如果货物验收不合格，甲方可以采取哪些措施？乙方是否承担违约责任？",
+      "reference_answer": "甲方应在收货后 5 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货或减少价款。 违约责任：乙方逾期交货的，每逾期一日按未交付货物金额的万分之五支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同总价。",
+      "answer": "乙方逾期交货的，每逾期一日按未交付货物金额的万分之五支付违约金。甲方应在收货后 5 个工作日内完成验收。",
+      "refused": false,
+      "citations": [
+        {
+          "clause_id": "procurement_010_c05",
+          "heading": "验收",
+          "text": "甲方应在收货后 5 个工作日内完成验收。验收不合格的，甲方有权要求乙方更换、退货或减少价款。"
+        },
+        {
+          "clause_id": "procurement_010_c07",
+          "heading": "违约责任",
+          "text": "乙方逾期交货的，每逾期一日按未交付货物金额的万分之五支付违约金。任何一方违约的，应赔偿守约方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同总价。"
+        }
+      ],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q083",
+      "type": "multi_hop",
+      "question": "如果服务未达到 SLA，乙方承担什么责任？合同解除条款如何约定？",
+      "reference_answer": "乙方应保证服务可用性不低于 99.95%；发生服务故障的，应在 2 小时内响应并开始处理。 违约责任：乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。 解除：任何一方需提前解除本合同的，应提前 60 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。",
+      "answer": "乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。任何一方需提前解除本合同的，应提前 60 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。乙方应保证服务可用性不低于 99.95%；发生服务故障的，应在 2 小时内响应并开始处理。",
+      "refused": false,
+      "citations": [
+        {
+          "clause_id": "service_003_c05",
+          "heading": "服务标准与 SLA",
+          "text": "乙方应保证服务可用性不低于 99.95%；发生服务故障的，应在 2 小时内响应并开始处理。"
+        },
+        {
+          "clause_id": "service_003_c09",
+          "heading": "违约责任",
+          "text": "乙方未按约定提供服务或未达到 SLA 的，应赔偿甲方因此遭受的直接损失；除故意或重大过失外，累计赔偿总额不超过本合同服务费总额。"
+        },
+        {
+          "clause_id": "service_003_c10",
+          "heading": "合同解除",
+          "text": "任何一方需提前解除本合同的，应提前 60 日书面通知对方；因一方违约导致合同解除的，违约方应赔偿守约方损失。"
+        }
+      ],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q088",
+      "type": "multi_hop",
+      "question": "乙方为项目开发的交付成果知识产权归谁？保密义务是否继续有效？",
+      "reference_answer": "乙方为履行本合同专门开发的交付成果，其知识产权归甲方所有；乙方保留其既有工具、通用组件和方法论的权利。 保密：双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。",
+      "answer": "双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。乙方为履行本合同专门开发的交付成果，其知识产权归甲方所有；乙方保留其既有工具、通用组件和方法论的权利。",
+      "refused": false,
+      "citations": [
+        {
+          "clause_id": "service_008_c07",
+          "heading": "知识产权",
+          "text": "乙方为履行本合同专门开发的交付成果，其知识产权归甲方所有；乙方保留其既有工具、通用组件和方法论的权利。"
+        },
+        {
+          "clause_id": "service_008_c08",
+          "heading": "保密",
+          "text": "双方对在履行本合同过程中知悉的对方商业秘密承担永久保密义务，不因本合同终止而终止。"
+        }
+      ],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q093",
+      "type": "unanswerable",
+      "question": "合同是否约定了不可抗力发生后的租金减免比例？",
+      "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "refused": true,
+      "citations": [],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q096",
+      "type": "unanswerable",
+      "question": "合同是否约定了租赁期满后的购买价格？",
+      "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "refused": true,
+      "citations": [],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q101",
+      "type": "unanswerable",
+      "question": "合同是否约定了原材料价格波动的调价公式？",
+      "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "refused": true,
+      "citations": [],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q105",
+      "type": "unanswerable",
+      "question": "合同是否约定了质保期后的延保费用？",
+      "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "refused": true,
+      "citations": [],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q110",
+      "type": "unanswerable",
+      "question": "合同是否约定了乙方逾期交货时甲方的合同解除权行使期限？",
+      "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "refused": true,
+      "citations": [],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q113",
+      "type": "unanswerable",
+      "question": "合同是否约定了服务团队的办公地点？",
+      "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "refused": true,
+      "citations": [],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    },
+    {
+      "id": "Q118",
+      "type": "unanswerable",
+      "question": "合同是否约定了争议解决的仲裁员姓名？",
+      "reference_answer": "合同未约定该事项；现有条款中没有对应约定。",
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "refused": true,
+      "citations": [],
+      "initial": {
+        "correctness": null,
+        "faithfulness": null,
+        "citation_support": null,
+        "refusal": null
+      },
+      "initial_note": "",
+      "confirmed": true
+    }
+  ]
+}

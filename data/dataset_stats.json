@@ -1,0 +1,35 @@
+{
+  "generated_date": "2026-11-23",
+  "seed": 20261123,
+  "contracts": 30,
+  "contracts_by_type": {
+    "lease": 10,
+    "procurement": 10,
+    "service": 10
+  },
+  "clauses": 360,
+  "questions": 120,
+  "questions_by_type": {
+    "factoid": 30,
+    "comparison": 30,
+    "multi_hop": 30,
+    "unanswerable": 30
+  },
+  "questions_by_contract_type": {
+    "lease": 40,
+    "procurement": 40,
+    "service": 40
+  },
+  "answerable": 90,
+  "unanswerable": 30,
+  "risk_label_counts": {
+    "payment_terms": 30,
+    "liability": 30,
+    "termination": 38,
+    "confidentiality": 30,
+    "dispute": 30,
+    "unlimited_liability": 12,
+    "unilateral_change": 11,
+    "ip": 20
+  }
+}

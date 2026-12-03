@@ -1,0 +1,4 @@
+# 基础链路（数据生成、hash/BM25 检索、规则 judge）只用标准库。
+# PDF 解析需要 PyMuPDF；这里同时列回归测试依赖，Python 需 >= 3.10。
+pytest>=8.0
+pymupdf==1.28.2

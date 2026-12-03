@@ -1,0 +1,6 @@
+-r requirements.txt
+# 本地 FastAPI 服务与接口测试
+fastapi>=0.110
+uvicorn>=0.29
+httpx>=0.27
+python-multipart>=0.0.9

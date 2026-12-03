@@ -1,0 +1,296 @@
+{
+  "version": "1.0",
+  "description": "扫描件房屋租赁合同的 OCR 链路页码级评测集；gold 条款与页码对照原扫描件人工核对，OCR 误差单列。",
+  "source": "data/pdf_contracts/shaanxi_lease_scan.pdf（陕西咸阳，6 页扫描件，无文本层）",
+  "contracts": {
+    "pdf_shaanxi_lease_scan": {
+      "file": "shaanxi_lease_scan.pdf",
+      "title": "房屋租赁合同（咸阳市财政局办公用房，扫描件）",
+      "pages": 6
+    }
+  },
+  "questions": [
+    {
+      "id": "SX01",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方将哪里的房屋出租给乙方使用？",
+      "reference_answer": "咸阳市秦都区渭阳西路70号海通大厦一层、二层、三层、六层、七层、八层",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c01"
+      ],
+      "gold_pages": [
+        1
+      ]
+    },
+    {
+      "id": "SX02",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "租赁房屋的建筑面积是多少？",
+      "reference_answer": "6100 平方米",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c01"
+      ],
+      "gold_pages": [
+        1
+      ]
+    },
+    {
+      "id": "SX03",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "租赁期限的起止日期是什么？",
+      "reference_answer": "2025-04-01 至 2026-03-31",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c02"
+      ],
+      "gold_pages": [
+        1
+      ]
+    },
+    {
+      "id": "SX04",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "续签期限和最多续签次数是怎么约定的？",
+      "reference_answer": "每次续签 1 年，最多续签 2 次",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c02"
+      ],
+      "gold_pages": [
+        1
+      ]
+    },
+    {
+      "id": "SX05",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "租金标准是每月每平方米多少元？",
+      "reference_answer": "45 元",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c03"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "SX06",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "每年房租总额是多少？",
+      "reference_answer": "3294000 元",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c03"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "SX07",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "租金支付方式和频次是怎么约定的？",
+      "reference_answer": "转账，每季度支付一次",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c03"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "SX08",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "水、电等费用应在收到缴款通知单后多少日内支付？",
+      "reference_answer": "30 日内",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c03"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "SX09",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方应在租赁期满或合同提前终止后多久内交还房屋？",
+      "reference_answer": "3 个月内",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c04"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "SX10",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方在承租场所内为乙方免费提供多少个车位？",
+      "reference_answer": "10 个",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c05"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "SX11",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方在承租场所隔壁偏转集团公司院内为乙方免费提供多少个车位？",
+      "reference_answer": "80 个",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c05"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "SX12",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方免费提供的餐厅及地下室区域面积不少于多少？",
+      "reference_answer": "400 平米",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c05"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "SX13",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方拖欠租金超过多久应支付违约金？",
+      "reference_answer": "超过 6 个月",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c08"
+      ],
+      "gold_pages": [
+        5
+      ]
+    },
+    {
+      "id": "SX14",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方拖欠租金的违约金按什么比例计算？",
+      "reference_answer": "按拖欠额的日万分之三",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c08"
+      ],
+      "gold_pages": [
+        5
+      ]
+    },
+    {
+      "id": "SX15",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "争议协商不成向哪里起诉？",
+      "reference_answer": "租赁房屋所在地人民法院",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c10"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "SX16",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同正本一式几份，双方各执几份？",
+      "reference_answer": "一式肆份，甲、乙双方各执贰份",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c11"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "SX17",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同生效条件是什么？",
+      "reference_answer": "双方法定代表人或授权代表盖章或签字，并经双方加盖公司印章后生效",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c11"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "SX18",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "消防、配电、空调、供排水等设施的维修保养责任由谁承担？",
+      "reference_answer": "甲方定期维修保养并承担相应费用",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c05"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "SX19",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了押金金额？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "SX20",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了租金每年递增比例？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "SX21",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了房屋产权证号？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    }
+  ]
+}

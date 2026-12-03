@@ -1,0 +1,1631 @@
+{
+  "config": {
+    "mode": "hash",
+    "dataset": "data\\pdf_qa_ocr.json",
+    "questions": 51,
+    "answerable": 39,
+    "unanswerable": 12,
+    "contracts": {
+      "pdf_shaanxi_lease_scan": {
+        "file": "shaanxi_lease_scan.pdf",
+        "pages": 6,
+        "upload_latency_ms": 34884.4
+      }
+    },
+    "runtime_seconds": 35.1
+  },
+  "metrics": {
+    "answerable": 39,
+    "answered": 39,
+    "false_refusals": 0,
+    "answered_rate": 1.0,
+    "clause_hit_rate": 1.0,
+    "page_hit_rate": 1.0,
+    "citation_precision": 0.9487,
+    "citation_recall": 0.9615,
+    "fact_coverage": 1.0,
+    "grounded_rate": 1.0,
+    "unanswerable": 12,
+    "refused": 12,
+    "refusal_rate": 1.0,
+    "wrong_unanswerable": 0
+  },
+  "by_contract": {
+    "pdf_shaanxi_lease_scan": {
+      "answerable": 39,
+      "answered": 39,
+      "false_refusals": 0,
+      "answered_rate": 1.0,
+      "clause_hit_rate": 1.0,
+      "page_hit_rate": 1.0,
+      "citation_precision": 0.9487,
+      "citation_recall": 0.9615,
+      "fact_coverage": 1.0,
+      "grounded_rate": 1.0,
+      "unanswerable": 12,
+      "refused": 12,
+      "refusal_rate": 1.0,
+      "wrong_unanswerable": 0
+    }
+  },
+  "by_type": {
+    "factoid": {
+      "answerable": 30,
+      "answered": 30,
+      "false_refusals": 0,
+      "answered_rate": 1.0,
+      "clause_hit_rate": 1.0,
+      "page_hit_rate": 1.0,
+      "citation_precision": 1.0,
+      "citation_recall": 0.95,
+      "fact_coverage": 1.0,
+      "grounded_rate": 1.0,
+      "unanswerable": 0,
+      "refused": 0,
+      "refusal_rate": 0.0,
+      "wrong_unanswerable": 0
+    },
+    "multi_hop": {
+      "answerable": 9,
+      "answered": 9,
+      "false_refusals": 0,
+      "answered_rate": 1.0,
+      "clause_hit_rate": 1.0,
+      "page_hit_rate": 1.0,
+      "citation_precision": 0.7778,
+      "citation_recall": 1.0,
+      "fact_coverage": 1.0,
+      "grounded_rate": 1.0,
+      "unanswerable": 0,
+      "refused": 0,
+      "refusal_rate": 0.0,
+      "wrong_unanswerable": 0
+    },
+    "unanswerable": {
+      "answerable": 0,
+      "answered": 0,
+      "false_refusals": 0,
+      "answered_rate": 0.0,
+      "clause_hit_rate": 0.0,
+      "page_hit_rate": 0.0,
+      "citation_precision": 0.0,
+      "citation_recall": 0.0,
+      "fact_coverage": 0.0,
+      "grounded_rate": 0.0,
+      "unanswerable": 12,
+      "refused": 12,
+      "refusal_rate": 1.0,
+      "wrong_unanswerable": 0
+    }
+  },
+  "errors": {
+    "false_refusals": [],
+    "wrong_unanswerable": [],
+    "page_misses": []
+  },
+  "per_question": [
+    {
+      "id": "SX01",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方将哪里的房屋出租给乙方使用？",
+      "reference_answer": "咸阳市秦都区渭阳西路70号海通大厦一层、二层、三层、六层、七层、八层",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c01"
+      ],
+      "gold_pages": [
+        1
+      ],
+      "answer": "1.1甲方将合法拥有的座落于咸阳市秦都区渭阳西路70号海通大厦一层、二层、三层、六层、七层、八层的房屋租给乙方使用。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c01"
+      ],
+      "citation_pages": [
+        1
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.4955,
+      "latency_ms": 4.3,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": 1.0,
+      "grounded": true
+    },
+    {
+      "id": "SX02",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "租赁房屋的建筑面积是多少？",
+      "reference_answer": "6100 平方米",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c01"
+      ],
+      "gold_pages": [
+        1
+      ],
+      "answer": "1.2租赁房屋(建筑面积)6100平方米。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c01"
+      ],
+      "citation_pages": [
+        1
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 1.0,
+      "latency_ms": 6.8,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": 1.0,
+      "grounded": true
+    },
+    {
+      "id": "SX03",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "租赁期限的起止日期是什么？",
+      "reference_answer": "2025-04-01 至 2026-03-31",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c02"
+      ],
+      "gold_pages": [
+        1
+      ],
+      "answer": "2.1租赁期限为1年，自2025年4月1日起至2026年3月31日止。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c02"
+      ],
+      "citation_pages": [
+        1,
+        2
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 1.0,
+      "latency_ms": 4.6,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": 1.0,
+      "grounded": true
+    },
+    {
+      "id": "SX04",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "续签期限和最多续签次数是怎么约定的？",
+      "reference_answer": "每次续签 1 年，最多续签 2 次",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c02"
+      ],
+      "gold_pages": [
+        1
+      ],
+      "answer": "2.2租赁期满，乙方应在租赁期满前3个月向甲方提出书面告知， 按照政府采购相关程序，在双方协商一致的前提下，双方可重新续签租赁合同，续签期限仍为1年，最多续签2次。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c02"
+      ],
+      "citation_pages": [
+        1,
+        2
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.4584,
+      "latency_ms": 3.9,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": 1.0,
+      "grounded": true
+    },
+    {
+      "id": "SX05",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "租金标准是每月每平方米多少元？",
+      "reference_answer": "45 元",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c03"
+      ],
+      "gold_pages": [
+        2
+      ],
+      "answer": "3.1租金标准为每月每平方米45元（肆拾伍元整）人民币（含税）， 每年房租为3294000元（参叁佰贰拾玖万肆仟元整）人民币。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c03"
+      ],
+      "citation_pages": [
+        2
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 1.0,
+      "latency_ms": 4.0,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": 1.0,
+      "grounded": true
+    },
+    {
+      "id": "SX06",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "每年房租总额是多少？",
+      "reference_answer": "3294000 元",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c03"
+      ],
+      "gold_pages": [
+        2
+      ],
+      "answer": "3.1租金标准为每月每平方米45元（肆拾伍元整）人民币（含税）， 每年房租为3294000元（参叁佰贰拾玖万肆仟元整）人民币。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c03"
+      ],
+      "citation_pages": [
+        2
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.5038,
+      "latency_ms": 3.1,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": 1.0,
+      "grounded": true
+    },
+    {
+      "id": "SX07",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "租金支付方式和频次是怎么约定的？",
+      "reference_answer": "转账，每季度支付一次",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c03"
+      ],
+      "gold_pages": [
+        2
+      ],
+      "answer": "租金支付方式为转账;每季度支付一次；租金按照相关法律法规规定予以支付。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c03"
+      ],
+      "citation_pages": [
+        2
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.4501,
+      "latency_ms": 3.2,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX08",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "水、电等费用应在收到缴款通知单后多少日内支付？",
+      "reference_answer": "30 日内",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c03"
+      ],
+      "gold_pages": [
+        2
+      ],
+      "answer": "4.租赁期间，乙方使用租赁房屋所发生的水、电等费用由乙方承担，并在收到甲方缴款通知单后30日内支付。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c03"
+      ],
+      "citation_pages": [
+        2
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.8111,
+      "latency_ms": 3.9,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": 1.0,
+      "grounded": true
+    },
+    {
+      "id": "SX09",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方应在租赁期满或合同提前终止后多久内交还房屋？",
+      "reference_answer": "3 个月内",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c04"
+      ],
+      "gold_pages": [
+        2
+      ],
+      "answer": "5.2乙方应于租赁期满或合同提前终止后3个月内将租赁房屋及甲方提供的设备设施以良好、适租的状态交还甲方。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c04"
+      ],
+      "citation_pages": [
+        2
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.7144,
+      "latency_ms": 3.2,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": 1.0,
+      "grounded": true
+    },
+    {
+      "id": "SX10",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方在承租场所内为乙方免费提供多少个车位？",
+      "reference_answer": "10 个",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c05"
+      ],
+      "gold_pages": [
+        3
+      ],
+      "answer": "6.3甲方为乙方在承租场所内提供10个车位供其免费使用。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c05"
+      ],
+      "citation_pages": [
+        3
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.771,
+      "latency_ms": 3.5,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": 1.0,
+      "grounded": true
+    },
+    {
+      "id": "SX11",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方在承租场所隔壁偏转集团公司院内为乙方免费提供多少个车位？",
+      "reference_answer": "80 个",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c05"
+      ],
+      "gold_pages": [
+        3
+      ],
+      "answer": "同时， 甲方要给乙方在承租场所的隔壁偏转集团公司院内提供80个车位供乙方免费使用。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c05"
+      ],
+      "citation_pages": [
+        3
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.7987,
+      "latency_ms": 3.5,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": 1.0,
+      "grounded": true
+    },
+    {
+      "id": "SX12",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方免费提供的餐厅及地下室区域面积不少于多少？",
+      "reference_answer": "400 平米",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c05"
+      ],
+      "gold_pages": [
+        3
+      ],
+      "answer": "6.4甲方向乙方提供承租场所地下室以及餐厅所处区域面积不少于400平米，供乙方免费使用。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c05"
+      ],
+      "citation_pages": [
+        3
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.6538,
+      "latency_ms": 3.7,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": 1.0,
+      "grounded": true
+    },
+    {
+      "id": "SX13",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方拖欠租金超过多久应支付违约金？",
+      "reference_answer": "超过 6 个月",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c08"
+      ],
+      "gold_pages": [
+        5
+      ],
+      "answer": "9.1乙方无正当理由拖欠租金及其他本合同约定由乙方承担的费用超过6个月时，应向甲方支付违约金，违约金按拖欠额的日万分之三计算。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c08"
+      ],
+      "citation_pages": [
+        5
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.5982,
+      "latency_ms": 3.3,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": 1.0,
+      "grounded": true
+    },
+    {
+      "id": "SX14",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方拖欠租金的违约金按什么比例计算？",
+      "reference_answer": "按拖欠额的日万分之三",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c08"
+      ],
+      "gold_pages": [
+        5
+      ],
+      "answer": "9.1乙方无正当理由拖欠租金及其他本合同约定由乙方承担的费用超过6个月时，应向甲方支付违约金，违约金按拖欠额的日万分之三计算。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c08"
+      ],
+      "citation_pages": [
+        5
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.5481,
+      "latency_ms": 5.2,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": 1.0,
+      "grounded": true
+    },
+    {
+      "id": "SX15",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "争议协商不成向哪里起诉？",
+      "reference_answer": "租赁房屋所在地人民法院",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c10"
+      ],
+      "gold_pages": [
+        6
+      ],
+      "answer": "本合同在履行过程中发生争议，双方应友好协商解决，若双方仍协商不成的，任何一方均可向租赁房屋所在地的人民法院起诉，以解决争议。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c10"
+      ],
+      "citation_pages": [
+        6
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.3752,
+      "latency_ms": 2.6,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX16",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同正本一式几份，双方各执几份？",
+      "reference_answer": "一式肆份，甲、乙双方各执贰份",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c11"
+      ],
+      "gold_pages": [
+        6
+      ],
+      "answer": "12.3本合同正本一式肆份，甲、乙双方各执贰份。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c11"
+      ],
+      "citation_pages": [
+        6
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 1.0,
+      "latency_ms": 2.8,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX17",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同生效条件是什么？",
+      "reference_answer": "双方法定代表人或授权代表盖章或签字，并经双方加盖公司印章后生效",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c11"
+      ],
+      "gold_pages": [
+        6
+      ],
+      "answer": "12.2本合同自双方法定代表人或授权代表盖章或签字，并经双方加盖公司印章后生效。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c11"
+      ],
+      "citation_pages": [
+        6
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 1.0,
+      "latency_ms": 3.4,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX18",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "消防、配电、空调、供排水等设施的维修保养责任由谁承担？",
+      "reference_answer": "甲方定期维修保养并承担相应费用",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c05"
+      ],
+      "gold_pages": [
+        3
+      ],
+      "answer": "6.2甲方应对租赁房屋及其提供的消防、配电设施、空调系统、 供排水系统及其它设施设备进行定期维修保养并承担相应费用，以保证租赁房屋及设施的安全和正常使用，并达到国家规定的要求。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c05"
+      ],
+      "citation_pages": [
+        3
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.6063,
+      "latency_ms": 2.3,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX19",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了押金金额？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": [],
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "citations": [],
+      "citation_pages": [],
+      "refused": true,
+      "refusal_reason": "条款没有谈到问题点名的约定事项：押金金额。",
+      "confidence": 0.0,
+      "latency_ms": 4.5,
+      "clause_hit": false,
+      "page_hit": false,
+      "citation_precision": 0.0,
+      "citation_recall": null,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX20",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了租金每年递增比例？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": [],
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "citations": [],
+      "citation_pages": [],
+      "refused": true,
+      "refusal_reason": "条款没有谈到问题点名的约定事项：租金每年递增比例。",
+      "confidence": 0.0,
+      "latency_ms": 3.0,
+      "clause_hit": false,
+      "page_hit": false,
+      "citation_precision": 0.0,
+      "citation_recall": null,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX21",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了房屋产权证号？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": [],
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "citations": [],
+      "citation_pages": [],
+      "refused": true,
+      "refusal_reason": "条款没有谈到问题点名的约定事项：房屋产权证号。",
+      "confidence": 0.0,
+      "latency_ms": 1.7,
+      "clause_hit": false,
+      "page_hit": false,
+      "citation_precision": 0.0,
+      "citation_recall": null,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX22",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "租赁房屋的用途是什么？",
+      "reference_answer": "咸阳市财政局办公使用，不得擅自改变用途",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c01",
+        "pdf_shaanxi_lease_scan_c06"
+      ],
+      "gold_pages": [
+        1,
+        3
+      ],
+      "answer": "1.1甲方将合法拥有的座落于咸阳市秦都区渭阳西路70号海通大厦一层、二层、三层、六层、七层、八层的房屋租给乙方使用。1.2租赁房屋(建筑面积)6100平方米。1.3租赁房屋的装修、设备设施同时交付乙方使用。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c01"
+      ],
+      "citation_pages": [
+        1
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 1.0,
+      "latency_ms": 1.6,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 0.5,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX23",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "租赁期满前多久乙方应书面告知是否续签？",
+      "reference_answer": "租赁期满前3个月",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c02"
+      ],
+      "gold_pages": [
+        1,
+        2
+      ],
+      "answer": "2.2租赁期满，乙方应在租赁期满前3个月向甲方提出书面告知， 按照政府采购相关程序，在双方协商一致的前提下，双方可重新续签租赁合同，续签期限仍为1年，最多续签2次。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c02"
+      ],
+      "citation_pages": [
+        1,
+        2
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.8798,
+      "latency_ms": 1.8,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": 1.0,
+      "grounded": true
+    },
+    {
+      "id": "SX24",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "不再续签合同时，甲方应给予乙方多久的搬离过渡期？",
+      "reference_answer": "6个月至9个月",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c02",
+        "pdf_shaanxi_lease_scan_c07_8_3"
+      ],
+      "gold_pages": [
+        1,
+        2,
+        4
+      ],
+      "answer": "若双方未协商一致，不再续签合同，主张解除合同的一方应向对方提出书面通知，同时甲方应给予乙方6个月至9个月的搬离过渡期，具体时间双方协商决定，过渡期费用按照实际使用天数进行结算，多退少补。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c02"
+      ],
+      "citation_pages": [
+        1,
+        2
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 1.0,
+      "latency_ms": 3.0,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 0.5,
+      "fact_coverage": 1.0,
+      "grounded": true
+    },
+    {
+      "id": "SX25",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方因办公场所另行解决需要搬走时，应提前多久书面告知甲方？",
+      "reference_answer": "提前3个月书面告知",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c02"
+      ],
+      "gold_pages": [
+        1,
+        2
+      ],
+      "answer": "2.3租赁期内，乙方办公场所通过其他方式另行解决需要搬走时， 乙方可解除合同，并需提前3个月书面告知甲方，租赁费用按照实际使用天数进行结算，多退少补。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c02"
+      ],
+      "citation_pages": [
+        1,
+        2
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.6517,
+      "latency_ms": 3.0,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": 1.0,
+      "grounded": true
+    },
+    {
+      "id": "SX26",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方擅自转租的后果是什么？",
+      "reference_answer": "视为乙方违约，甲方不再退还已缴纳的租金",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c04",
+        "pdf_shaanxi_lease_scan_c07_8_4"
+      ],
+      "gold_pages": [
+        2,
+        4
+      ],
+      "answer": "8.4有下列情形之一，甲方有权选择解除本合同，并要求乙方赔偿其遭受的一切损失： 8.4.1乙方擅自改变租赁房屋租赁用途的; 8.4.2乙方擅自将租赁房屋全部或部分转租他人的； 8.4.3乙方擅自对租赁房屋进行装修、拆改结构的。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c07_8_4"
+      ],
+      "citation_pages": [
+        4
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.5012,
+      "latency_ms": 1.6,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 0.5,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX27",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "隔壁偏转集团公司院内80个车位的使用费由谁承担？",
+      "reference_answer": "甲方承担，乙方不承担该80个车位任何费用",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c05"
+      ],
+      "gold_pages": [
+        3
+      ],
+      "answer": "同时， 甲方要给乙方在承租场所的隔壁偏转集团公司院内提供80个车位供乙方免费使用。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c05"
+      ],
+      "citation_pages": [
+        3
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 1.0,
+      "latency_ms": 1.9,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": 1.0,
+      "grounded": true
+    },
+    {
+      "id": "SX28",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方承租房屋的物业管理由谁负责？",
+      "reference_answer": "由乙方自担，与甲方无关",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c06"
+      ],
+      "gold_pages": [
+        3,
+        4
+      ],
+      "answer": "7.5乙方所承租的房屋的物业管理由乙方自担，与甲方无关。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c06"
+      ],
+      "citation_pages": [
+        3,
+        4
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.7471,
+      "latency_ms": 1.7,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX29",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "因乙方使用不当造成房屋或设施损坏，乙方应如何处理？",
+      "reference_answer": "负责及时维修或赔偿",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c06"
+      ],
+      "gold_pages": [
+        3,
+        4
+      ],
+      "answer": "因乙方使用不当，致使租赁房屋或设施设备出现损坏或发生故障，乙方应负责及时维修或赔偿。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c06"
+      ],
+      "citation_pages": [
+        3,
+        4
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.5286,
+      "latency_ms": 2.2,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX30",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "违约方收到另一方通知后多少天内应予以更正？",
+      "reference_answer": "7天内",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c08"
+      ],
+      "gold_pages": [
+        5
+      ],
+      "answer": "9.2除上述各项规定外，本合同任何一方若有违约行为，均应在收到另一方通知后7天内予以更正，本合同另有约定的除外;逾期未能更正，另一方保留索赔的权利。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c08"
+      ],
+      "citation_pages": [
+        5
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.5794,
+      "latency_ms": 1.7,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": 1.0,
+      "grounded": true
+    },
+    {
+      "id": "SX31",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "不可抗力受影响方应在多少日内提供不可抗力发生和持续的证据？",
+      "reference_answer": "十五日内",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c09"
+      ],
+      "gold_pages": [
+        5,
+        6
+      ],
+      "answer": "声称受不可抗力影响的一方应立即以书面通知其它各方，并且在此后十五日内提供不可抗力已经发生和持续时期的充足证据。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c09"
+      ],
+      "citation_pages": [
+        5,
+        6
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.6182,
+      "latency_ms": 3.5,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX32",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "本合同未尽事宜如何处理？",
+      "reference_answer": "双方另行协商确定，并签订补充协议，与本合同具有同等法律效力",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c11"
+      ],
+      "gold_pages": [
+        6
+      ],
+      "answer": "12.1未尽事宜双方另行协商确定，并签订补充协议，与本合同具有同等法律效力。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c11"
+      ],
+      "citation_pages": [
+        6
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.5176,
+      "latency_ms": 1.6,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX33",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "factoid",
+      "answerable": true,
+      "question": "装修、设备设施是否随房屋一并交付乙方使用？",
+      "reference_answer": "是，装修、设备设施同时交付乙方使用",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c01"
+      ],
+      "gold_pages": [
+        1
+      ],
+      "answer": "1.3租赁房屋的装修、设备设施同时交付乙方使用。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c01"
+      ],
+      "citation_pages": [
+        1
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.5089,
+      "latency_ms": 2.7,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX34",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "乙方擅自改变租赁用途、转租或拆改结构时，甲方可以解除合同吗？",
+      "reference_answer": "甲方有权选择解除本合同，并有权要求乙方赔偿因此遭受的一切损失。",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c07_8_4"
+      ],
+      "gold_pages": [
+        4
+      ],
+      "answer": "8.4有下列情形之一，甲方有权选择解除本合同，并要求乙方赔偿其遭受的一切损失： 8.4.1乙方擅自改变租赁房屋租赁用途的; 8.4.2乙方擅自将租赁房屋全部或部分转租他人的； 8.4.3乙方擅自对租赁房屋进行装修、拆改结构的。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c07_8_4"
+      ],
+      "citation_pages": [
+        4
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.7014,
+      "latency_ms": 2.4,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX35",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "乙方在什么情况下有权提前解除合同？",
+      "reference_answer": "甲方违反其保证、责任或合同其他约定，在乙方通知的补救期内未及时补救，致使乙方不能正常对外办公或合同权益受到实质损害。",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c07_8_5"
+      ],
+      "gold_pages": [
+        5
+      ],
+      "answer": "8.5有下列情形之一，乙方有权选择提前解除本合同，并要求甲方赔偿其遭受的一切实际损失： 8.5.1甲方违反其保证、责任或违反本合同的其他约定，在乙方通知的补救期内又未及时补救，致使乙方不能正常对外办公或使乙方美团有限的合同权益受到实质的损害。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c07_8_5"
+      ],
+      "citation_pages": [
+        5
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.5429,
+      "latency_ms": 2.9,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX36",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "发生市政规划、土地征用、房屋处置等事件时，甲方应如何处理？",
+      "reference_answer": "第一时间书面告知乙方，并给予6个月至9个月的搬离过渡期，费用按实际使用天数结算，多退少补。",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c07_8_3"
+      ],
+      "gold_pages": [
+        4
+      ],
+      "answer": "8.3若发生甲方不可预见的市政规划、土地征用、房屋处置等事件致租赁房屋无法出租经营，则甲方应自收到相关通知后第一时间书面告知乙方，并给予乙方6个月至9个月的搬离过渡期，具体时间双方协商决定，过渡期费用按照实际使用天数进行结算，多退少补。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c07_8_3"
+      ],
+      "citation_pages": [
+        4
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.7181,
+      "latency_ms": 1.3,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": 1.0,
+      "grounded": true
+    },
+    {
+      "id": "SX37",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "甲方对租赁房屋及设施的维修保养负什么责任？维修保养前要通知乙方吗？",
+      "reference_answer": "甲方定期维修保养并承担相应费用；维修保养应事先通知乙方，乙方应予协助配合。",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c05"
+      ],
+      "gold_pages": [
+        3
+      ],
+      "answer": "6.1保证拥有完全的资格和权利将租赁房屋按本合同之约定租赁给乙方。6.2甲方应对租赁房屋及其提供的消防、配电设施、空调系统、 供排水系统及其它设施设备进行定期维修保养并承担相应费用，以保证租赁房屋及设施的安全和正常使用，并达到国家规定的要求。甲方对租赁房屋及设施的定期维修保养应事先通知乙方，乙方应予协助配 01040100 合并提供相应的便利。9.1乙方无正当理由拖欠租金及其他本合同约定由乙方承担的费用超过6个月时，应向甲方支付违约金，违约金按拖欠额的日万分之三计算。9.2除上述各项规定外，本合同任何一方若有违约行为，均应在收到另一方通知后7天内予以更正，本合同另有约定的除外;逾期未能更正，另一方保留索赔的权利。9.3本合同项下违约责任或赔偿责任可以累加适用。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c05",
+        "pdf_shaanxi_lease_scan_c08"
+      ],
+      "citation_pages": [
+        3,
+        5
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.5874,
+      "latency_ms": 3.7,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 0.5,
+      "citation_recall": 1.0,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX38",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了押金退还期限？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": [],
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "citations": [],
+      "citation_pages": [],
+      "refused": true,
+      "refusal_reason": "条款没有谈到问题点名的约定事项：押金退还期限。",
+      "confidence": 0.0,
+      "latency_ms": 3.1,
+      "clause_hit": false,
+      "page_hit": false,
+      "citation_precision": 0.0,
+      "citation_recall": null,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX39",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了房屋保险的投保金额？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": [],
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "citations": [],
+      "citation_pages": [],
+      "refused": true,
+      "refusal_reason": "条款没有谈到问题点名的约定事项：投保金额。",
+      "confidence": 0.0,
+      "latency_ms": 4.0,
+      "clause_hit": false,
+      "page_hit": false,
+      "citation_precision": 0.0,
+      "citation_recall": null,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX40",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了物业费的具体标准？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": [],
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "citations": [],
+      "citation_pages": [],
+      "refused": true,
+      "refusal_reason": "条款没有谈到问题点名的约定事项：物业费。",
+      "confidence": 0.0,
+      "latency_ms": 3.8,
+      "clause_hit": false,
+      "page_hit": false,
+      "citation_precision": 0.0,
+      "citation_recall": null,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX41",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了甲方逾期交付房屋的违约金比例？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": [],
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "citations": [],
+      "citation_pages": [],
+      "refused": true,
+      "refusal_reason": "条款没有谈到问题点名的约定事项：违约金比例。",
+      "confidence": 0.0,
+      "latency_ms": 3.0,
+      "clause_hit": false,
+      "page_hit": false,
+      "citation_precision": 0.0,
+      "citation_recall": null,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX42",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了乙方的装修补偿标准？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": [],
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "citations": [],
+      "citation_pages": [],
+      "refused": true,
+      "refusal_reason": "条款没有谈到问题点名的约定事项：装修补偿标准。",
+      "confidence": 0.0,
+      "latency_ms": 1.9,
+      "clause_hit": false,
+      "page_hit": false,
+      "citation_precision": 0.0,
+      "citation_recall": null,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX43",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了甲方提前收回房屋的违约金？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": [],
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "citations": [],
+      "citation_pages": [],
+      "refused": true,
+      "refusal_reason": "条款缺少问题要求的取值类型：amount。",
+      "confidence": 0.0,
+      "latency_ms": 1.6,
+      "clause_hit": false,
+      "page_hit": false,
+      "citation_precision": 0.0,
+      "citation_recall": null,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX44",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了租赁房屋的消防验收文号？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": [],
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "citations": [],
+      "citation_pages": [],
+      "refused": true,
+      "refusal_reason": "条款没有谈到问题点名的约定事项：消防验收文号。",
+      "confidence": 0.0,
+      "latency_ms": 1.9,
+      "clause_hit": false,
+      "page_hit": false,
+      "citation_precision": 0.0,
+      "citation_recall": null,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX45",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了转租的租金分成比例？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": [],
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "citations": [],
+      "citation_pages": [],
+      "refused": true,
+      "refusal_reason": "条款没有谈到问题点名的约定事项：租金分成比例。",
+      "confidence": 0.0,
+      "latency_ms": 3.0,
+      "clause_hit": false,
+      "page_hit": false,
+      "citation_precision": 0.0,
+      "citation_recall": null,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX46",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了租赁保证金的利息？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": [],
+      "answer": "合同未约定该事项，或现有条款中没有足够依据。",
+      "citations": [],
+      "citation_pages": [],
+      "refused": true,
+      "refusal_reason": "条款没有谈到问题点名的约定事项：利息。",
+      "confidence": 0.0,
+      "latency_ms": 2.1,
+      "clause_hit": false,
+      "page_hit": false,
+      "citation_precision": 0.0,
+      "citation_recall": null,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX47",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "乙方因办公场所另行解决需要搬走时，应提前多久书面告知？租赁费用如何结算？",
+      "reference_answer": "乙方可解除合同，但需提前3个月书面告知甲方；租赁费用按实际使用天数结算，多退少补。",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c02"
+      ],
+      "gold_pages": [
+        1,
+        2
+      ],
+      "answer": "2.3租赁期内，乙方办公场所通过其他方式另行解决需要搬走时， 乙方可解除合同，并需提前3个月书面告知甲方，租赁费用按照实际使用天数进行结算，多退少补。8.3若发生甲方不可预见的市政规划、土地征用、房屋处置等事件致租赁房屋无法出租经营，则甲方应自收到相关通知后第一时间书面告知乙方，并给予乙方6个月至9个月的搬离过渡期，具体时间双方协商决定，过渡期费用按照实际使用天数进行结算，多退少补。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c02",
+        "pdf_shaanxi_lease_scan_c07_8_3"
+      ],
+      "citation_pages": [
+        1,
+        2,
+        4
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.6734,
+      "latency_ms": 3.0,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 0.5,
+      "citation_recall": 1.0,
+      "fact_coverage": 1.0,
+      "grounded": true
+    },
+    {
+      "id": "SX48",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "发生不可抗力时，受影响方应如何通知？多少日内提供证据？",
+      "reference_answer": "立即书面通知其他各方，并在此后十五日内提供不可抗力发生和持续时期的充足证据。",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c09"
+      ],
+      "gold_pages": [
+        5,
+        6
+      ],
+      "answer": "声称受不可抗力影响的一方应立即以书面通知其它各方，并且在此后十五日内提供不可抗力已经发生和持续时期的充足证据。8.2若发生不可抗力事件，致使租赁房屋不能正常使用，则甲方应尽快修复或重建。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c07_8_2",
+        "pdf_shaanxi_lease_scan_c09"
+      ],
+      "citation_pages": [
+        4,
+        5,
+        6
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.5707,
+      "latency_ms": 2.7,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 0.5,
+      "citation_recall": 1.0,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX49",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "乙方擅自转租会有什么后果？租赁期满后应在多久内交还房屋？",
+      "reference_answer": "擅自转租视为违约、甲方不再退还已缴纳租金；租赁期满或合同提前终止后 3 个月内交还房屋。",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c04"
+      ],
+      "gold_pages": [
+        2
+      ],
+      "answer": "5.2乙方应于租赁期满或合同提前终止后3个月内将租赁房屋及甲方提供的设备设施以良好、适租的状态交还甲方。8.4有下列情形之一，甲方有权选择解除本合同，并要求乙方赔偿其遭受的一切损失： 8.4.1乙方擅自改变租赁房屋租赁用途的; 8.4.2乙方擅自将租赁房屋全部或部分转租他人的； 8.4.3乙方擅自对租赁房屋进行装修、拆改结构的。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c04",
+        "pdf_shaanxi_lease_scan_c07_8_4"
+      ],
+      "citation_pages": [
+        2,
+        4
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.2371,
+      "latency_ms": 2.2,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 0.5,
+      "citation_recall": 1.0,
+      "fact_coverage": 1.0,
+      "grounded": true
+    },
+    {
+      "id": "SX50",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "合同争议如何解决？合同何时生效？",
+      "reference_answer": "争议先友好协商，协商不成向租赁房屋所在地人民法院起诉；合同自双方盖章或签字并加盖公司印章后生效。",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c10",
+        "pdf_shaanxi_lease_scan_c11"
+      ],
+      "gold_pages": [
+        6
+      ],
+      "answer": "12.2本合同自双方法定代表人或授权代表盖章或签字，并经双方加盖公司印章后生效。本合同在履行过程中发生争议，双方应友好协商解决，若双方仍协商不成的，任何一方均可向租赁房屋所在地的人民法院起诉，以解决争议。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c10",
+        "pdf_shaanxi_lease_scan_c11"
+      ],
+      "citation_pages": [
+        6
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 1.0,
+      "latency_ms": 1.3,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": null,
+      "grounded": true
+    },
+    {
+      "id": "SX51",
+      "contract_id": "pdf_shaanxi_lease_scan",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "甲方对租赁房屋及设施承担哪些维修义务？乙方使用不当造成损坏由谁负责？",
+      "reference_answer": "甲方定期维修保养并承担费用、事先通知乙方；乙方使用不当造成损坏由乙方负责及时维修或赔偿。",
+      "gold_clause_ids": [
+        "pdf_shaanxi_lease_scan_c05",
+        "pdf_shaanxi_lease_scan_c06"
+      ],
+      "gold_pages": [
+        3,
+        4
+      ],
+      "answer": "因乙方使用不当，致使租赁房屋或设施设备出现损坏或发生故障，乙方应负责及时维修或赔偿。甲方对租赁房屋及设施的定期维修保养应事先通知乙方，乙方应予协助配 01040100 合并提供相应的便利。",
+      "citations": [
+        "pdf_shaanxi_lease_scan_c05",
+        "pdf_shaanxi_lease_scan_c06"
+      ],
+      "citation_pages": [
+        3,
+        4
+      ],
+      "refused": false,
+      "refusal_reason": null,
+      "confidence": 0.385,
+      "latency_ms": 2.6,
+      "clause_hit": true,
+      "page_hit": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "fact_coverage": null,
+      "grounded": true
+    }
+  ]
+}

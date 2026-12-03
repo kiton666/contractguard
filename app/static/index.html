@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ContractGuard · 合同条款审查</title>
+<style>
+  :root {
+    --bg: #f4f6f8;
+    --panel: #ffffff;
+    --ink: #17202a;
+    --muted: #667085;
+    --line: #e4e7ec;
+    --accent: #0f766e;
+    --accent-soft: #e6f4f1;
+    --amber: #b45309;
+    --amber-soft: #fff7ed;
+    --danger: #b42318;
+    --shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .shell {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 26px 20px 48px;
+  }
+
+  .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 22px;
+  }
+
+  .brand { display: flex; align-items: center; gap: 12px; }
+
+  .logo {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    background: linear-gradient(135deg, #0f766e, #115e59);
+    box-shadow: 0 6px 16px rgba(15, 118, 110, 0.25);
+  }
+
+  h1 { margin: 0; font-size: 21px; letter-spacing: 0.2px; }
+  .subtitle { margin: 0; color: var(--muted); font-size: 12.5px; }
+
+  .mode {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 12px;
+    border-radius: 999px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .mode .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #98a2b3;
+  }
+
+  .mode.semantic .dot { background: #12b76a; }
+  .mode.fallback .dot { background: #f79009; }
+  .mode.offline .dot { background: #f04438; }
+
+  .layout {
+    display: grid;
+    grid-template-columns: 368px minmax(0, 1fr);
+    gap: 18px;
+    align-items: start;
+  }
+
+  .panel, .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+  }
+
+  .controls {
+    padding: 20px;
+    position: sticky;
+    top: 20px;
+  }
+
+  .field { margin-bottom: 16px; }
+
+  label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #344054;
+    margin-bottom: 7px;
+  }
+
+  .optional {
+    font-weight: 400;
+    color: var(--muted);
+    font-size: 11.5px;
+    background: #f2f4f7;
+    border-radius: 999px;
+    padding: 1px 7px;
+  }
+
+  select, textarea {
+    width: 100%;
+    border: 1px solid #d0d5dd;
+    border-radius: 10px;
+    background: #fff;
+    color: var(--ink);
+    font: inherit;
+    padding: 10px 11px;
+    outline: none;
+    transition: border-color 0.15s, box-shadow 0.15s;
+  }
+
+  select:focus, textarea:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.12);
+  }
+
+  textarea { resize: vertical; min-height: 96px; }
+
+  .hint {
+    margin: 6px 0 0;
+    color: var(--muted);
+    font-size: 11.5px;
+  }
+
+  .counter {
+    text-align: right;
+    color: #98a2b3;
+    font-size: 11px;
+    margin-top: 3px;
+  }
+
+  .primary-btn {
+    width: 100%;
+    border: 0;
+    border-radius: 10px;
+    padding: 11px 14px;
+    background: var(--accent);
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s, transform 0.05s;
+  }
+
+  .primary-btn:hover { background: #115e59; }
+  .primary-btn:active { transform: translateY(1px); }
+  .primary-btn:disabled { background: #98a2b3; cursor: wait; }
+
+  input[type="file"] {
+    width: 100%;
+    border: 1px dashed #cbd5e1;
+    border-radius: 10px;
+    background: #fafbfc;
+    color: var(--muted);
+    font: inherit;
+    font-size: 11.5px;
+    padding: 8px 10px;
+  }
+
+  .pdf-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+  }
+
+  .ghost-btn {
+    border: 1px solid var(--line);
+    background: #fff;
+    color: #344054;
+    border-radius: 8px;
+    padding: 7px 12px;
+    font: inherit;
+    font-size: 12px;
+    cursor: pointer;
+  }
+
+  .ghost-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .ghost-btn:disabled { color: #98a2b3; cursor: wait; }
+
+  .link-btn {
+    border: 0;
+    background: transparent;
+    color: var(--accent);
+    font: inherit;
+    font-size: 11.5px;
+    cursor: pointer;
+    padding: 2px 4px;
+  }
+
+  .pdf-status {
+    margin: 8px 0 0;
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: #f8fafc;
+    border: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 11.5px;
+    line-height: 1.6;
+  }
+
+  .pdf-status.active {
+    background: var(--accent-soft);
+    border-color: #b7ded7;
+    color: #115e59;
+  }
+
+  .pdf-status.error {
+    background: #fffbfa;
+    border-color: #fecdca;
+    color: var(--danger);
+  }
+
+  .page-badge {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 11px;
+    color: #475467;
+    background: #f2f4f7;
+    border-radius: 5px;
+    padding: 1px 6px;
+  }
+
+
+  .examples { margin-top: 20px; }
+
+  .examples-title {
+    font-size: 12px;
+    font-weight: 600;
+    color: #344054;
+    margin-bottom: 8px;
+  }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 7px; }
+
+  .chip {
+    border: 1px solid var(--line);
+    background: #fafbfc;
+    color: #475467;
+    border-radius: 999px;
+    padding: 5px 10px;
+    font-size: 11.5px;
+    cursor: pointer;
+    text-align: left;
+    transition: border-color 0.15s, color 0.15s, background 0.15s;
+  }
+
+  .chip:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: var(--accent-soft);
+  }
+
+  .scope-note {
+    margin-top: 20px;
+    padding: 11px 12px;
+    border-radius: 10px;
+    background: #f8fafc;
+    border: 1px dashed #d0d5dd;
+    color: var(--muted);
+    font-size: 11.5px;
+  }
+
+  .scope-note strong { display: block; color: #344054; margin-bottom: 2px; }
+
+  .results { min-height: 320px; }
+
+  .empty {
+    padding: 54px 28px;
+    text-align: center;
+    border-style: dashed;
+    box-shadow: none;
+    background: rgba(255, 255, 255, 0.65);
+  }
+
+  .empty-icon {
+    width: 52px;
+    height: 52px;
+    margin: 0 auto 14px;
+    border-radius: 16px;
+    display: grid;
+    place-items: center;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 24px;
+    font-weight: 700;
+  }
+
+  .empty h2 { margin: 0 0 6px; font-size: 17px; }
+  .empty p { margin: 0 auto; max-width: 430px; color: var(--muted); font-size: 12.5px; }
+
+  .output-card { padding: 22px; margin-bottom: 14px; }
+
+  .result-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  .kicker {
+    color: var(--muted);
+    font-size: 11.5px;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+  }
+
+  .result-head h2 { margin: 2px 0 0; font-size: 18px; }
+
+  .status {
+    border-radius: 999px;
+    padding: 4px 11px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .status.answered { background: var(--accent-soft); color: var(--accent); }
+  .status.refused { background: var(--amber-soft); color: var(--amber); }
+
+  .meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 15px;
+  }
+
+  .meta {
+    background: #f8fafc;
+    border: 1px solid var(--line);
+    color: #475467;
+    border-radius: 7px;
+    padding: 3px 8px;
+    font-size: 11.5px;
+  }
+
+  .answer-body {
+    background: #fbfcfd;
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    border-radius: 10px;
+    padding: 15px 16px;
+    font-size: 14.5px;
+    line-height: 1.85;
+  }
+
+  .refusal {
+    background: var(--amber-soft);
+    border: 1px solid #fed7aa;
+    border-radius: 10px;
+    padding: 14px 16px;
+  }
+
+  .refusal-title { color: #9a3412; font-weight: 600; margin-bottom: 4px; }
+  .refusal p { margin: 3px 0; color: #9a3412; font-size: 13px; }
+  .refusal .muted { color: #b45309; opacity: 0.8; }
+
+  .citations-title {
+    margin: 22px 0 10px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #344054;
+    letter-spacing: 0.3px;
+  }
+
+  .citation {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-bottom: 10px;
+    background: #fff;
+  }
+
+  .citation-head {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 2px;
+  }
+
+  .clause-id {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 12px;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border-radius: 6px;
+    padding: 1px 7px;
+  }
+
+  .heading { font-weight: 600; font-size: 13.5px; }
+
+  .citation-sub { color: var(--muted); font-size: 11.5px; margin-bottom: 8px; }
+
+  .citation-text { color: #344054; font-size: 13px; line-height: 1.8; }
+
+  mark {
+    background: #fef3c7;
+    color: inherit;
+    border-radius: 3px;
+    padding: 0 2px;
+  }
+
+  .risk-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 9px; }
+
+  .tag {
+    background: #eef2ff;
+    color: #3730a3;
+    border-radius: 6px;
+    padding: 2px 8px;
+    font-size: 11px;
+  }
+
+  .hidden { display: none !important; }
+
+  .loading-card {
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: var(--muted);
+  }
+
+  .spinner {
+    width: 18px;
+    height: 18px;
+    border: 2px solid #d0d5dd;
+    border-top-color: var(--accent);
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+  }
+
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  .error-box {
+    padding: 22px;
+    border-color: #fecdca;
+    background: #fffbfa;
+    color: var(--danger);
+  }
+
+  footer {
+    margin-top: 26px;
+    text-align: center;
+    color: #98a2b3;
+    font-size: 11.5px;
+  }
+
+  @media (max-width: 900px) {
+    .layout { grid-template-columns: 1fr; }
+    .controls { position: static; }
+    .topbar { align-items: flex-start; flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">CG</div>
+      <div>
+        <h1>ContractGuard</h1>
+        <p class="subtitle">合同条款审查 RAG · 抽取式回答 + 条款引用 + 拒答</p>
+      </div>
+    </div>
+    <div id="modeBadge" class="mode">
+      <span class="dot"></span>
+      <span id="modeText">连接中…</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel controls">
+      <div class="field">
+        <label for="primary">检索合同</label>
+        <select id="primary"></select>
+      </div>
+
+      <div class="field">
+        <label for="secondary">对比合同 <span class="optional">可选</span></label>
+        <select id="secondary"></select>
+        <p class="hint">选两份后再提“对比……”类问题；问题里写合同编号也可以。</p>
+      </div>
+
+      <div class="field">
+        <label for="pdfFile">上传 PDF <span class="optional">可选</span></label>
+        <input id="pdfFile" type="file" accept="application/pdf">
+        <div class="pdf-actions">
+          <button id="uploadBtn" class="ghost-btn" type="button">解析 PDF</button>
+          <button id="exitPdfBtn" class="link-btn hidden" type="button">退出 PDF 模式</button>
+        </div>
+        <p id="pdfStatus" class="pdf-status">上传后按页解析条款，引用会标注页码；文件只在内存中处理。</p>
+      </div>
+
+      <div class="field">
+        <label for="question">审查问题</label>
+        <textarea id="question" maxlength="300" placeholder="例如：租赁期限从什么时候到什么时候？"></textarea>
+        <div class="counter"><span id="counter">0</span>/300</div>
+      </div>
+
+      <button id="askBtn" class="primary-btn">开始审查</button>
+
+      <div class="examples">
+        <div class="examples-title">示例问题</div>
+        <div id="exampleList" class="chips"></div>
+      </div>
+
+      <div class="scope-note">
+        <strong>评测口径</strong>
+        <span>scoped：假设用户已选中合同。无答案问题会明确拒答，不用相似条款凑答案。</span>
+      </div>
+    </section>
+
+    <section class="results">
+      <div id="empty" class="empty card">
+        <div class="empty-icon">§</div>
+        <h2>选择合同，或上传一份 PDF</h2>
+        <p>回答逐句来自条款原文，引用可回查并标注页码；合同没有约定时会拒答并说明原因。</p>
+      </div>
+
+      <div id="loading" class="card loading-card hidden">
+        <span class="spinner"></span>
+        <span>检索条款并生成引用…</span>
+      </div>
+
+      <div id="output" class="hidden"></div>
+    </section>
+  </main>
+
+  <footer>示例合同为合成数据 · 上传 PDF 仅内存处理 · 不构成法律意见</footer>
+</div>
+
+<script>
+  const RISK_LABELS = {
+    payment_terms: "付款",
+    liability: "违约 / 赔偿",
+    unlimited_liability: "无限责任",
+    termination: "解除 / 续约",
+    unilateral_change: "单方变更",
+    confidentiality: "保密",
+    ip: "知识产权",
+    dispute: "争议解决",
+  };
+
+  const TYPE_LABELS = {
+    factoid: "事实型",
+    comparison: "对比型",
+    multi_hop: "多跳型",
+    unanswerable: "无答案型",
+  };
+
+  const els = {
+    primary: document.getElementById("primary"),
+    secondary: document.getElementById("secondary"),
+    question: document.getElementById("question"),
+    counter: document.getElementById("counter"),
+    askBtn: document.getElementById("askBtn"),
+    exampleList: document.getElementById("exampleList"),
+    empty: document.getElementById("empty"),
+    loading: document.getElementById("loading"),
+    output: document.getElementById("output"),
+    modeBadge: document.getElementById("modeBadge"),
+    modeText: document.getElementById("modeText"),
+    pdfFile: document.getElementById("pdfFile"),
+    uploadBtn: document.getElementById("uploadBtn"),
+    exitPdfBtn: document.getElementById("exitPdfBtn"),
+    pdfStatus: document.getElementById("pdfStatus"),
+  };
+
+  const state = { pdfSession: null };
+
+  document.addEventListener("DOMContentLoaded", init);
+
+  async function init() {
+    els.askBtn.addEventListener("click", ask);
+    els.uploadBtn.addEventListener("click", uploadPdf);
+    els.exitPdfBtn.addEventListener("click", exitPdfMode);
+    els.question.addEventListener("input", () => {
+      els.counter.textContent = els.question.value.length;
+    });
+    els.question.addEventListener("keydown", (event) => {
+      if ((event.ctrlKey || event.metaKey) && event.key === "Enter") ask();
+    });
+    els.primary.addEventListener("change", () => {
+      els.secondary.value = "";
+      loadExamples();
+    });
+
+    try {
+      const [healthResponse, contractsResponse] = await Promise.all([
+        fetch("/api/health"),
+        fetch("/api/contracts"),
+      ]);
+      const health = await healthResponse.json();
+      const contracts = (await contractsResponse.json()).contracts;
+      renderHealth(health);
+      fillSelects(contracts);
+      await loadExamples();
+    } catch (error) {
+      els.modeText.textContent = "服务未连接";
+      els.modeBadge.classList.add("offline");
+    }
+  }
+
+  function renderHealth(health) {
+    els.modeText.textContent = health.mode_label || health.mode;
+    els.modeBadge.classList.toggle("semantic", health.mode === "bge");
+    els.modeBadge.classList.toggle("fallback", health.mode !== "bge");
+    els.modeBadge.title = health.note || "";
+  }
+
+  function fillSelects(contracts) {
+    els.primary.innerHTML = contracts
+      .map((item) => `<option value="${item.id}">${escapeHtml(item.id)} · ${escapeHtml(item.title)}</option>`)
+      .join("");
+    els.secondary.innerHTML = '<option value="">不对比</option>' + contracts
+      .map((item) => `<option value="${item.id}">${escapeHtml(item.id)} · ${escapeHtml(item.title)}</option>`)
+      .join("");
+  }
+
+  async function loadExamples() {
+    const contractId = els.primary.value;
+    if (!contractId) return;
+    els.exampleList.innerHTML = '<span class="hint">加载示例…</span>';
+    try {
+      const response = await fetch(`/api/examples?contract_id=${encodeURIComponent(contractId)}`);
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.detail || "示例加载失败");
+      els.exampleList.innerHTML = "";
+      for (const item of data.examples) {
+        const chip = document.createElement("button");
+        chip.type = "button";
+        chip.className = "chip";
+        chip.textContent = item.question;
+        chip.title = `${TYPE_LABELS[item.type] || item.type} · ${item.question}`;
+        chip.addEventListener("click", () => applyExample(item));
+        els.exampleList.appendChild(chip);
+      }
+      if (!data.examples.length) {
+        els.exampleList.innerHTML = '<span class="hint">暂无示例问题</span>';
+      }
+    } catch (error) {
+      els.exampleList.innerHTML = `<span class="hint">${escapeHtml(error.message)}</span>`;
+    }
+  }
+
+  function applyExample(item) {
+    if (item.contract_ids.length >= 1) {
+      els.primary.value = item.contract_ids[0];
+    }
+    els.secondary.value = item.contract_ids.length === 2 ? item.contract_ids[1] : "";
+    els.question.value = item.question;
+    els.counter.textContent = item.question.length;
+    els.question.focus();
+  }
+
+  async function uploadPdf() {
+    const file = els.pdfFile.files[0];
+    if (!file) {
+      setPdfStatus("请先选择一个 PDF 文件。", "error");
+      return;
+    }
+    els.uploadBtn.disabled = true;
+    els.uploadBtn.textContent = "解析中…";
+    setPdfStatus("正在解析 PDF、切分条款并建索引…");
+    try {
+      const body = new FormData();
+      body.append("file", file);
+      const response = await fetch("/api/pdf/upload", { method: "POST", body });
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.detail || "PDF 解析失败");
+      state.pdfSession = data;
+      const contract = data.contract;
+      els.primary.disabled = true;
+      els.secondary.disabled = true;
+      els.exampleList.innerHTML = '<span class="hint">PDF 模式下手动输入问题</span>';
+      setPdfStatus(
+        `已解析 <strong>${escapeHtml(contract.title)}</strong> · ${contract.page_count} 页 · `
+        + `${contract.clause_count} 条 · ${data.mode === "bge" ? "BGE + CE" : "hash"}`
+        + (data.note ? ` · ${escapeHtml(data.note)}` : ""),
+        "active"
+      );
+      els.exitPdfBtn.classList.remove("hidden");
+      els.question.placeholder = "例如：租赁期限是多久？";
+      els.empty.classList.add("hidden");
+      els.output.classList.add("hidden");
+    } catch (error) {
+      setPdfStatus(escapeHtml(error.message), "error");
+    } finally {
+      els.uploadBtn.disabled = false;
+      els.uploadBtn.textContent = "解析 PDF";
+    }
+  }
+
+  function setPdfStatus(message, kind = "") {
+    els.pdfStatus.className = "pdf-status" + (kind ? ` ${kind}` : "");
+    els.pdfStatus.innerHTML = message;
+  }
+
+  function exitPdfMode() {
+    state.pdfSession = null;
+    els.primary.disabled = false;
+    els.secondary.disabled = false;
+    els.exitPdfBtn.classList.add("hidden");
+    els.pdfFile.value = "";
+    els.secondary.value = "";
+    setPdfStatus("上传后按页解析条款，引用会标注页码；文件只在内存中处理。");
+    els.question.placeholder = "例如：租赁期限从什么时候到什么时候？";
+    els.exampleList.innerHTML = "";
+    loadExamples();
+  }
+
+  async function ask() {
+    const question = els.question.value.trim();
+    if (!question) {
+      els.question.focus();
+      return;
+    }
+    const contractIds = [els.primary.value, els.secondary.value].filter(Boolean);
+    const endpoint = state.pdfSession ? "/api/pdf/ask" : "/api/ask";
+    const payload = state.pdfSession
+      ? { session_id: state.pdfSession.session_id, question }
+      : { question, contract_ids: contractIds };
+
+    els.empty.classList.add("hidden");
+    els.output.classList.add("hidden");
+    els.loading.classList.remove("hidden");
+    els.askBtn.disabled = true;
+    els.askBtn.textContent = "审查中…";
+
+    try {
+      const response = await fetch(endpoint, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.detail || "请求失败");
+      renderResult(data);
+    } catch (error) {
+      renderError(error.message);
+    } finally {
+      els.loading.classList.add("hidden");
+      els.askBtn.disabled = false;
+      els.askBtn.textContent = "开始审查";
+    }
+  }
+
+  function renderResult(data) {
+    const scope = data.scope_source === "pdf"
+      ? "上传 PDF"
+      : `范围 ${data.contract_ids.join(" + ")}`;
+    const meta = [
+      TYPE_LABELS[data.question_type] || data.question_type,
+      scope,
+      `${Math.round(data.latency_ms)} ms`,
+      `置信度 ${Number(data.confidence).toFixed(2)}`,
+      data.mode === "bge" ? "BGE + CE" : "hash 降级",
+    ].map((text) => `<span class="meta">${escapeHtml(text)}</span>`).join("");
+
+    const head = `
+      <div class="result-head">
+        <div>
+          <div class="kicker">审查结果</div>
+          <h2>${data.refused ? "未找到可引用依据" : "引用回答"}</h2>
+        </div>
+        <span class="status ${data.refused ? "refused" : "answered"}">${data.refused ? "已拒答" : "已回答"}</span>
+      </div>
+      <div class="meta-row">${meta}</div>
+    `;
+
+    const body = data.refused
+      ? `
+        <div class="refusal">
+          <div class="refusal-title">合同中没有足够依据</div>
+          <p>${escapeHtml(data.refusal_reason || "未检索到可引用的条款。")}</p>
+          <p class="muted">系统不会用相似条款或常识补全答案。</p>
+        </div>
+      `
+      : `<div class="answer-body">${escapeHtml(data.answer).replace(/\n/g, "<br>")}</div>`;
+
+    const citations = data.citations.length
+      ? `
+        <div class="citations-title">引用条款 ${data.citations.length} 条 · 高亮为回答直接使用的句子</div>
+        ${data.citations.map((citation) => citationCard(citation, data.answer)).join("")}
+      `
+      : "";
+
+    els.output.innerHTML = `<div class="card output-card">${head}${body}</div>${citations}`;
+    els.output.classList.remove("hidden");
+  }
+
+  function citationCard(citation, answer) {
+    const tags = (citation.risk_labels || [])
+      .map((label) => `<span class="tag">${escapeHtml(RISK_LABELS[label] || label)}</span>`)
+      .join("");
+    const pages = citation.pages || (citation.page ? [citation.page] : []);
+    const pageLabel = pages.length === 0
+      ? ""
+      : pages.length === 1
+        ? `第 ${pages[0]} 页`
+        : `第 ${pages[0]}–${pages[pages.length - 1]} 页`;
+    return `
+      <article class="citation">
+        <div class="citation-head">
+          <span class="clause-id">${escapeHtml(citation.clause_id)}</span>
+          <span class="heading">${escapeHtml(citation.heading || "条款")}</span>
+          ${pageLabel ? `<span class="page-badge">${escapeHtml(pageLabel)}</span>` : ""}
+        </div>
+        <div class="citation-sub">${escapeHtml(citation.contract_id)}${citation.contract_title ? " · " + escapeHtml(citation.contract_title) : ""}</div>
+        <div class="citation-text">${highlight(citation.text, answer)}</div>
+        ${tags ? `<div class="risk-row">${tags}</div>` : ""}
+      </article>
+    `;
+  }
+
+  function highlight(text, answer) {
+    const used = new Set(
+      answer
+        .split(/[。\n]/)
+        .map((sentence) => sentence.replace(/^[a-z_0-9]+：/i, "").trim())
+        .filter((sentence) => sentence.length >= 4)
+    );
+    return text
+      .split("。")
+      .map((part) => {
+        const clean = part.trim();
+        return used.has(clean) ? `<mark>${escapeHtml(part)}</mark>` : escapeHtml(part);
+      })
+      .join("。");
+  }
+
+  function renderError(message) {
+    els.output.innerHTML = `
+      <div class="card error-box">
+        <strong>请求失败</strong>
+        <p>${escapeHtml(message)}</p>
+      </div>
+    `;
+    els.output.classList.remove("hidden");
+  }
+
+  function escapeHtml(value) {
+    return String(value == null ? "" : value)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+</script>
+</body>
+</html>

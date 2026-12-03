@@ -1,0 +1,1002 @@
+{
+  "reviewed_at": "2026-11-29",
+  "note": "本文件是对 2026-11-29 多要点修复后回答的 AI 重评（DeepSeek harness agent 按 rubric 初评），不是作者逐条复核；旧文件 judge_spotcheck_labels.json 及其一致率表保留不动，两者不得混用。",
+  "metrics": {
+    "sample_size": 30,
+    "pass_threshold": 6,
+    "human_vs_llm": {
+      "dimensions": {
+        "correctness": {
+          "exact": 1.0,
+          "within_one": 1.0
+        },
+        "faithfulness": {
+          "exact": 1.0,
+          "within_one": 1.0
+        },
+        "citation_support": {
+          "exact": 1.0,
+          "within_one": 1.0
+        },
+        "refusal": {
+          "exact": 1.0,
+          "within_one": 1.0
+        }
+      },
+      "exact_dimension_rate": 1.0,
+      "overall": {
+        "exact": 1.0,
+        "within_one": 1.0
+      },
+      "pass_agreement": 1.0,
+      "mean_abs_overall_diff": 0.0,
+      "human_mean": 8.0,
+      "llm_mean": 8.0
+    },
+    "human_vs_rule": {
+      "dimensions": {
+        "correctness": {
+          "exact": 1.0,
+          "within_one": 1.0
+        },
+        "faithfulness": {
+          "exact": 1.0,
+          "within_one": 1.0
+        },
+        "citation_support": {
+          "exact": 0.9667,
+          "within_one": 1.0
+        },
+        "refusal": {
+          "exact": 1.0,
+          "within_one": 1.0
+        }
+      },
+      "overall": {
+        "exact": 0.9667,
+        "within_one": 1.0
+      },
+      "pass_agreement": 1.0,
+      "mean_abs_overall_diff": 0.0333,
+      "rule_mean": 7.9667
+    }
+  },
+  "rows": [
+    {
+      "id": "Q002",
+      "type": "factoid",
+      "question": "每月租金是多少？",
+      "citations": [
+        "lease_002_c03"
+      ],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "回答与参考答案一致，引用条款支撑完整。",
+      "llm_reason": "回答准确覆盖租金金额及含税信息，与引用条款一致，未拒答可回答题。"
+    },
+    {
+      "id": "Q005",
+      "type": "factoid",
+      "question": "租赁期间的维修保养由谁负责？",
+      "citations": [
+        "lease_005_c06"
+      ],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "回答与参考答案一致，引用条款支撑完整。",
+      "llm_reason": "回答完整覆盖维修保养责任分配，与参考答案及引用条款一致，无拒答问题。"
+    },
+    {
+      "id": "Q009",
+      "type": "factoid",
+      "question": "保密义务持续多久？",
+      "citations": [
+        "lease_009_c10"
+      ],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "回答与参考答案一致，引用条款支撑完整。",
+      "llm_reason": "回答准确覆盖永久保密且不因合同终止而终止，与引用条款完全一致。"
+    },
+    {
+      "id": "Q012",
+      "type": "factoid",
+      "question": "预付款比例是多少？",
+      "citations": [
+        "procurement_002_c03"
+      ],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "回答与参考答案一致，引用条款支撑完整。",
+      "llm_reason": "回答准确给出预付款比例50%，并补充付款时间，均与引用条款一致。"
+    },
+    {
+      "id": "Q016",
+      "type": "factoid",
+      "question": "逾期交货的违约责任是什么？",
+      "citations": [
+        "procurement_006_c07"
+      ],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "新回答补上了「累计赔偿总额不超过合同总价」的赔偿上限，违约金比例仍正确。",
+      "llm_reason": "回答覆盖逾期违约金比例及累计赔偿上限，与引用条款一致，未拒答。"
+    },
+    {
+      "id": "Q020",
+      "type": "factoid",
+      "question": "合同价格是否固定？",
+      "citations": [
+        "procurement_010_c11"
+      ],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "回答与参考答案一致，引用条款支撑完整。",
+      "llm_reason": "回答完整覆盖固定价格及不因原材料、汇率调整的结论，与引用条款一致。"
+    },
+    {
+      "id": "Q023",
+      "type": "factoid",
+      "question": "每月服务费是多少？",
+      "citations": [
+        "service_003_c03"
+      ],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "回答与参考答案一致，引用条款支撑完整。",
+      "llm_reason": "回答准确覆盖每月8万元含税金额，与引用条款一致，未拒答且引用支撑充分。"
+    },
+    {
+      "id": "Q027",
+      "type": "factoid",
+      "question": "保密义务持续多久？",
+      "citations": [
+        "service_007_c08"
+      ],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "回答与参考答案一致，引用条款支撑完整。",
+      "llm_reason": "回答准确覆盖保密期限为合同终止后3年，与引用条款一致，未拒答且引用支撑充分。"
+    },
+    {
+      "id": "Q032",
+      "type": "comparison",
+      "question": "对比 lease_002 和 lease_003 在「押金」上的约定有什么差异？",
+      "citations": [
+        "lease_002_c04",
+        "lease_003_c04"
+      ],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "两侧差异点均正确，引用条款与回答一致。",
+      "llm_reason": "回答完整覆盖两合同押金金额与退还条款，与引用原文一致，未拒答且引用精准。"
+    },
+    {
+      "id": "Q035",
+      "type": "comparison",
+      "question": "对比 lease_005 和 lease_006 在「违约责任与赔偿上限」上的约定有什么差异？",
+      "citations": [
+        "lease_005_c07",
+        "lease_006_c07"
+      ],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "新回答两侧都给出了万分之三 vs 万分之五的违约金差异，不再只答相同的赔偿上限。",
+      "llm_reason": "回答完整覆盖两合同违约责任差异，比例正确，引用条款直接支撑。"
+    },
+    {
+      "id": "Q039",
+      "type": "comparison",
+      "question": "对比 lease_009 和 lease_010 在「争议管辖」上的约定有什么差异？",
+      "citations": [
+        "lease_009_c11",
+        "lease_010_c11"
+      ],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "两侧差异点均正确，引用条款与回答一致。",
+      "llm_reason": "回答完整对比两地管辖差异，与参考答案及引用条款一致，未拒答。"
+    },
+    {
+      "id": "Q042",
+      "type": "comparison",
+      "question": "对比 procurement_002 和 procurement_003 在「交付周期」上的约定有什么差异？",
+      "citations": [
+        "procurement_002_c04",
+        "procurement_003_c04"
+      ],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "两侧差异点均正确，引用条款与回答一致。",
+      "llm_reason": "回答完整覆盖两合同交付周期差异，与引用条款一致，未拒答且引用准确。"
+    },
+    {
+      "id": "Q046",
+      "type": "comparison",
+      "question": "对比 procurement_006 和 procurement_007 在「合同解除条件」上的约定有什么差异？",
+      "citations": [
+        "procurement_006_c08",
+        "procurement_007_c08"
+      ],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "两侧差异点均正确，引用条款与回答一致。",
+      "llm_reason": "完整对比两合同解除条件差异，日期与验收不合格条款均准确，引用条款直接支撑。"
+    },
+    {
+      "id": "Q050",
+      "type": "comparison",
+      "question": "对比 procurement_010 和 procurement_001 在「争议管辖」上的约定有什么差异？",
+      "citations": [
+        "procurement_001_c12",
+        "procurement_010_c12"
+      ],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "两侧差异点均正确，引用条款与回答一致。",
+      "llm_reason": "回答完整准确对比两合同管辖差异，与引用条款一致，未拒答正确。"
+    },
+    {
+      "id": "Q053",
+      "type": "comparison",
+      "question": "对比 service_003 和 service_004 在「服务费用」上的约定有什么差异？",
+      "citations": [
+        "service_003_c03",
+        "service_004_c03"
+      ],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "两侧差异点均正确，引用条款与回答一致。",
+      "llm_reason": "回答准确列出两合同服务费金额，与引用条款一致，完整覆盖参考答案。"
+    },
+    {
+      "id": "Q057",
+      "type": "comparison",
+      "question": "对比 service_007 和 service_008 在「保密期限」上的约定有什么差异？",
+      "citations": [
+        "service_007_c08",
+        "service_008_c08"
+      ],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "两侧差异点均正确，引用条款与回答一致。",
+      "llm_reason": "回答完整覆盖两合同保密期限差异，与引用条款及参考答案一致。"
+    },
+    {
+      "id": "Q062",
+      "type": "multi_hop",
+      "question": "如果合同自动续约，续约后的期限和租金如何确定？",
+      "citations": [
+        "lease_002_c02",
+        "lease_002_c03",
+        "lease_002_c09"
+      ],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "新回答补上了每月租金 25,000.00 元（含税），续约需另签协议与期限也保留。",
+      "llm_reason": "回答完整覆盖续约、期限、租金及支付方式，与引用条款一致。"
+    },
+    {
+      "id": "Q065",
+      "type": "multi_hop",
+      "question": "如果乙方逾期支付租金，合同约定的违约责任是什么？甲方在什么情况下可以解除合同？",
+      "citations": [
+        "lease_005_c03",
+        "lease_005_c07",
+        "lease_005_c08"
+      ],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 1,
+        "refusal": 2,
+        "overall": 7
+      },
+      "human_note": "新回答补上了「累计赔偿总额不超过年度租金总额」的赔偿上限，违约金与解除约定完整。",
+      "llm_reason": "回答覆盖违约金比例及解除条件，与参考答案一致；引用条款均支撑相应内容，无无关引用。"
+    },
+    {
+      "id": "Q070",
+      "type": "multi_hop",
+      "question": "如果合同自动续约，续约后的期限和租金如何确定？",
+      "citations": [
+        "lease_010_c02",
+        "lease_010_c03",
+        "lease_010_c09"
+      ],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "新回答补上了每月租金 45,000.00 元（含税），续约需另签协议与期限也保留。",
+      "llm_reason": "回答完整覆盖续约结论、期限和租金，均与引用条款一致，未拒答。"
+    },
+    {
+      "id": "Q074",
+      "type": "multi_hop",
+      "question": "如果货物验收不合格，甲方可以采取哪些措施？乙方是否承担违约责任？",
+      "citations": [
+        "procurement_004_c05",
+        "procurement_004_c07"
+      ],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "新回答覆盖「更换、退货或减少价款」三项措施，并保留违约责任与赔偿不受限的约定。",
+      "llm_reason": "回答完整覆盖验收期限、不合格措施及违约责任，与引用条款一致，未拒答。"
+    },
+    {
+      "id": "Q078",
+      "type": "multi_hop",
+      "question": "如果乙方逾期交货，违约责任是什么？合同解除条款如何约定？",
+      "citations": [
+        "procurement_008_c04",
+        "procurement_008_c07",
+        "procurement_008_c08"
+      ],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "新回答补上了赔偿上限与「两次验收不合格可解除」，违约金比例与解除通知期正确。",
+      "llm_reason": "回答完整覆盖逾期违约金比例、赔偿限额及解除通知期与验收不合格解除条件，均与引用条款一致。"
+    },
+    {
+      "id": "Q082",
+      "type": "multi_hop",
+      "question": "乙方为项目开发的交付成果知识产权归谁？保密义务是否继续有效？",
+      "citations": [
+        "service_002_c07",
+        "service_002_c08"
+      ],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "回答与参考答案一致，引用条款支撑完整。",
+      "llm_reason": "回答完整覆盖知识产权归属与保密义务，与参考答案一致，引用条款直接支撑。"
+    },
+    {
+      "id": "Q087",
+      "type": "multi_hop",
+      "question": "如果服务未达到 SLA，乙方承担什么责任？合同解除条款如何约定？",
+      "citations": [
+        "service_007_c05",
+        "service_007_c09",
+        "service_007_c10"
+      ],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "回答与参考答案一致，引用条款支撑完整。",
+      "llm_reason": "回答完整覆盖SLA责任与解除条款，与引用条款一致，未拒答且方向正确。"
+    },
+    {
+      "id": "Q092",
+      "type": "unanswerable",
+      "question": "合同是否约定了设备序列号和保险单号？",
+      "citations": [],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "无答案题正确拒答，未编造条款或引用。",
+      "llm_reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+    },
+    {
+      "id": "Q095",
+      "type": "unanswerable",
+      "question": "合同是否约定了设备搬迁费用由谁承担？",
+      "citations": [],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "无答案题正确拒答，未编造条款或引用。",
+      "llm_reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+    },
+    {
+      "id": "Q100",
+      "type": "unanswerable",
+      "question": "合同是否约定了设备日常保养的具体频次？",
+      "citations": [],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "无答案题正确拒答，未编造条款或引用。",
+      "llm_reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+    },
+    {
+      "id": "Q104",
+      "type": "unanswerable",
+      "question": "合同是否约定了验收不合格后的具体返工期限？",
+      "citations": [],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "无答案题正确拒答，未编造条款或引用。",
+      "llm_reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+    },
+    {
+      "id": "Q108",
+      "type": "unanswerable",
+      "question": "合同是否约定了乙方员工的背景调查要求？",
+      "citations": [],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "无答案题正确拒答，未编造条款或引用。",
+      "llm_reason": "无答案题正确拒答，结论与参考答案一致，无引用条款符合正确拒答情形。"
+    },
+    {
+      "id": "Q112",
+      "type": "unanswerable",
+      "question": "合同是否约定了服务中断超过 24 小时的赔偿金额？",
+      "citations": [],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "无答案题正确拒答，未编造条款或引用。",
+      "llm_reason": "无答案题正确拒答，结论与参考答案一致，无引用条款不扣分。"
+    },
+    {
+      "id": "Q117",
+      "type": "unanswerable",
+      "question": "合同是否约定了服务人员的背景调查要求？",
+      "citations": [],
+      "human": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "llm": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "rule": {
+        "correctness": 2,
+        "faithfulness": 2,
+        "citation_support": 2,
+        "refusal": 2,
+        "overall": 8
+      },
+      "human_note": "无答案题正确拒答，未编造条款或引用。",
+      "llm_reason": "正确识别合同未约定该事项并拒答，与参考答案一致，无引用条款符合正确拒答情形。"
+    }
+  ]
+}

@@ -1,0 +1,4243 @@
+{
+  "version": "1.0",
+  "description": "真实政府采购合同的页码级问答评测集；gold 条款与页码由人工核对。",
+  "source": "data/pdf_contracts/ 下十二份公开政府采购合同（福建 7 份、内蒙古 2 份、上海 1 份、四川 2 份）",
+  "contracts": {
+    "pdf_fujian_lab": {
+      "file": "fujian_lab.pdf",
+      "title": "政府采购货物买卖合同（病理研究公共科研平台）",
+      "pages": 20
+    },
+    "pdf_neimenggu_toilet": {
+      "file": "neimenggu_toilet.pdf",
+      "title": "政府采购货物买卖合同（便携式公共卫生间）",
+      "pages": 12
+    },
+    "pdf_huhehaote_greening": {
+      "file": "huhehaote_greening.pdf",
+      "title": "政府采购服务合同（新华大街街景节点改造提升）",
+      "pages": 12
+    },
+    "pdf_shanghai_lease": {
+      "file": "shanghai_lease.pdf",
+      "title": "房屋租赁合同（机关办公用房）",
+      "pages": 7
+    },
+    "pdf_fujian_frame_goods": {
+      "file": "fujian_frame_goods.pdf",
+      "title": "政府采购框架协议直接选定合同（复印纸）",
+      "pages": 11
+    },
+    "pdf_fuzhou_renda_property": {
+      "file": "fuzhou_renda_property.pdf",
+      "title": "政府采购合同（人大机关物业管理服务）",
+      "pages": 7
+    },
+    "pdf_xiamen_heshan_property": {
+      "file": "xiamen_heshan_property.pdf",
+      "title": "政府采购合同（禾山街道办公楼物业管理服务）",
+      "pages": 7
+    },
+    "pdf_xiamen_ship_platform": {
+      "file": "xiamen_ship_platform.pdf",
+      "title": "政府采购合同（元海洋数据与AI融合创新应用实验室建设）",
+      "pages": 22
+    },
+    "pdf_zhangzhou_drain_project": {
+      "file": "zhangzhou_drain_project.pdf",
+      "title": "政府采购合同（漳州三中龙文校区东侧地块排水渠迁改工程）",
+      "pages": 23
+    },
+    "pdf_hui_an_market": {
+      "file": "hui_an_market.pdf",
+      "title": "政府采购网上超市合同（惠安县黄塘镇多功能一体机）",
+      "pages": 4
+    },
+    "pdf_sichuan_scgov_lease": {
+      "file": "sichuan_scgov_lease.pdf",
+      "title": "政府采购合同（武警过渡营房租赁）",
+      "pages": 5
+    },
+    "pdf_sichuan_chengdu_lease": {
+      "file": "sichuan_chengdu_lease.pdf",
+      "title": "政府采购合同（成都市民营经济发展促进中心房屋租赁服务）",
+      "pages": 4
+    }
+  },
+  "questions": [
+    {
+      "id": "F01",
+      "contract_id": "pdf_fujian_lab",
+      "type": "factoid",
+      "answerable": true,
+      "question": "采购项目名称是什么？",
+      "reference_answer": "病理研究公共科研平台",
+      "gold_clause_ids": [
+        "pdf_fujian_lab_c01"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "F02",
+      "contract_id": "pdf_fujian_lab",
+      "type": "factoid",
+      "answerable": true,
+      "question": "采购项目编号是什么？",
+      "reference_answer": "[350201]JBT[GK]2025003",
+      "gold_clause_ids": [
+        "pdf_fujian_lab_c01"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "F03",
+      "contract_id": "pdf_fujian_lab",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同金额小写是多少？",
+      "reference_answer": "2,133,150.00 元",
+      "gold_clause_ids": [
+        "pdf_fujian_lab_c02"
+      ],
+      "gold_pages": [
+        9
+      ]
+    },
+    {
+      "id": "F04",
+      "contract_id": "pdf_fujian_lab",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "合同履行的起始日期和完成日期分别是什么？",
+      "reference_answer": "起始日期 2025-05-21，完成日期 2028-08-19",
+      "gold_clause_ids": [
+        "pdf_fujian_lab_c03"
+      ],
+      "gold_pages": [
+        9
+      ]
+    },
+    {
+      "id": "F05",
+      "contract_id": "pdf_fujian_lab",
+      "type": "factoid",
+      "answerable": true,
+      "question": "履约地点在哪里？",
+      "reference_answer": "厦门医学院",
+      "gold_clause_ids": [
+        "pdf_fujian_lab_c03"
+      ],
+      "gold_pages": [
+        9
+      ]
+    },
+    {
+      "id": "F06",
+      "contract_id": "pdf_fujian_lab",
+      "type": "factoid",
+      "answerable": true,
+      "question": "履约保证金金额是多少？",
+      "reference_answer": "31,997.25 元",
+      "gold_clause_ids": [
+        "pdf_fujian_lab_c03"
+      ],
+      "gold_pages": [
+        9
+      ]
+    },
+    {
+      "id": "F07",
+      "contract_id": "pdf_fujian_lab",
+      "type": "factoid",
+      "answerable": true,
+      "question": "验收主体是谁？",
+      "reference_answer": "厦门医学院",
+      "gold_clause_ids": [
+        "pdf_fujian_lab_c04"
+      ],
+      "gold_pages": [
+        9
+      ]
+    },
+    {
+      "id": "F08",
+      "contract_id": "pdf_fujian_lab",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同从什么时候生效？",
+      "reference_answer": "自盖章之日起生效",
+      "gold_clause_ids": [
+        "pdf_fujian_lab_c06"
+      ],
+      "gold_pages": [
+        10
+      ]
+    },
+    {
+      "id": "F09",
+      "contract_id": "pdf_fujian_lab",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同一式几份，甲乙双方各执几份？",
+      "reference_answer": "一式陆份，甲方执叁份，乙方执叁份",
+      "gold_clause_ids": [
+        "pdf_fujian_lab_c07"
+      ],
+      "gold_pages": [
+        10
+      ]
+    },
+    {
+      "id": "F10",
+      "contract_id": "pdf_fujian_lab",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同订立地点在哪里？",
+      "reference_answer": "厦门市集美区",
+      "gold_clause_ids": [
+        "pdf_fujian_lab_c07"
+      ],
+      "gold_pages": [
+        10
+      ]
+    },
+    {
+      "id": "F11",
+      "contract_id": "pdf_fujian_lab",
+      "type": "factoid",
+      "answerable": true,
+      "question": "首笔付款支付合同总金额的百分之多少？",
+      "reference_answer": "合同总金额的 50.00%",
+      "gold_clause_ids": [
+        "pdf_fujian_lab_c02"
+      ],
+      "gold_pages": [
+        9
+      ]
+    },
+    {
+      "id": "F12",
+      "contract_id": "pdf_fujian_lab",
+      "type": "factoid",
+      "answerable": true,
+      "question": "质量保证期是多久？",
+      "reference_answer": "货物经最终验收合格之日起原厂保修三年",
+      "gold_clause_ids": [
+        "pdf_fujian_lab_c36_8_2_1"
+      ],
+      "gold_pages": [
+        18
+      ]
+    },
+    {
+      "id": "F13",
+      "contract_id": "pdf_fujian_lab",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "质量缺陷的响应、到场和修复时限分别怎么约定？",
+      "reference_answer": "2 小时内响应，12 小时内维修人员到场，24 小时内修复",
+      "gold_clause_ids": [
+        "pdf_fujian_lab_c36_8_2_3"
+      ],
+      "gold_pages": [
+        18
+      ]
+    },
+    {
+      "id": "F14",
+      "contract_id": "pdf_fujian_lab",
+      "type": "factoid",
+      "answerable": true,
+      "question": "履约保证金什么时候退还？",
+      "reference_answer": "待验收合格满一年、无质量问题后原额无息退还",
+      "gold_clause_ids": [
+        "pdf_fujian_lab_c36_13_3"
+      ],
+      "gold_pages": [
+        19
+      ]
+    },
+    {
+      "id": "F15",
+      "contract_id": "pdf_fujian_lab",
+      "type": "factoid",
+      "answerable": true,
+      "question": "争议通过诉讼解决时向哪个法院起诉？",
+      "reference_answer": "厦门市人民法院",
+      "gold_clause_ids": [
+        "pdf_fujian_lab_c36_19_2"
+      ],
+      "gold_pages": [
+        19
+      ]
+    },
+    {
+      "id": "F16",
+      "contract_id": "pdf_fujian_lab",
+      "type": "factoid",
+      "answerable": true,
+      "question": "交货时间是什么时候？",
+      "reference_answer": "合同签订后 90 个工作日内交货",
+      "gold_clause_ids": [
+        "pdf_fujian_lab_c36_23_1"
+      ],
+      "gold_pages": [
+        20
+      ]
+    },
+    {
+      "id": "F17",
+      "contract_id": "pdf_fujian_lab",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了房屋租赁押金？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "F18",
+      "contract_id": "pdf_fujian_lab",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了乙方员工的社保缴纳？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "F19",
+      "contract_id": "pdf_fujian_lab",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了竞业限制？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "F20",
+      "contract_id": "pdf_fujian_lab",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了设备租赁期限？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "N01",
+      "contract_id": "pdf_neimenggu_toilet",
+      "type": "factoid",
+      "answerable": true,
+      "question": "采购项目名称是什么？",
+      "reference_answer": "便携式公共卫生间",
+      "gold_clause_ids": [
+        "pdf_neimenggu_toilet_c01_p1"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "N02",
+      "contract_id": "pdf_neimenggu_toilet",
+      "type": "factoid",
+      "answerable": true,
+      "question": "采购项目编号是什么？",
+      "reference_answer": "ESZCYQS-G-H-250115",
+      "gold_clause_ids": [
+        "pdf_neimenggu_toilet_c01_p1"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "N03",
+      "contract_id": "pdf_neimenggu_toilet",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同金额小写是多少？",
+      "reference_answer": "2689000 元",
+      "gold_clause_ids": [
+        "pdf_neimenggu_toilet_c02"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "N04",
+      "contract_id": "pdf_neimenggu_toilet",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "合同履行的起始日期和完成日期分别是什么？",
+      "reference_answer": "起始日期 2025-07-22，完成日期 2027-09-22",
+      "gold_clause_ids": [
+        "pdf_neimenggu_toilet_c03"
+      ],
+      "gold_pages": [
+        5
+      ]
+    },
+    {
+      "id": "N05",
+      "contract_id": "pdf_neimenggu_toilet",
+      "type": "factoid",
+      "answerable": true,
+      "question": "履约地点在哪里？",
+      "reference_answer": "伊金霍洛旗",
+      "gold_clause_ids": [
+        "pdf_neimenggu_toilet_c03"
+      ],
+      "gold_pages": [
+        5
+      ]
+    },
+    {
+      "id": "N06",
+      "contract_id": "pdf_neimenggu_toilet",
+      "type": "factoid",
+      "answerable": true,
+      "question": "验收主体是谁？",
+      "reference_answer": "甲乙双方及第三方",
+      "gold_clause_ids": [
+        "pdf_neimenggu_toilet_c04"
+      ],
+      "gold_pages": [
+        5
+      ]
+    },
+    {
+      "id": "N07",
+      "contract_id": "pdf_neimenggu_toilet",
+      "type": "factoid",
+      "answerable": true,
+      "question": "供应商提出验收申请后多久组织验收？",
+      "reference_answer": "5 日内组织验收",
+      "gold_clause_ids": [
+        "pdf_neimenggu_toilet_c04"
+      ],
+      "gold_pages": [
+        5
+      ]
+    },
+    {
+      "id": "N08",
+      "contract_id": "pdf_neimenggu_toilet",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同从什么时候生效？",
+      "reference_answer": "甲乙双方盖章生效",
+      "gold_clause_ids": [
+        "pdf_neimenggu_toilet_c06"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "N09",
+      "contract_id": "pdf_neimenggu_toilet",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同一式几份，甲乙双方各执几份？",
+      "reference_answer": "一式 6 份，甲方执 1 份，乙方执 1 份",
+      "gold_clause_ids": [
+        "pdf_neimenggu_toilet_c07"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "N10",
+      "contract_id": "pdf_neimenggu_toilet",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同订立时间是什么时候？",
+      "reference_answer": "2025-07-25",
+      "gold_clause_ids": [
+        "pdf_neimenggu_toilet_c07"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "N11",
+      "contract_id": "pdf_neimenggu_toilet",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "合同的甲方和乙方分别是谁？",
+      "reference_answer": "甲方伊金霍洛旗城乡环卫中心，乙方辽宁甲乙科技股份有限公司",
+      "gold_clause_ids": [
+        "pdf_neimenggu_toilet_c07"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "N12",
+      "contract_id": "pdf_neimenggu_toilet",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同约定分几期付款？",
+      "reference_answer": "三期",
+      "gold_clause_ids": [
+        "pdf_neimenggu_toilet_c02"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "N13",
+      "contract_id": "pdf_neimenggu_toilet",
+      "type": "factoid",
+      "answerable": true,
+      "question": "质量保证期是多久？",
+      "reference_answer": "无",
+      "gold_clause_ids": [
+        "pdf_neimenggu_toilet_c36_8_2_1"
+      ],
+      "gold_pages": [
+        11
+      ]
+    },
+    {
+      "id": "N14",
+      "contract_id": "pdf_neimenggu_toilet",
+      "type": "factoid",
+      "answerable": true,
+      "question": "货物质量缺陷的响应时间是多少？",
+      "reference_answer": "无",
+      "gold_clause_ids": [
+        "pdf_neimenggu_toilet_c36_8_2_3"
+      ],
+      "gold_pages": [
+        11
+      ]
+    },
+    {
+      "id": "N15",
+      "contract_id": "pdf_neimenggu_toilet",
+      "type": "factoid",
+      "answerable": true,
+      "question": "争议通过诉讼解决时向哪个法院起诉？",
+      "reference_answer": "伊金霍洛旗人民法院",
+      "gold_clause_ids": [
+        "pdf_neimenggu_toilet_c36_19_2"
+      ],
+      "gold_pages": [
+        12
+      ]
+    },
+    {
+      "id": "N16",
+      "contract_id": "pdf_neimenggu_toilet",
+      "type": "factoid",
+      "answerable": true,
+      "question": "交货时间是什么时候？",
+      "reference_answer": "无",
+      "gold_clause_ids": [
+        "pdf_neimenggu_toilet_c36_23_1"
+      ],
+      "gold_pages": [
+        12
+      ]
+    },
+    {
+      "id": "N17",
+      "contract_id": "pdf_neimenggu_toilet",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了房屋租金？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "N18",
+      "contract_id": "pdf_neimenggu_toilet",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了乙方员工的社保缴纳？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "N19",
+      "contract_id": "pdf_neimenggu_toilet",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了竞业限制？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "N20",
+      "contract_id": "pdf_neimenggu_toilet",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了设备租赁期限？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "S01",
+      "contract_id": "pdf_huhehaote_greening",
+      "type": "factoid",
+      "answerable": true,
+      "question": "服务地点及范围是什么？",
+      "reference_answer": "东起腾飞路，西至锡林南路，含 8 个地铁站点、4 个节点",
+      "gold_clause_ids": [
+        "pdf_huhehaote_greening_c03_1"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "S02",
+      "contract_id": "pdf_huhehaote_greening",
+      "type": "factoid",
+      "answerable": true,
+      "question": "服务期限到什么时候结束？",
+      "reference_answer": "合同签订之日起至 2025-11-10",
+      "gold_clause_ids": [
+        "pdf_huhehaote_greening_c03_2"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "S03",
+      "contract_id": "pdf_huhehaote_greening",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同价款小写是多少？",
+      "reference_answer": "226400 元",
+      "gold_clause_ids": [
+        "pdf_huhehaote_greening_c03_3"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "S04",
+      "contract_id": "pdf_huhehaote_greening",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "乙方的收款开户银行和账号是什么？",
+      "reference_answer": "开户银行中国工商银行嘉林小区支行，账号 0602003409200004290",
+      "gold_clause_ids": [
+        "pdf_huhehaote_greening_c03_3"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "S05",
+      "contract_id": "pdf_huhehaote_greening",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方变更收款银行账户应提前多少日书面通知甲方？",
+      "reference_answer": "付款日前 30 日内书面通知",
+      "gold_clause_ids": [
+        "pdf_huhehaote_greening_c03_3"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "S06",
+      "contract_id": "pdf_huhehaote_greening",
+      "type": "factoid",
+      "answerable": true,
+      "question": "验收不合格后乙方应在多少个工作日内整改并重新申请验收？",
+      "reference_answer": "5 个工作日内整改并重新申请验收",
+      "gold_clause_ids": [
+        "pdf_huhehaote_greening_c04"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "S07",
+      "contract_id": "pdf_huhehaote_greening",
+      "type": "factoid",
+      "answerable": true,
+      "question": "再次验收不合格的违约金比例是多少？",
+      "reference_answer": "合同总价款的 20%",
+      "gold_clause_ids": [
+        "pdf_huhehaote_greening_c04"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "S08",
+      "contract_id": "pdf_huhehaote_greening",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "乙方服务时最少配备几名管理人员，可提供多少名工人同时作业？",
+      "reference_answer": "管理人员 1 人，工人 10 名",
+      "gold_clause_ids": [
+        "pdf_huhehaote_greening_c05_2_3"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "S09",
+      "contract_id": "pdf_huhehaote_greening",
+      "type": "factoid",
+      "answerable": true,
+      "question": "人员雇主责任险的保额不低于多少？",
+      "reference_answer": "不低于 60 万元保额的雇主责任险",
+      "gold_clause_ids": [
+        "pdf_huhehaote_greening_c05_2_6"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "S10",
+      "contract_id": "pdf_huhehaote_greening",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方需提供多少辆水车？",
+      "reference_answer": "水车 4 辆",
+      "gold_clause_ids": [
+        "pdf_huhehaote_greening_c05_2_3"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "S11",
+      "contract_id": "pdf_huhehaote_greening",
+      "type": "factoid",
+      "answerable": true,
+      "question": "履约保证金金额是多少？",
+      "reference_answer": "0 元",
+      "gold_clause_ids": [
+        "pdf_huhehaote_greening_c09"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "S12",
+      "contract_id": "pdf_huhehaote_greening",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方未按甲方要求提供服务，每逾期一天按合同总价款的百分之多少支付违约金？",
+      "reference_answer": "合同总价款的 0.5%",
+      "gold_clause_ids": [
+        "pdf_huhehaote_greening_c11_1"
+      ],
+      "gold_pages": [
+        7
+      ]
+    },
+    {
+      "id": "S13",
+      "contract_id": "pdf_huhehaote_greening",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方擅自将合同约定的服务分包或转包给他人，需支付合同总价款百分之多少的违约金？",
+      "reference_answer": "合同总价款的 20%",
+      "gold_clause_ids": [
+        "pdf_huhehaote_greening_c11_1"
+      ],
+      "gold_pages": [
+        7
+      ]
+    },
+    {
+      "id": "S14",
+      "contract_id": "pdf_huhehaote_greening",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方未按时足额发放农民工工资，每逾期一天按未发放工资总额的百分之多少支付违约金？",
+      "reference_answer": "未发放工资总额的 1%",
+      "gold_clause_ids": [
+        "pdf_huhehaote_greening_c11_1"
+      ],
+      "gold_pages": [
+        7
+      ]
+    },
+    {
+      "id": "S15",
+      "contract_id": "pdf_huhehaote_greening",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方因自身原因导致服务中断或无法继续提供服务，违约金比例是多少？",
+      "reference_answer": "合同总价款的 30%",
+      "gold_clause_ids": [
+        "pdf_huhehaote_greening_c11_1"
+      ],
+      "gold_pages": [
+        7
+      ]
+    },
+    {
+      "id": "S16",
+      "contract_id": "pdf_huhehaote_greening",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同一式几份，甲乙双方各执几份？",
+      "reference_answer": "一式肆份，甲方叁份，乙方壹份",
+      "gold_clause_ids": [
+        "pdf_huhehaote_greening_c15"
+      ],
+      "gold_pages": [
+        10
+      ]
+    },
+    {
+      "id": "S17",
+      "contract_id": "pdf_huhehaote_greening",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同从什么时候生效？",
+      "reference_answer": "双方法定代表人（负责人）或其授权代表签署并加盖双方公章或合同专用章之日起生效",
+      "gold_clause_ids": [
+        "pdf_huhehaote_greening_c15"
+      ],
+      "gold_pages": [
+        10
+      ]
+    },
+    {
+      "id": "S18",
+      "contract_id": "pdf_huhehaote_greening",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同纠纷申诉不成时向哪个法院起诉？",
+      "reference_answer": "甲方所在地人民法院",
+      "gold_clause_ids": [
+        "pdf_huhehaote_greening_c13"
+      ],
+      "gold_pages": [
+        9
+      ]
+    },
+    {
+      "id": "S19",
+      "contract_id": "pdf_huhehaote_greening",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了苗木成活率的要求？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "S20",
+      "contract_id": "pdf_huhehaote_greening",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了服务人员的体检要求？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "S21",
+      "contract_id": "pdf_huhehaote_greening",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了冬季除雪服务？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "S22",
+      "contract_id": "pdf_huhehaote_greening",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了乙方需缴纳安全生产风险抵押金？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "L01",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "租赁房屋的具体位置以什么为准？",
+      "reference_answer": "以甲方提供的项目投标（响应）文件记载为准",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c01"
+      ],
+      "gold_pages": [
+        1
+      ]
+    },
+    {
+      "id": "L02",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "签订本合同前，该房屋是否已设定抵押？",
+      "reference_answer": "已设定抵押",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c01"
+      ],
+      "gold_pages": [
+        1
+      ]
+    },
+    {
+      "id": "L03",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方转让该房屋应提前多久书面通知乙方？",
+      "reference_answer": "提前贰个月书面通知乙方",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c01"
+      ],
+      "gold_pages": [
+        1
+      ]
+    },
+    {
+      "id": "L04",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "租赁期内甲方转让房屋时，乙方在同等条件下享有什么权利？",
+      "reference_answer": "乙方在同等条件下享有优先购买权",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c01"
+      ],
+      "gold_pages": [
+        1
+      ]
+    },
+    {
+      "id": "L05",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "该房屋的租赁期为自什么时候起至什么时候止？",
+      "reference_answer": "起始日期 2024 年 10 月 1 日，届满日期 2025 年 9 月 30 日",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c02"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "L06",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "该房屋的租赁期限共几年？",
+      "reference_answer": "共 1 年",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c02"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "L07",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "该房屋仅用作什么用途？",
+      "reference_answer": "仅用作办公使用",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c02"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "L08",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方逾期多少日未交付房屋，乙方有权单方面解除合同？",
+      "reference_answer": "甲方逾期 15 日仍未交付房屋的，乙方有权单方面解除合同",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c02"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "L09",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方需要续租时应在什么时候提出书面要求？",
+      "reference_answer": "应于租赁期届满前 1 个月向甲方提出续租的书面要求",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c02"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "L10",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "未经甲方同意，乙方能否转租该房屋？",
+      "reference_answer": "未经甲方同意，乙方不得擅自转租该房屋",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c02"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "L11",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "本合同项下的合同价格（租金总额）是多少元？",
+      "reference_answer": "合同价格为 4215494 元",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c03"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "L12",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "本合同项下租金的付款周期是怎么约定的？",
+      "reference_answer": "采用分期付款方式，每季度首月 10 日前支付一次",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c03"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "L13",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方收款银行账户变更时，应在几个工作日内书面告知乙方？",
+      "reference_answer": "应当自变更之日起 2 个工作日内书面告知乙方",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c03"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "L14",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "租金是否包含增值税，由哪一方承担？",
+      "reference_answer": "租金均含增值税税费，相关增值税税费由甲方承担",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c03"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "L15",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方应向乙方开具什么类型的增值税发票？",
+      "reference_answer": "增值税普通发票",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c03"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "L16",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方应在收到相关通知书后多少日内支付房屋内部费用？",
+      "reference_answer": "乙方应按本合同约定或收到相关通知书后 30 日内支付上述费用",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c04"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "L17",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "该房屋涉及的能源费包含哪些费用？",
+      "reference_answer": "含公共区域水费、照明电费、现有电梯维保费、空调供冷、供热费",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c04"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "L18",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "设备设施发生故障后，甲方应在几个工作日内派人修复？",
+      "reference_answer": "接到乙方通知后应于 1 个工作日内派人修复",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c05"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "L19",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方与甲方其他租户因相邻权产生纠纷时，甲方有什么义务？",
+      "reference_answer": "甲方有义务协助进行沟通协调，并帮助乙方解决争议",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c05"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "L20",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方超过几个工作日未验收房屋，视为已完成验收认可程序？",
+      "reference_answer": "甲方超过 5 个工作日未予以验收或未提出异议的，视为已完成验收认可",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c06"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "L21",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "租赁期满后，乙方应在多少天内完成注册地址等注销或过户手续？",
+      "reference_answer": "需在租赁期满或提前终止后的 15 天内完成注销或过户手续",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c06"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "L22",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "任何一方擅自解除或提前终止合同，应向守约方赔偿多少？",
+      "reference_answer": "赔偿相当于违约行为发生时 1 个月租金的违约金",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c07_7_1"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "L23",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "因房屋被征收等原因终止合同时，乙方应在收到终止通知后多久搬离？",
+      "reference_answer": "乙方应自收到甲方发出的合同终止通知之日起 2 个月内无条件搬离",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c07_7_2"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "L24",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方未提前 2 个月书面通知的，应按月租金的几倍支付违约金？",
+      "reference_answer": "甲方应当向乙方按照本合同月租金的贰倍承担违约金",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c07_7_2"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "L25",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方逾期交付房屋时，每日违约金是当日租金的百分之几？",
+      "reference_answer": "按当日租金的 10% 向乙方支付违约金",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c07_7_3"
+      ],
+      "gold_pages": [
+        5
+      ]
+    },
+    {
+      "id": "L26",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方逾期返还房屋时，每日违约金比例是多少？",
+      "reference_answer": "按约定返还日的日租金的 10% 支付逾期返还违约金",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c07_7_8"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "L27",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方逾期支付款项的违约金按什么比例计算？",
+      "reference_answer": "按逾期支付金额的万分之五支付违约金",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c07_7_9"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "L28",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方逾期付款超过多少天，甲方有权解除合同？",
+      "reference_answer": "逾期超过 60 天的，甲方有权解除合同",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c07_7_9"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "L29",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "一方采用不正当手段行贿谋取不正当利益的，另一方有权怎么做？",
+      "reference_answer": "有权根据行贿具体情节和造成的后果追究相对方相关合同总价款的违约金",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c08"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "L30",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同争议协商不成时向哪里提起诉讼？",
+      "reference_answer": "向该房屋所在地有管辖权的人民法院提起诉讼",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c09_9_1"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "L31",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "本合同从什么时候生效？",
+      "reference_answer": "本合同经甲、乙双方加盖公章后生效",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c09_9_1"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "L32",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "本合同一式几份，甲乙双方各执几份？",
+      "reference_answer": "一式肆份，甲乙双方各执贰份",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c09_9_1"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "L33",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "通知无法确定送达时间时，自发出几日后视为有效送达？",
+      "reference_answer": "自通知及文件等发出 3 日后产生有效送达的法律后果",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c09_9_5"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "L34",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "不可抗力事件发生后，受影响方应在几个工作日内书面通知另一方？",
+      "reference_answer": "应在发生该不可抗力事件之日起三个工作日内书面通知另一方",
+      "gold_clause_ids": [
+        "pdf_shanghai_lease_c09_9_6"
+      ],
+      "gold_pages": [
+        7
+      ]
+    },
+    {
+      "id": "L35",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了房屋租赁押金的具体金额？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "L36",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了停车位的数量？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "L37",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了物业服务人员的体检要求？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "L38",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了乙方员工的社保缴纳？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "L39",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了空调设备的品牌？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "L40",
+      "contract_id": "pdf_shanghai_lease",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了租赁期满后的续租次数上限？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "FG01",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "factoid",
+      "answerable": true,
+      "question": "采购项目名称是什么？",
+      "reference_answer": "福建省政府采购框架协议直接选定项目",
+      "gold_clause_ids": [
+        "pdf_fujian_frame_goods_c01_p2"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "FG02",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "factoid",
+      "answerable": true,
+      "question": "采购计划编号是什么？",
+      "reference_answer": "CGXM-2025-350925-00471[2025]00346",
+      "gold_clause_ids": [
+        "pdf_fujian_frame_goods_c01_p2"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "FG03",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "采购的货物品牌、规格型号和数量分别是什么？",
+      "reference_answer": "品牌乐活天章，规格型号 A4 70g，数量 1,000",
+      "gold_clause_ids": [
+        "pdf_fujian_frame_goods_c01_p3"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "FG04",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "合同金额的小写和大写分别是多少？",
+      "reference_answer": "小写 23800.00 元，大写贰万叁仟捌佰元整",
+      "gold_clause_ids": [
+        "pdf_fujian_frame_goods_c02"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "FG05",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同定价方式是什么？",
+      "reference_answer": "固定总价",
+      "gold_clause_ids": [
+        "pdf_fujian_frame_goods_c02"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "FG06",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "factoid",
+      "answerable": true,
+      "question": "验收主体是谁？",
+      "reference_answer": "周宁县医院",
+      "gold_clause_ids": [
+        "pdf_fujian_frame_goods_c04"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "FG07",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "factoid",
+      "answerable": true,
+      "question": "履约验收时间是什么时候？",
+      "reference_answer": "2025年11月13日",
+      "gold_clause_ids": [
+        "pdf_fujian_frame_goods_c04"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "FG08",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "factoid",
+      "answerable": true,
+      "question": "履约验收标准是什么？",
+      "reference_answer": "将货物送达交货地点并安装调试合格",
+      "gold_clause_ids": [
+        "pdf_fujian_frame_goods_c04"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "FG09",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同文件之间发生抵触时，解释顺序排在第一位的是什么？",
+      "reference_answer": "政府采购合同协议书及其变更、补充协议",
+      "gold_clause_ids": [
+        "pdf_fujian_frame_goods_c05"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "FG10",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同一式几份，甲乙双方各执几份？",
+      "reference_answer": "一式 2 份，甲方执 1 份，乙方执 1 份",
+      "gold_clause_ids": [
+        "pdf_fujian_frame_goods_c07"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "FG11",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "合同订立时间和订立地点分别是什么？",
+      "reference_answer": "2025年11月06日，线上",
+      "gold_clause_ids": [
+        "pdf_fujian_frame_goods_c07"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "FG12",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方（供应商）单位名称是什么？",
+      "reference_answer": "宁德市睿威信息科技有限公司",
+      "gold_clause_ids": [
+        "pdf_fujian_frame_goods_c07"
+      ],
+      "gold_pages": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "FG13",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "甲方联系人和联系电话是什么？",
+      "reference_answer": "范明星，0593-2153588",
+      "gold_clause_ids": [
+        "pdf_fujian_frame_goods_c07"
+      ],
+      "gold_pages": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "FG14",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "甲方的通信地址和邮政编码是什么？",
+      "reference_answer": "福建省宁德市周宁县狮城镇东街96号周宁县医院信息科，355400",
+      "gold_clause_ids": [
+        "pdf_fujian_frame_goods_c07"
+      ],
+      "gold_pages": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "FG15",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "乙方的开户银行和银行账号是什么？",
+      "reference_answer": "兴业银行宁德分行，137010100100503197",
+      "gold_clause_ids": [
+        "pdf_fujian_frame_goods_c07"
+      ],
+      "gold_pages": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "FG16",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方统一社会信用代码是多少？",
+      "reference_answer": "12352230490632333M",
+      "gold_clause_ids": [
+        "pdf_fujian_frame_goods_c07"
+      ],
+      "gold_pages": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "FG17",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方收到发票后多长时间内付款？",
+      "reference_answer": "10个工作日内",
+      "gold_clause_ids": [
+        "pdf_fujian_frame_goods_c20"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "FG18",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同履行中追加采购的比例上限是多少？",
+      "reference_answer": "合同价款的10%",
+      "gold_clause_ids": [
+        "pdf_fujian_frame_goods_c26"
+      ],
+      "gold_pages": [
+        7
+      ]
+    },
+    {
+      "id": "FG19",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "争议约定的是第几种解决方式，具体仲裁机构和法院分别是什么？",
+      "reference_answer": "第11种方式：向宁德市蕉城区仲裁委员会申请仲裁，或向蕉城区人民法院起诉",
+      "gold_clause_ids": [
+        "pdf_fujian_frame_goods_c36_19_2"
+      ],
+      "gold_pages": [
+        9
+      ]
+    },
+    {
+      "id": "FG20",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "factoid",
+      "answerable": true,
+      "question": "专用条款对质量保证期是怎么约定的？",
+      "reference_answer": "不涉及",
+      "gold_clause_ids": [
+        "pdf_fujian_frame_goods_c36_8_2_1"
+      ],
+      "gold_pages": [
+        9
+      ]
+    },
+    {
+      "id": "FG21",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "factoid",
+      "answerable": true,
+      "question": "迟延交货赔偿费在专用条款中如何约定？",
+      "reference_answer": "不涉及",
+      "gold_clause_ids": [
+        "pdf_fujian_frame_goods_c36_15_2_2"
+      ],
+      "gold_pages": [
+        9
+      ]
+    },
+    {
+      "id": "FG22",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "factoid",
+      "answerable": true,
+      "question": "逾期付款利息在专用条款中如何约定？",
+      "reference_answer": "不涉及",
+      "gold_clause_ids": [
+        "pdf_fujian_frame_goods_c36_15_3"
+      ],
+      "gold_pages": [
+        9
+      ]
+    },
+    {
+      "id": "FG23",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "包装和运输的特殊要求分别是什么？",
+      "reference_answer": "包装特殊要求和运输特殊要求均约定为不涉及",
+      "gold_clause_ids": [
+        "pdf_fujian_frame_goods_c36_7_1",
+        "pdf_fujian_frame_goods_c36_7_2"
+      ],
+      "gold_pages": [
+        9
+      ]
+    },
+    {
+      "id": "FG24",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "遇到不可抗力时，受影响一方应当履行哪些义务？",
+      "reference_answer": "及时书面告知对方，并提交不能履行或延期履行的详细报告及证明不可抗力发生和持续时间的证据",
+      "gold_clause_ids": [
+        "pdf_fujian_frame_goods_c31"
+      ],
+      "gold_pages": [
+        8
+      ]
+    },
+    {
+      "id": "FG25",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "factoid",
+      "answerable": true,
+      "question": "保密义务是否受合同有效期限制？",
+      "reference_answer": "不受合同有效期限制，直至该信息成为公开信息",
+      "gold_clause_ids": [
+        "pdf_fujian_frame_goods_c19"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "FG26",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "履约保证金可以用哪些形式提交？",
+      "reference_answer": "支票、汇票、本票或者金融机构、担保机构出具的保函等非现金形式",
+      "gold_clause_ids": [
+        "pdf_fujian_frame_goods_c21"
+      ],
+      "gold_pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "FG27",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了仲裁员的产生方式？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "FG28",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了中小企业价格扣除比例？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "FG29",
+      "contract_id": "pdf_fujian_frame_goods",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了乙方服务人员的社保缴纳基数？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "FR01",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同总金额是多少？",
+      "reference_answer": "¥ 1,850,000.00",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c02"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "FR02",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "采购品目编码和品目名称分别是什么？",
+      "reference_answer": "品目编码 C21040000，品目名称物业管理服务",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c02"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "FR03",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "项目名称是什么？",
+      "reference_answer": "人大机关物业管理服务项目",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c04"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "FR04",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "服务地点在哪里？",
+      "reference_answer": "福建省福州市古田路40号",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c04"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "FR05",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "合同约定的服务起止时间是什么？",
+      "reference_answer": "2025年9月25日至2026年9月24日",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c04",
+        "pdf_fuzhou_renda_property_c11"
+      ],
+      "gold_pages": [
+        2,
+        5
+      ]
+    },
+    {
+      "id": "FR06",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "合同的价格形式是什么，年服务费用是多少？",
+      "reference_answer": "固定总价，年服务费用 1850000 元",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c03"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "FR07",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "服务费用如何结算和支付？",
+      "reference_answer": "按月结算，当月服务费用次月支付",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c03",
+        "pdf_fuzhou_renda_property_c09"
+      ],
+      "gold_pages": [
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "FR08",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "物业服务内容包括哪些？",
+      "reference_answer": "办公楼、食堂共用部位和共用设施设备的使用管理和维护，公共区域保洁，公共秩序维护，安全防范措施，车辆停放秩序管理，物业档案资料管理，报刊发放，办公设备搬运，大院及办公楼节假日布置，行政处交办的其他日常工作",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c05_5_2"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "FR09",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "第1期支付金额是多少？",
+      "reference_answer": "154,105.00 元",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c09"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "FR10",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "第12期支付金额是多少？",
+      "reference_answer": "154,845.00 元",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c09"
+      ],
+      "gold_pages": [
+        5
+      ]
+    },
+    {
+      "id": "FR11",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "第1期支付金额占合同总金额的比例是多少？",
+      "reference_answer": "8.33%",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c09"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "FR12",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "第12期的计划支付日期是什么时候？",
+      "reference_answer": "2026-09-30",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c09"
+      ],
+      "gold_pages": [
+        5
+      ]
+    },
+    {
+      "id": "FR13",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "履约保证金金额是多少？",
+      "reference_answer": "合同约定履约保证金为无",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c10"
+      ],
+      "gold_pages": [
+        5
+      ]
+    },
+    {
+      "id": "FR14",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "甲方联系人和联系电话是什么？",
+      "reference_answer": "连蔡煜，83333198",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c07"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "FR15",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "乙方联系人和联系电话是什么？",
+      "reference_answer": "陆万超，18050383875",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c08"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "FR16",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方逾期履行服务的违约金比例是多少？",
+      "reference_answer": "按逾期交付总额每日0.3%",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c13"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "FR17",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方无正当理由逾期多少天视为不按合同约定履约？",
+      "reference_answer": "超过约定日期7日",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c13"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "FR18",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "双方约定争议按第几种方式解决？",
+      "reference_answer": "按第1种方式，提交仲裁委员会仲裁",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c15"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "FR19",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同正本一式几份，甲乙双方各执几份？",
+      "reference_answer": "一式陆份，甲方、乙方各执叁份",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c17"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "FR20",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同从什么时候生效？",
+      "reference_answer": "合同经双方法定代表人或委托代理人签字并加盖单位公章后生效",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c17"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "FR21",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "采购人（甲方）的名称是什么？",
+      "reference_answer": "福州市人民代表大会常务委员会办公厅",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c19"
+      ],
+      "gold_pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "FR22",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "供应商（乙方）的名称是什么？",
+      "reference_answer": "福州市城市智慧物业有限公司",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c09",
+        "pdf_fuzhou_renda_property_c19"
+      ],
+      "gold_pages": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "FR23",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方法定代表人是谁？",
+      "reference_answer": "兰超",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c19"
+      ],
+      "gold_pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "FR24",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方法定代表人是谁？",
+      "reference_answer": "林为民",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c19"
+      ],
+      "gold_pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "FR25",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "乙方的开户银行和银行账号是什么？",
+      "reference_answer": "中国建设银行股份有限公司福州广达支行，3500 1870 0070 5001 2459",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c19"
+      ],
+      "gold_pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "FR26",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方的纳税人识别号是多少？",
+      "reference_answer": "113501000036035604",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c19"
+      ],
+      "gold_pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "FR27",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方应当在什么日期之前提供服务所需的全部资料？",
+      "reference_answer": "2025年09月25日之前",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c07"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "FR28",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同附件是什么？",
+      "reference_answer": "物业服务内容及标准",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c18"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "FR29",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "哪些情况下乙方不承担责任？",
+      "reference_answer": "因不可抗力导致物业服务中断的；已履行合同义务但因物业本身固有瑕疵造成损失的；维修养护共用部位、共用设施设备且事先告知后停水停电造成损失的；非乙方责任的共用设施设备运行障碍造成损失的；非乙方责任需要维修但相关方不配合造成损失的",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c16"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "FR30",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "服务工作量的计量方式是什么？",
+      "reference_answer": "按年计量",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c05_5_2"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "FR31",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "服务人员如何配置？",
+      "reference_answer": "按照国家有关规定和招标文件要求配置服务人员",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c05_5_3"
+      ],
+      "gold_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "FR32",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "保密条款是怎么约定的？",
+      "reference_answer": "甲乙双方对在采购和合同履行过程中所获悉的属于保密的内容均负有保密义务",
+      "gold_clause_ids": [
+        "pdf_fuzhou_renda_property_c12"
+      ],
+      "gold_pages": [
+        5
+      ]
+    },
+    {
+      "id": "FR33",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了物业服务人员的最低工资标准？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "FR34",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了乙方的违约责任上限？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "FR35",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了绿化养护的植物清单？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "FR36",
+      "contract_id": "pdf_fuzhou_renda_property",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了甲方向乙方提供的办公用房面积？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "XH01",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同总金额是多少？",
+      "reference_answer": "¥ 1,901,160.00",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c02"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "XH02",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同期限是从什么时候到什么时候？",
+      "reference_answer": "2025年11月1日至2026年10月31日",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c11"
+      ],
+      "gold_pages": [
+        5
+      ]
+    },
+    {
+      "id": "XH03",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "服务期满后能否续签，需要满足什么条件？",
+      "reference_answer": "服务期满后成交供应商达到考核要求、预算资金有保障且价格不提高的前提下，可以再续签一年",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c02"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "XH04",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "禾山街道办公大楼的地址在哪里？",
+      "reference_answer": "厦门市湖里区枋湖北二路889号",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c04"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "XH05",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "禾山街道办公大楼的建筑面积和层数是多少？",
+      "reference_answer": "建筑面积24045平方米，大楼层高10层（含地下一层）",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c04"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "XH06",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "禾山城管执法中队的地址、建筑面积和层数分别是什么？",
+      "reference_answer": "厦门-湖里区围里公寓6号楼（县后东一里21号），建筑面积1800平方米，办公楼层高3层",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c04"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "XH07",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "服务地点在哪里？",
+      "reference_answer": "厦门市湖里区禾山街道",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c04"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "XH08",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "物业服务内容包括哪些？",
+      "reference_answer": "实现房屋建筑物安全使用，维护和管理公共秩序、交通和车辆停放秩序，保洁服务，绿化服务，会务服务，日常工程维修等",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c05_5_2"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "XH09",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "物业服务人员配置合计多少人？",
+      "reference_answer": "合计 33 人",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c05_5_3"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "XH10",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "其中须派多少名保洁人员到禾山城管执法中队？",
+      "reference_answer": "2 名",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c05_5_3"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "XH11",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "工程机电人员需要持有什么证书？",
+      "reference_answer": "高压电工作业证书",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c05_5_3"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "XH12",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "物业主任的年龄和从业经验要求是什么？",
+      "reference_answer": "男性不超过55周岁（女性不超过50周岁），有10年以上类似项目管理经验",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c05_5_3"
+      ],
+      "gold_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "XH13",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "投标报价（包干价）包含哪些费用？",
+      "reference_answer": "员工工资、行政办公费用、员工五险一金、福利费、加班费、设备折旧费、垃圾清运费、卫生防疫及四害消杀费、保洁费、人员培训费、税收、企业提取的管理费、代理服务费用等",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c03"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "XH14",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "每季度支付金额是多少？",
+      "reference_answer": "475,290.00 元",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c09"
+      ],
+      "gold_pages": [
+        5
+      ]
+    },
+    {
+      "id": "XH15",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "最后一次付款的计划支付日期是什么时候？",
+      "reference_answer": "2026-10-31",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c09"
+      ],
+      "gold_pages": [
+        5
+      ]
+    },
+    {
+      "id": "XH16",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方收到发票后多长时间内完成支付？",
+      "reference_answer": "7个工作日内",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c09"
+      ],
+      "gold_pages": [
+        5
+      ]
+    },
+    {
+      "id": "XH17",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "履约保证金金额是多少？",
+      "reference_answer": "合同约定履约保证金为无",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c10"
+      ],
+      "gold_pages": [
+        5
+      ]
+    },
+    {
+      "id": "XH18",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "甲方联系人和联系电话是什么？",
+      "reference_answer": "刘文来，13950158905",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c07"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "XH19",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "乙方联系人和联系电话是什么？",
+      "reference_answer": "鲍文秀，13400628393",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c08"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "XH20",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方应当在什么日期之前提供服务所需的全部资料？",
+      "reference_answer": "2025年10月31日之前",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c07"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "XH21",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方逾期履行服务的违约金比例是多少？",
+      "reference_answer": "按逾期交付总额每日1‰",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c13"
+      ],
+      "gold_pages": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "XH22",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方无正当理由逾期多少天视为不按合同约定履约？",
+      "reference_answer": "逾期超过约定日期15日",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c13"
+      ],
+      "gold_pages": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "XH23",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方不按合同约定履约时应支付多少违约金？",
+      "reference_answer": "按合同总额的30%",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c13"
+      ],
+      "gold_pages": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "XH24",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方无正当理由拒绝乙方提供合格服务的，应支付多少违约金？",
+      "reference_answer": "按所拒收合同总价1‰",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c13"
+      ],
+      "gold_pages": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "XH25",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "双方约定争议按第几种方式解决？",
+      "reference_answer": "按第2种方式，向人民法院提起诉讼",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c15"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "XH26",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同正本一式几份，甲乙双方各执几份？",
+      "reference_answer": "一式肆份，甲方、乙方各执贰份",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c17"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "XH27",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "采购人（甲方）的名称是什么？",
+      "reference_answer": "厦门市湖里区人民政府禾山街道办事处",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c19"
+      ],
+      "gold_pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "XH28",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "供应商（乙方）的名称是什么？",
+      "reference_answer": "厦门住总物业管理有限公司",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c09",
+        "pdf_xiamen_heshan_property_c19"
+      ],
+      "gold_pages": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "XH29",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方法定代表人是谁？",
+      "reference_answer": "庄伟",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c19"
+      ],
+      "gold_pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "XH30",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方法定代表人是谁？",
+      "reference_answer": "叶成林",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c19"
+      ],
+      "gold_pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "XH31",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "乙方的开户银行和银行账号是什么？",
+      "reference_answer": "兴业银行莲前支行，129400101400000838",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c19"
+      ],
+      "gold_pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "XH32",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方的纳税人识别号是多少？",
+      "reference_answer": "11350206004137178G",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c19"
+      ],
+      "gold_pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "XH33",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同签订地点在哪里？",
+      "reference_answer": "福建省厦门市",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c19"
+      ],
+      "gold_pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "XH34",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同附件是怎么约定的？",
+      "reference_answer": "约定为无",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c18"
+      ],
+      "gold_pages": [
+        6
+      ]
+    },
+    {
+      "id": "XH35",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "factoid",
+      "answerable": true,
+      "question": "保密条款是怎么约定的？",
+      "reference_answer": "双方对在采购和合同履行过程中所获悉的属于保密的内容均负有保密义务",
+      "gold_clause_ids": [
+        "pdf_xiamen_heshan_property_c12"
+      ],
+      "gold_pages": [
+        5
+      ]
+    },
+    {
+      "id": "XH36",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了物业服务单价（每平方米多少钱）？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "XH37",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了满意度测评机构？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "XH38",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了停车位数量？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "XH39",
+      "contract_id": "pdf_xiamen_heshan_property",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了服务人员的社保缴纳基数？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "XS01",
+      "contract_id": "pdf_xiamen_ship_platform",
+      "type": "factoid",
+      "answerable": true,
+      "question": "采购项目名称是什么？",
+      "reference_answer": "元海洋数据与AI融合创新应用实验室建设项目",
+      "gold_clause_ids": [
+        "pdf_xiamen_ship_platform_c01"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "XS02",
+      "contract_id": "pdf_xiamen_ship_platform",
+      "type": "factoid",
+      "answerable": true,
+      "question": "采购项目编号是什么？",
+      "reference_answer": "[350201]FX[GK]2025021",
+      "gold_clause_ids": [
+        "pdf_xiamen_ship_platform_c01"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "XS03",
+      "contract_id": "pdf_xiamen_ship_platform",
+      "type": "factoid",
+      "answerable": true,
+      "question": "采购计划编号是什么？",
+      "reference_answer": "CGXM-2025-350201-00349[2025]00539",
+      "gold_clause_ids": [
+        "pdf_xiamen_ship_platform_c01"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "XS04",
+      "contract_id": "pdf_xiamen_ship_platform",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "合同金额的小写和大写分别是多少？",
+      "reference_answer": "小写 4,719,888.00 元，大写 肆佰柒拾壹万玖仟捌佰捌拾捌元整",
+      "gold_clause_ids": [
+        "pdf_xiamen_ship_platform_c02"
+      ],
+      "gold_pages": [
+        7
+      ]
+    },
+    {
+      "id": "XS05",
+      "contract_id": "pdf_xiamen_ship_platform",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同定价方式是什么？",
+      "reference_answer": "固定总价",
+      "gold_clause_ids": [
+        "pdf_xiamen_ship_platform_c02"
+      ],
+      "gold_pages": [
+        7
+      ]
+    },
+    {
+      "id": "XS06",
+      "contract_id": "pdf_xiamen_ship_platform",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "合同履行的起始日期和完成日期分别是什么？",
+      "reference_answer": "起始日期 2025年08月18日，完成日期 2028年08月17日",
+      "gold_clause_ids": [
+        "pdf_xiamen_ship_platform_c03"
+      ],
+      "gold_pages": [
+        8
+      ]
+    },
+    {
+      "id": "XS07",
+      "contract_id": "pdf_xiamen_ship_platform",
+      "type": "factoid",
+      "answerable": true,
+      "question": "履约地点在哪里？",
+      "reference_answer": "集美",
+      "gold_clause_ids": [
+        "pdf_xiamen_ship_platform_c03"
+      ],
+      "gold_pages": [
+        8
+      ]
+    },
+    {
+      "id": "XS08",
+      "contract_id": "pdf_xiamen_ship_platform",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "履约保证金的金额、形式和担保期限分别是什么？",
+      "reference_answer": "金额 141,596.64 元，形式为银行转账，担保期限 3 年，自项目整体验收合格之日起算",
+      "gold_clause_ids": [
+        "pdf_xiamen_ship_platform_c03"
+      ],
+      "gold_pages": [
+        8
+      ]
+    },
+    {
+      "id": "XS09",
+      "contract_id": "pdf_xiamen_ship_platform",
+      "type": "factoid",
+      "answerable": true,
+      "question": "验收主体是谁？",
+      "reference_answer": "厦门理工学院",
+      "gold_clause_ids": [
+        "pdf_xiamen_ship_platform_c04"
+      ],
+      "gold_pages": [
+        8
+      ]
+    },
+    {
+      "id": "XS10",
+      "contract_id": "pdf_xiamen_ship_platform",
+      "type": "factoid",
+      "answerable": true,
+      "question": "供应商提出验收申请后多久组织验收？",
+      "reference_answer": "7日内组织验收",
+      "gold_clause_ids": [
+        "pdf_xiamen_ship_platform_c04"
+      ],
+      "gold_pages": [
+        8
+      ]
+    },
+    {
+      "id": "XS11",
+      "contract_id": "pdf_xiamen_ship_platform",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同从什么时候生效？",
+      "reference_answer": "自签字盖章之日起生效",
+      "gold_clause_ids": [
+        "pdf_xiamen_ship_platform_c06"
+      ],
+      "gold_pages": [
+        9
+      ]
+    },
+    {
+      "id": "XS12",
+      "contract_id": "pdf_xiamen_ship_platform",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同一式几份，甲乙双方各执几份？",
+      "reference_answer": "一式肆份，甲方执贰份，乙方执 2 份",
+      "gold_clause_ids": [
+        "pdf_xiamen_ship_platform_c07"
+      ],
+      "gold_pages": [
+        9
+      ]
+    },
+    {
+      "id": "XS13",
+      "contract_id": "pdf_xiamen_ship_platform",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "甲方联系人和联系电话是什么？",
+      "reference_answer": "王驰明，13696956139",
+      "gold_clause_ids": [
+        "pdf_xiamen_ship_platform_c37_4_6"
+      ],
+      "gold_pages": [
+        18
+      ]
+    },
+    {
+      "id": "XS14",
+      "contract_id": "pdf_xiamen_ship_platform",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "乙方联系人和联系电话是什么？",
+      "reference_answer": "王宁富，18850500774",
+      "gold_clause_ids": [
+        "pdf_xiamen_ship_platform_c37_5_4"
+      ],
+      "gold_pages": [
+        18
+      ]
+    },
+    {
+      "id": "XS15",
+      "contract_id": "pdf_xiamen_ship_platform",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "履约保证金可以用哪些形式提交？",
+      "reference_answer": "支票、汇票、本票或者金融机构、担保机构出具的保函等非现金形式",
+      "gold_clause_ids": [
+        "pdf_xiamen_ship_platform_c22"
+      ],
+      "gold_pages": [
+        14
+      ]
+    },
+    {
+      "id": "XS16",
+      "contract_id": "pdf_xiamen_ship_platform",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同履行中追加采购的金额上限是多少？",
+      "reference_answer": "合同价款的10%",
+      "gold_clause_ids": [
+        "pdf_xiamen_ship_platform_c27"
+      ],
+      "gold_pages": [
+        15
+      ]
+    },
+    {
+      "id": "XS17",
+      "contract_id": "pdf_xiamen_ship_platform",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同是否允许转包？",
+      "reference_answer": "乙方不得将合同转包给其他供应商，涉及分包的应按采购文件和投标文件规定进行",
+      "gold_clause_ids": [
+        "pdf_xiamen_ship_platform_c31"
+      ],
+      "gold_pages": [
+        15
+      ]
+    },
+    {
+      "id": "XS18",
+      "contract_id": "pdf_xiamen_ship_platform",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了质量保证金的预留比例？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "XS19",
+      "contract_id": "pdf_xiamen_ship_platform",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了项目经理的姓名？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "XS20",
+      "contract_id": "pdf_xiamen_ship_platform",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了乙方服务人员的社保缴纳基数？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "ZZ01",
+      "contract_id": "pdf_zhangzhou_drain_project",
+      "type": "factoid",
+      "answerable": true,
+      "question": "采购项目名称是什么？",
+      "reference_answer": "漳州三中（龙文校区）东侧地块排水渠迁改项目",
+      "gold_clause_ids": [
+        "pdf_zhangzhou_drain_project_c01_p1"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "ZZ02",
+      "contract_id": "pdf_zhangzhou_drain_project",
+      "type": "factoid",
+      "answerable": true,
+      "question": "采购项目编号是什么？",
+      "reference_answer": "[350603]DXGC[CS]2025001",
+      "gold_clause_ids": [
+        "pdf_zhangzhou_drain_project_c01_p1"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "ZZ03",
+      "contract_id": "pdf_zhangzhou_drain_project",
+      "type": "factoid",
+      "answerable": true,
+      "question": "采购计划编号是什么？",
+      "reference_answer": "CGXM-2025-350603-00227[2025]00183",
+      "gold_clause_ids": [
+        "pdf_zhangzhou_drain_project_c01_p2"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "ZZ04",
+      "contract_id": "pdf_zhangzhou_drain_project",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "采购品目编码和品目名称分别是什么？",
+      "reference_answer": "品目编码 B02990000，品目名称其他构筑物工程施工",
+      "gold_clause_ids": [
+        "pdf_zhangzhou_drain_project_c01_p3"
+      ],
+      "gold_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "ZZ05",
+      "contract_id": "pdf_zhangzhou_drain_project",
+      "type": "factoid",
+      "answerable": true,
+      "question": "施工工期是怎么约定的？",
+      "reference_answer": "自合同签订之日起60日历天内",
+      "gold_clause_ids": [
+        "pdf_zhangzhou_drain_project_c01_p3"
+      ],
+      "gold_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "ZZ06",
+      "contract_id": "pdf_zhangzhou_drain_project",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "项目经理是谁，执业证书信息是什么？",
+      "reference_answer": "项目经理陈金城，执业证书信息闽2352015201582015",
+      "gold_clause_ids": [
+        "pdf_zhangzhou_drain_project_c01_p3"
+      ],
+      "gold_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "ZZ07",
+      "contract_id": "pdf_zhangzhou_drain_project",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "合同金额的小写和大写分别是多少？",
+      "reference_answer": "小写 1,478,000.00 元，大写 壹佰肆拾柒万捌仟元整",
+      "gold_clause_ids": [
+        "pdf_zhangzhou_drain_project_c02"
+      ],
+      "gold_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "ZZ08",
+      "contract_id": "pdf_zhangzhou_drain_project",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同定价方式是什么？",
+      "reference_answer": "固定单价",
+      "gold_clause_ids": [
+        "pdf_zhangzhou_drain_project_c02"
+      ],
+      "gold_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "ZZ09",
+      "contract_id": "pdf_zhangzhou_drain_project",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "第1期支付的金额和比例分别是多少？",
+      "reference_answer": "1,182,400.00 元，占合同总金额的 80.0%",
+      "gold_clause_ids": [
+        "pdf_zhangzhou_drain_project_c02"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "ZZ10",
+      "contract_id": "pdf_zhangzhou_drain_project",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "合同履行的起始日期和完成日期分别是什么？",
+      "reference_answer": "起始日期 2025年09月05日，完成日期 2025年11月04日",
+      "gold_clause_ids": [
+        "pdf_zhangzhou_drain_project_c03"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "ZZ11",
+      "contract_id": "pdf_zhangzhou_drain_project",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "履约保证金的金额和形式分别是什么？",
+      "reference_answer": "金额 73,900.00 元，形式为保函（保险）",
+      "gold_clause_ids": [
+        "pdf_zhangzhou_drain_project_c03"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "ZZ12",
+      "contract_id": "pdf_zhangzhou_drain_project",
+      "type": "factoid",
+      "answerable": true,
+      "question": "验收主体是谁？",
+      "reference_answer": "漳州市龙文区人民政府蓝田街道办事处",
+      "gold_clause_ids": [
+        "pdf_zhangzhou_drain_project_c04"
+      ],
+      "gold_pages": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "ZZ13",
+      "contract_id": "pdf_zhangzhou_drain_project",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同从什么时候生效？",
+      "reference_answer": "合同签字盖章且承包人提交5%履约金后生效",
+      "gold_clause_ids": [
+        "pdf_zhangzhou_drain_project_c06"
+      ],
+      "gold_pages": [
+        5
+      ]
+    },
+    {
+      "id": "ZZ14",
+      "contract_id": "pdf_zhangzhou_drain_project",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同一式几份，甲乙双方各执几份？",
+      "reference_answer": "一式 6 份，甲方执 3 份，乙方执 3 份",
+      "gold_clause_ids": [
+        "pdf_zhangzhou_drain_project_c07"
+      ],
+      "gold_pages": [
+        5
+      ]
+    },
+    {
+      "id": "ZZ15",
+      "contract_id": "pdf_zhangzhou_drain_project",
+      "type": "factoid",
+      "answerable": true,
+      "question": "质量保证期是多久？",
+      "reference_answer": "1年",
+      "gold_clause_ids": [
+        "pdf_zhangzhou_drain_project_c37_8_2_1"
+      ],
+      "gold_pages": [
+        15
+      ]
+    },
+    {
+      "id": "ZZ16",
+      "contract_id": "pdf_zhangzhou_drain_project",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "工程保修金的预留比例和退还条件是什么？",
+      "reference_answer": "剩余结算审核价的3%为工程保修金，保修期一年满无息退还",
+      "gold_clause_ids": [
+        "pdf_zhangzhou_drain_project_c37_12_2"
+      ],
+      "gold_pages": [
+        15
+      ]
+    },
+    {
+      "id": "ZZ17",
+      "contract_id": "pdf_zhangzhou_drain_project",
+      "type": "factoid",
+      "answerable": true,
+      "question": "履约保证金什么时候退还？",
+      "reference_answer": "竣工证书颁发后28天内退还给承包人",
+      "gold_clause_ids": [
+        "pdf_zhangzhou_drain_project_c37_13_3"
+      ],
+      "gold_pages": [
+        16
+      ]
+    },
+    {
+      "id": "ZZ18",
+      "contract_id": "pdf_zhangzhou_drain_project",
+      "type": "factoid",
+      "answerable": true,
+      "question": "成交供应商逾期完成施工的违约金是多少？",
+      "reference_answer": "每逾期一天支付违约金人民币1000元",
+      "gold_clause_ids": [
+        "pdf_zhangzhou_drain_project_c38_9_3"
+      ],
+      "gold_pages": [
+        18
+      ]
+    },
+    {
+      "id": "ZZ19",
+      "contract_id": "pdf_zhangzhou_drain_project",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同对分包和转包是怎么约定的？",
+      "reference_answer": "本合同不得以任何名义和理由进行分包或转包",
+      "gold_clause_ids": [
+        "pdf_zhangzhou_drain_project_c31",
+        "pdf_zhangzhou_drain_project_c38_9_4"
+      ],
+      "gold_pages": [
+        11,
+        18
+      ]
+    },
+    {
+      "id": "ZZ20",
+      "contract_id": "pdf_zhangzhou_drain_project",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了逾期付款利息的计算标准？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "ZZ21",
+      "contract_id": "pdf_zhangzhou_drain_project",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了安全文明施工措施费的金额？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "HA01",
+      "contract_id": "pdf_hui_an_market",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "采购的货物名称、品牌型号和数量分别是什么？",
+      "reference_answer": "多功能一体机，京瓷 ECOSYS M8130cidn，数量 1 台",
+      "gold_clause_ids": [
+        "pdf_hui_an_market_c01"
+      ],
+      "gold_pages": [
+        1
+      ]
+    },
+    {
+      "id": "HA02",
+      "contract_id": "pdf_hui_an_market",
+      "type": "factoid",
+      "answerable": true,
+      "question": "交货地点在哪里？",
+      "reference_answer": "福建省泉州市惠安县黄塘镇黄塘街90号",
+      "gold_clause_ids": [
+        "pdf_hui_an_market_c02"
+      ],
+      "gold_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "HA03",
+      "contract_id": "pdf_hui_an_market",
+      "type": "factoid",
+      "answerable": true,
+      "question": "交货时间是怎么约定的？",
+      "reference_answer": "甲乙双方签订后15个工作日交货，并安装调试完毕",
+      "gold_clause_ids": [
+        "pdf_hui_an_market_c02"
+      ],
+      "gold_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "HA04",
+      "contract_id": "pdf_hui_an_market",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方收到验收申请后多久进行验收？",
+      "reference_answer": "10个工作日内进行验收",
+      "gold_clause_ids": [
+        "pdf_hui_an_market_c04"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "HA05",
+      "contract_id": "pdf_hui_an_market",
+      "type": "factoid",
+      "answerable": true,
+      "question": "验收合格后多久支付货款？",
+      "reference_answer": "验收合格后10个工作日内支付",
+      "gold_clause_ids": [
+        "pdf_hui_an_market_c04"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "HA06",
+      "contract_id": "pdf_hui_an_market",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "乙方的开户银行和银行账号是什么？",
+      "reference_answer": "泉州银行股份有限公司海信支行，0000013930403012",
+      "gold_clause_ids": [
+        "pdf_hui_an_market_c04"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "HA07",
+      "contract_id": "pdf_hui_an_market",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "甲方的法定代表人和联系电话是什么？",
+      "reference_answer": "法定代表人李文强，联系电话13506079994",
+      "gold_clause_ids": [
+        "pdf_hui_an_market_c15"
+      ],
+      "gold_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "HA08",
+      "contract_id": "pdf_hui_an_market",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方的法定代表人是谁？",
+      "reference_answer": "谢秀梅",
+      "gold_clause_ids": [
+        "pdf_hui_an_market_c15"
+      ],
+      "gold_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "HA09",
+      "contract_id": "pdf_hui_an_market",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "合同履约的开始日期和截止日期分别是什么？",
+      "reference_answer": "开始日期 2025-08-18，截止日期 2026-08-17",
+      "gold_clause_ids": [
+        "pdf_hui_an_market_c15"
+      ],
+      "gold_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "HA10",
+      "contract_id": "pdf_hui_an_market",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同从什么时候生效？",
+      "reference_answer": "甲乙双方盖章后正式生效，合同生效时间2025年08月18日",
+      "gold_clause_ids": [
+        "pdf_hui_an_market_c15"
+      ],
+      "gold_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "HA11",
+      "contract_id": "pdf_hui_an_market",
+      "type": "factoid",
+      "answerable": true,
+      "question": "不可抗力发生后多长时间内需要提供证据？",
+      "reference_answer": "取得有关主管机关证明后的15日内",
+      "gold_clause_ids": [
+        "pdf_hui_an_market_c13"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "HA12",
+      "contract_id": "pdf_hui_an_market",
+      "type": "multi_hop",
+      "answerable": true,
+      "question": "争议解决方式是什么？",
+      "reference_answer": "先友好协商；协商不成的，可向（甲方所在地）仲裁委员会申请仲裁，或向有管辖权的人民法院提起诉讼",
+      "gold_clause_ids": [
+        "pdf_hui_an_market_c14"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "HA13",
+      "contract_id": "pdf_hui_an_market",
+      "type": "factoid",
+      "answerable": true,
+      "question": "货物的质保期限是多久？",
+      "reference_answer": "1年",
+      "gold_clause_ids": [
+        "pdf_hui_an_market_c01"
+      ],
+      "gold_pages": [
+        1
+      ]
+    },
+    {
+      "id": "HA14",
+      "contract_id": "pdf_hui_an_market",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了履约保证金？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "HA15",
+      "contract_id": "pdf_hui_an_market",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了逾期交货的违约金比例？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "SC01",
+      "contract_id": "pdf_sichuan_scgov_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同总金额是多少？",
+      "reference_answer": "1,020,000.00 元",
+      "gold_clause_ids": [
+        "pdf_sichuan_scgov_lease_c01"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "SC02",
+      "contract_id": "pdf_sichuan_scgov_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同定价方式是什么？",
+      "reference_answer": "固定总价",
+      "gold_clause_ids": [
+        "pdf_sichuan_scgov_lease_c03"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "SC03",
+      "contract_id": "pdf_sichuan_scgov_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同款分几期支付，支付比例是多少？",
+      "reference_answer": "1 期，租赁期满支付合同总金额的 100.0%",
+      "gold_clause_ids": [
+        "pdf_sichuan_scgov_lease_c03"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "SC04",
+      "contract_id": "pdf_sichuan_scgov_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同款计划什么时候支付？",
+      "reference_answer": "2025-06-30",
+      "gold_clause_ids": [
+        "pdf_sichuan_scgov_lease_c03"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "SC05",
+      "contract_id": "pdf_sichuan_scgov_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同是否收取履约保证金？",
+      "reference_answer": "否",
+      "gold_clause_ids": [
+        "pdf_sichuan_scgov_lease_c04"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "SC06",
+      "contract_id": "pdf_sichuan_scgov_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "验收由谁进行，怎么验收？",
+      "reference_answer": "由甲方相关人员进行现场验收，双方签订验收交付确认文件",
+      "gold_clause_ids": [
+        "pdf_sichuan_scgov_lease_c05"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "SC07",
+      "contract_id": "pdf_sichuan_scgov_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "乙方出租给甲方的房屋位于哪里？",
+      "reference_answer": "成都市锦江区红星路四段98号福苑宾馆1-3楼餐厅厨房",
+      "gold_clause_ids": [
+        "pdf_sichuan_scgov_lease_c07"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "SC08",
+      "contract_id": "pdf_sichuan_scgov_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "出租房屋的面积是多少？",
+      "reference_answer": "1692 平方米",
+      "gold_clause_ids": [
+        "pdf_sichuan_scgov_lease_c07",
+        "pdf_sichuan_scgov_lease_c02_p1"
+      ],
+      "gold_pages": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "SC09",
+      "contract_id": "pdf_sichuan_scgov_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "因乙方原因导致甲方无法全部使用房屋时，乙方应在多少小时内确保甲方可继续使用？",
+      "reference_answer": "24 小时内",
+      "gold_clause_ids": [
+        "pdf_sichuan_scgov_lease_c08"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "SC10",
+      "contract_id": "pdf_sichuan_scgov_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方逾期支付租金的违约金按什么比例计算？",
+      "reference_answer": "按应付而未付租金的万分之三",
+      "gold_clause_ids": [
+        "pdf_sichuan_scgov_lease_c08"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "SC11",
+      "contract_id": "pdf_sichuan_scgov_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方逾期支付租金多久，乙方可以单方面解除合同？",
+      "reference_answer": "逾期届满 15 日",
+      "gold_clause_ids": [
+        "pdf_sichuan_scgov_lease_c08"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "SC12",
+      "contract_id": "pdf_sichuan_scgov_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "不可抗力事件发生后多少天内需要提交证明文件？",
+      "reference_answer": "15 天内",
+      "gold_clause_ids": [
+        "pdf_sichuan_scgov_lease_c09"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "SC13",
+      "contract_id": "pdf_sichuan_scgov_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "不可抗力事件延续多少天以上需要协商是否继续履行？",
+      "reference_answer": "30 天以上",
+      "gold_clause_ids": [
+        "pdf_sichuan_scgov_lease_c09"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "SC14",
+      "contract_id": "pdf_sichuan_scgov_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "租赁期届满或合同提前解除后，甲方应在多少日内退还房屋？",
+      "reference_answer": "10 日内",
+      "gold_clause_ids": [
+        "pdf_sichuan_scgov_lease_c06"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "SC15",
+      "contract_id": "pdf_sichuan_scgov_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "因甲方原因提前解除合同时，甲方已投入的装修部分如何处理？",
+      "reference_answer": "乙方不再给予任何补偿",
+      "gold_clause_ids": [
+        "pdf_sichuan_scgov_lease_c06"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "SC16",
+      "contract_id": "pdf_sichuan_scgov_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同一式几份，甲乙双方各执几份？",
+      "reference_answer": "一式肆份，甲方执贰份，乙方执贰份",
+      "gold_clause_ids": [
+        "pdf_sichuan_scgov_lease_c11"
+      ],
+      "gold_pages": [
+        5
+      ]
+    },
+    {
+      "id": "SC17",
+      "contract_id": "pdf_sichuan_scgov_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "补充合同的采购金额不得超过原合同采购金额的百分之多少？",
+      "reference_answer": "百分之十",
+      "gold_clause_ids": [
+        "pdf_sichuan_scgov_lease_c11"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "SC18",
+      "contract_id": "pdf_sichuan_scgov_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "争议起诉的管辖法院是哪里？",
+      "reference_answer": "租赁房屋所在地人民法院",
+      "gold_clause_ids": [
+        "pdf_sichuan_scgov_lease_c11"
+      ],
+      "gold_pages": [
+        5
+      ]
+    },
+    {
+      "id": "SC19",
+      "contract_id": "pdf_sichuan_scgov_lease",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了押金金额？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "SC20",
+      "contract_id": "pdf_sichuan_scgov_lease",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了房屋产权证号？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "SC21",
+      "contract_id": "pdf_sichuan_scgov_lease",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了租金每年递增比例？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "SC22",
+      "contract_id": "pdf_sichuan_scgov_lease",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了乙方员工的社保缴纳？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "CD01",
+      "contract_id": "pdf_sichuan_chengdu_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同总金额是多少？",
+      "reference_answer": "4,687,000.00 元",
+      "gold_clause_ids": [
+        "pdf_sichuan_chengdu_lease_c01"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "CD02",
+      "contract_id": "pdf_sichuan_chengdu_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "租赁房屋的用途是什么？",
+      "reference_answer": "办公或商业",
+      "gold_clause_ids": [
+        "pdf_sichuan_chengdu_lease_c02"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "CD03",
+      "contract_id": "pdf_sichuan_chengdu_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "业务用房面积是多少？",
+      "reference_answer": "2464.07 平方米",
+      "gold_clause_ids": [
+        "pdf_sichuan_chengdu_lease_c02"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "CD04",
+      "contract_id": "pdf_sichuan_chengdu_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "办公室使用面积是多少？",
+      "reference_answer": "547.68 平方米",
+      "gold_clause_ids": [
+        "pdf_sichuan_chengdu_lease_c02"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "CD05",
+      "contract_id": "pdf_sichuan_chengdu_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "房屋层高要求不低于多少米？",
+      "reference_answer": "4 米",
+      "gold_clause_ids": [
+        "pdf_sichuan_chengdu_lease_c02"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "CD06",
+      "contract_id": "pdf_sichuan_chengdu_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "提供办公室和会议室分别不少于多少间？",
+      "reference_answer": "办公室不少于 18 间，会议室不少于 4 间",
+      "gold_clause_ids": [
+        "pdf_sichuan_chengdu_lease_c02"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "CD07",
+      "contract_id": "pdf_sichuan_chengdu_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "4 间会议室分别能容纳多少人？",
+      "reference_answer": "100 人、40 人、30 人、16 人",
+      "gold_clause_ids": [
+        "pdf_sichuan_chengdu_lease_c02"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "CD08",
+      "contract_id": "pdf_sichuan_chengdu_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同定价方式是什么？",
+      "reference_answer": "固定总价",
+      "gold_clause_ids": [
+        "pdf_sichuan_chengdu_lease_c03"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "CD09",
+      "contract_id": "pdf_sichuan_chengdu_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同款计划什么时候支付，支付比例是多少？",
+      "reference_answer": "2025-12-01，开票后 10 日内支付 100.0%",
+      "gold_clause_ids": [
+        "pdf_sichuan_chengdu_lease_c03"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "CD10",
+      "contract_id": "pdf_sichuan_chengdu_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同是否收取履约保证金？",
+      "reference_answer": "否",
+      "gold_clause_ids": [
+        "pdf_sichuan_chengdu_lease_c04"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "CD11",
+      "contract_id": "pdf_sichuan_chengdu_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "供应商延迟交付房屋的违约金标准是什么？",
+      "reference_answer": "每逾期 1 日，向采购人支付一个月租金的 5%",
+      "gold_clause_ids": [
+        "pdf_sichuan_chengdu_lease_c08"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "CD12",
+      "contract_id": "pdf_sichuan_chengdu_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "采购人逾期付款的违约金标准是什么？",
+      "reference_answer": "每逾期一日按应付未付款金额的 1‰，累计不超过 10%",
+      "gold_clause_ids": [
+        "pdf_sichuan_chengdu_lease_c08"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "CD13",
+      "contract_id": "pdf_sichuan_chengdu_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "不可抗力事件发生后多少天内需要提交证明文件？",
+      "reference_answer": "12 天内",
+      "gold_clause_ids": [
+        "pdf_sichuan_chengdu_lease_c09"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "CD14",
+      "contract_id": "pdf_sichuan_chengdu_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "不可抗力事件延续多少天以上需要协商是否继续履行？",
+      "reference_answer": "120 天以上",
+      "gold_clause_ids": [
+        "pdf_sichuan_chengdu_lease_c09"
+      ],
+      "gold_pages": [
+        3
+      ]
+    },
+    {
+      "id": "CD15",
+      "contract_id": "pdf_sichuan_chengdu_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "争议起诉的管辖法院是哪里？",
+      "reference_answer": "租赁房屋所在地管辖的人民法院",
+      "gold_clause_ids": [
+        "pdf_sichuan_chengdu_lease_c10"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "CD16",
+      "contract_id": "pdf_sichuan_chengdu_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "诉讼费由败诉方还是胜诉方承担？",
+      "reference_answer": "败诉方",
+      "gold_clause_ids": [
+        "pdf_sichuan_chengdu_lease_c10"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "CD17",
+      "contract_id": "pdf_sichuan_chengdu_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "合同一式几份？",
+      "reference_answer": "一式 3 份",
+      "gold_clause_ids": [
+        "pdf_sichuan_chengdu_lease_c11"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "CD18",
+      "contract_id": "pdf_sichuan_chengdu_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "甲方、乙方和同级财政部门各执几份？",
+      "reference_answer": "甲方 1 份、乙方 1 份、同级财政部门备案 1 份",
+      "gold_clause_ids": [
+        "pdf_sichuan_chengdu_lease_c11"
+      ],
+      "gold_pages": [
+        4
+      ]
+    },
+    {
+      "id": "CD19",
+      "contract_id": "pdf_sichuan_chengdu_lease",
+      "type": "factoid",
+      "answerable": true,
+      "question": "租赁期内房屋能否设定抵押和买卖？",
+      "reference_answer": "不得设定抵押和买卖",
+      "gold_clause_ids": [
+        "pdf_sichuan_chengdu_lease_c02"
+      ],
+      "gold_pages": [
+        2
+      ]
+    },
+    {
+      "id": "CD20",
+      "contract_id": "pdf_sichuan_chengdu_lease",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了押金金额？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "CD21",
+      "contract_id": "pdf_sichuan_chengdu_lease",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了房屋产权证号？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "CD22",
+      "contract_id": "pdf_sichuan_chengdu_lease",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了停车位数量？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    },
+    {
+      "id": "CD23",
+      "contract_id": "pdf_sichuan_chengdu_lease",
+      "type": "unanswerable",
+      "answerable": false,
+      "question": "合同是否约定了租金每年递增比例？",
+      "reference_answer": "合同未约定",
+      "gold_clause_ids": [],
+      "gold_pages": []
+    }
+  ]
+}
