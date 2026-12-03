@@ -31,6 +31,11 @@
 > 所有数字来自 `data/*_eval*.json`；重跑脚本会覆写报告，最新结果以 JSON 为准。
 > 合成合同、公司名、金额均为构造数据；真实合同来自公开政府采购公告，仅用于工程验证，本项目不提供法律意见。
 
+## 界面
+
+| 首页 | 回答 + 条款引用 | 无依据时拒答 |
+|---|---|---|
+| ![首页](docs/images/home.png) | ![回答与引用](docs/images/citation.png) | ![拒答](docs/images/refusal.png) |
 ## 架构
 
 ```mermaid
